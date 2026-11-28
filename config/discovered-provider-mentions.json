@@ -1,4 +1,104 @@
 {
-  "updatedAt": "2026-11-28T00:39:17.609Z",
-  "providers": []
+  "updatedAt": "2026-11-28T22:58:01.567Z",
+  "providers": [
+    {
+      "name": "E2b",
+      "website": "https://e2b.dev/",
+      "sources": [
+        "mention:site:news.ycombinator.com launch agent sandbox m",
+        "discovery:mention"
+      ],
+      "extra": true,
+      "offering_type": "unknown",
+      "availability": "public",
+      "launch_stage": "ga",
+      "sandbox_capabilities": [],
+      "isolation_technologies": [
+        "firecracker"
+      ],
+      "logo_url": "https://e2b.dev/logo.png",
+      "docs": [
+        {
+          "description": "Pricing and plans",
+          "link": "https://e2b.dev/pricing"
+        }
+      ]
+    },
+    {
+      "name": "Daytona",
+      "website": "https://www.daytona.io",
+      "sources": [
+        "mention:site:news.ycombinator.com browser use sandbox",
+        "discovery:mention"
+      ],
+      "extra": true,
+      "offering_type": "unknown",
+      "availability": "unknown",
+      "launch_stage": "unknown",
+      "sandbox_capabilities": [],
+      "isolation_technologies": [],
+      "logo_url": "https://www.daytona.io/logo.png",
+      "docs": [
+        {
+          "description": "Daytona product overview",
+          "link": "https://www.daytona.io/docs"
+        }
+      ]
+    },
+    {
+      "name": "Modal",
+      "website": "https://modal.com",
+      "sources": [
+        "mention:site:news.ycombinator.com browser use sandbox",
+        "discovery:mention"
+      ],
+      "extra": true,
+      "offering_type": "unknown",
+      "availability": "public",
+      "launch_stage": "ga",
+      "sandbox_capabilities": [
+        "linux"
+      ],
+      "isolation_technologies": [],
+      "logo_url": "https://modal.com/logo.png",
+      "docs": [
+        {
+          "description": "Modal API reference",
+          "link": "https://modal.com/docs"
+        },
+        {
+          "description": "Pricing",
+          "link": "https://modal.com/pricing"
+        }
+      ]
+    },
+    {
+      "name": "Render",
+      "website": "https://render.com",
+      "sources": [
+        "mention:site:news.ycombinator.com browser use sandbox",
+        "discovery:mention"
+      ],
+      "extra": true,
+      "offering_type": "unknown",
+      "availability": "public",
+      "launch_stage": "ga",
+      "sandbox_capabilities": [
+        "linux",
+        "container"
+      ],
+      "isolation_technologies": [],
+      "logo_url": "https://render.com/logo.png",
+      "docs": [
+        {
+          "description": "Pricing",
+          "link": "https://render.com/pricing"
+        },
+        {
+          "description": "Render documentation",
+          "link": "https://render.com/docs"
+        }
+      ]
+    }
+  ]
 }
