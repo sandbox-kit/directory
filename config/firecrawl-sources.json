@@ -1251,6 +1251,171 @@
       "id": "heeki-closing-the-loop-from-code-generation-to",
       "url": "https://heeki.medium.com/closing-the-loop-from-code-generation-to-sandboxed-code-execution-b90cff6adbf7",
       "mode": "scrape"
+    },
+    {
+      "id": "launch",
+      "url": "https://launch.co/",
+      "mode": "scrape"
+    },
+    {
+      "id": "github-arjan-awesome-agent-sandboxes",
+      "url": "https://github.com/arjan/awesome-agent-sandboxes#cloud",
+      "mode": "scrape"
+    },
+    {
+      "id": "github-arjan-awesome-agent-sandboxes",
+      "url": "https://github.com/arjan/awesome-agent-sandboxes#self-hosted--open-source",
+      "mode": "scrape"
+    },
+    {
+      "id": "github-topics-ai",
+      "url": "https://github.com/topics/ai",
+      "mode": "scrape"
+    },
+    {
+      "id": "techcrunch-2023-10-01-awesome-ai-agents-roundup",
+      "url": "https://techcrunch.com/2023/10/01/awesome-ai-agents-roundup/",
+      "mode": "scrape"
+    },
+    {
+      "id": "hn",
+      "url": "https://hn.algolia.com/?query=ai%20sandbox",
+      "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-show-hn",
+      "url": "https://www.ycombinator.com/show-hn",
+      "mode": "scrape"
+    },
+    {
+      "id": "awesome-awesome-list-ai-sandbox",
+      "url": "https://awesome.re/awesome-list/ai-sandbox",
+      "mode": "scrape"
+    },
+    {
+      "id": "docs-ai-sandbox-partners",
+      "url": "https://docs.example.com/ai-sandbox-partners",
+      "mode": "scrape"
+    },
+    {
+      "id": "example-blog-landscape-of-ai-sandboxes",
+      "url": "https://example.com/blog/landscape-of-ai-sandboxes",
+      "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-companies-industry-aiops",
+      "url": "https://www.ycombinator.com/companies/industry/aiops",
+      "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-companies-industry-ai-enhanced-learning",
+      "url": "https://www.ycombinator.com/companies/industry/ai-enhanced-learning",
+      "mode": "scrape"
+    },
+    {
+      "id": "towardsdatascience",
+      "url": "https://towardsdatascience.com",
+      "mode": "scrape"
+    },
+    {
+      "id": "aaronlouis-comparison-ai-sandboxes",
+      "url": "https://www.aaronlouis.com/comparison-ai-sandboxes",
+      "mode": "scrape"
+    },
+    {
+      "id": "comparesandboxes-compare-modal-vs-daytona",
+      "url": "https://comparesandboxes.com/compare/modal-vs-daytona/",
+      "mode": "scrape"
+    },
+    {
+      "id": "comparesandboxes-compare-vercel-sandbox-vs-cloudflare-san",
+      "url": "https://comparesandboxes.com/compare/vercel-sandbox-vs-cloudflare-sandbox/",
+      "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-companies-tagged-launch-lists",
+      "url": "https://www.ycombinator.com/companies/tagged/launch-lists",
+      "mode": "scrape"
+    },
+    {
+      "id": "news-item",
+      "url": "https://news.ycombinator.com/item?id=50467012",
+      "mode": "scrape"
+    },
+    {
+      "id": "news-item",
+      "url": "https://news.ycombinator.com/item?id=46699324",
+      "mode": "scrape"
+    },
+    {
+      "id": "vercel-i-ai-sandbox-providers",
+      "url": "https://vercel.com/i/ai-sandbox-providers",
+      "mode": "scrape"
+    },
+    {
+      "id": "lizard-blog-best-ai-agent-sandboxes",
+      "url": "https://lizard.build/blog/best-ai-agent-sandboxes",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxproviders",
+      "url": "https://sandboxproviders.com/",
+      "mode": "scrape"
+    },
+    {
+      "id": "upstash-web-blog-best-sandbox-providers-for-ai-agent",
+      "url": "https://upstash-web.vercel.app/blog/best-sandbox-providers-for-ai-agents",
+      "mode": "scrape"
+    },
+    {
+      "id": "aimultiple-ai-agent-sandbox",
+      "url": "https://aimultiple.com/ai-agent-sandbox",
+      "mode": "scrape"
+    },
+    {
+      "id": "qovery-blog-sandbox-environments-for-ai-agents",
+      "url": "https://www.qovery.com/blog/sandbox-environments-for-ai-agents",
+      "mode": "scrape"
+    },
+    {
+      "id": "aibuilderclub-blog-agent-sandbox-os-level-security",
+      "url": "https://www.aibuilderclub.com/blog/agent-sandbox-os-level-security",
+      "mode": "scrape"
+    },
+    {
+      "id": "reddit-r-ai-agents-comments-1xtd9vz-local-execu",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1xtd9vz/local_execution_vs_remote_cloud_sandboxes_for/",
+      "mode": "scrape"
+    },
+    {
+      "id": "reddit-r-developersindia-comments-1q3oobb-sandb",
+      "url": "https://www.reddit.com/r/developersIndia/comments/1q3oobb/sandboxed_a_secure_code_execution_environment_for/",
+      "mode": "scrape"
+    },
+    {
+      "id": "github-agentpatterns-ai-website-blob-main-secur",
+      "url": "https://github.com/agentpatterns-ai/website/blob/main/security/sandbox-runtime-comparison.md",
+      "mode": "scrape"
+    },
+    {
+      "id": "kiwiclaw-features-sandbox",
+      "url": "https://kiwiclaw.app/features/sandbox/",
+      "mode": "scrape"
+    },
+    {
+      "id": "productapp-categories-ai-agents-automation-agentic-",
+      "url": "https://www.productapp.com/categories/ai-agents-automation/agentic-browsers/agent-sandboxes",
+      "mode": "scrape"
+    },
+    {
+      "id": "blaxel-blog-ai-sandbox-platforms-secure-code-ex",
+      "url": "https://blaxel.ai/blog/ai-sandbox-platforms-secure-code-execution",
+      "mode": "scrape"
+    },
+    {
+      "id": "github-nipunaranasinghe-awesome-ai-agents-blob-",
+      "url": "https://github.com/NipunaRanasinghe/awesome-ai-agents/blob/main/README.md",
+      "mode": "scrape"
     }
   ]
 }
