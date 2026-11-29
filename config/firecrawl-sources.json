@@ -1416,6 +1416,231 @@
       "id": "github-nipunaranasinghe-awesome-ai-agents-blob-",
       "url": "https://github.com/NipunaRanasinghe/awesome-ai-agents/blob/main/README.md",
       "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-companies",
+      "url": "https://www.ycombinator.com/companies?category=AI",
+      "mode": "scrape"
+    },
+    {
+      "id": "github-search",
+      "url": "https://www.github.com/search?q=ai+sandbox",
+      "mode": "scrape"
+    },
+    {
+      "id": "hackernews-startups",
+      "url": "https://www.hackernews.com/startups?tag=y-combinator",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-e2b",
+      "url": "https://sandboxindex.dev/s/e2b/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-daytona",
+      "url": "https://sandboxindex.dev/s/daytona/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-modal",
+      "url": "https://sandboxindex.dev/s/modal/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-vercel-sandbox",
+      "url": "https://sandboxindex.dev/s/vercel-sandbox/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-cloudflare-sandbox",
+      "url": "https://sandboxindex.dev/s/cloudflare-sandbox/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-fly-sprites",
+      "url": "https://sandboxindex.dev/s/fly-sprites/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-blaxel",
+      "url": "https://sandboxindex.dev/s/blaxel/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-runloop",
+      "url": "https://sandboxindex.dev/s/runloop/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-northflank",
+      "url": "https://sandboxindex.dev/s/northflank/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-riza",
+      "url": "https://sandboxindex.dev/s/riza/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-freestyle",
+      "url": "https://sandboxindex.dev/s/freestyle/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-codesandbox-sdk",
+      "url": "https://sandboxindex.dev/s/codesandbox-sdk/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-microsandbox",
+      "url": "https://sandboxindex.dev/s/microsandbox/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-morph",
+      "url": "https://sandboxindex.dev/s/morph/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-langsmith-sandboxes",
+      "url": "https://sandboxindex.dev/s/langsmith-sandboxes/",
+      "mode": "scrape"
+    },
+    {
+      "id": "agentsandboxes",
+      "url": "https://agentsandboxes.org/#local",
+      "mode": "scrape"
+    },
+    {
+      "id": "comparesandboxes-blog",
+      "url": "https://comparesandboxes.com/blog/",
+      "mode": "scrape"
+    },
+    {
+      "id": "runloop",
+      "url": "https://www.runloop.ai/",
+      "mode": "scrape"
+    },
+    {
+      "id": "createos",
+      "url": "https://createos.sh/",
+      "mode": "scrape"
+    },
+    {
+      "id": "lizard-sandboxes",
+      "url": "https://lizard.build/sandboxes",
+      "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-companies-industry-generative-ai",
+      "url": "https://www.ycombinator.com/companies/industry/generative-ai",
+      "mode": "scrape"
+    },
+    {
+      "id": "producthunt-search",
+      "url": "https://www.producthunt.com/search?q=Y%20Combinator",
+      "mode": "scrape"
+    },
+    {
+      "id": "awesome-ai",
+      "url": "https://www.awesome-ai.org",
+      "mode": "scrape"
+    },
+    {
+      "id": "engine-engine",
+      "url": "https://engine.build/engine",
+      "mode": "scrape"
+    },
+    {
+      "id": "news-item",
+      "url": "https://news.ycombinator.com/item?id=29029480",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-firecracker",
+      "url": "https://sandboxindex.dev/s/firecracker/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-gvisor",
+      "url": "https://sandboxindex.dev/s/gvisor/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-kata",
+      "url": "https://sandboxindex.dev/s/kata/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-k8s-agent-sandbox",
+      "url": "https://sandboxindex.dev/s/k8s-agent-sandbox/",
+      "mode": "scrape"
+    },
+    {
+      "id": "developers-sandbox-concepts-sandboxes",
+      "url": "https://developers.cloudflare.com/sandbox/concepts/sandboxes/",
+      "mode": "scrape"
+    },
+    {
+      "id": "launchindex",
+      "url": "https://www.launchindex.com",
+      "mode": "scrape"
+    },
+    {
+      "id": "news-item",
+      "url": "https://news.ycombinator.com/item?id=49937304",
+      "mode": "scrape"
+    },
+    {
+      "id": "facebook-fb-answers-enterprise-ai-agents-provider",
+      "url": "https://www.facebook.com/fb-answers/enterprise-ai-agents-providers-list/",
+      "mode": "scrape"
+    },
+    {
+      "id": "submitmysaas-blog-ai-agents-directory",
+      "url": "https://submitmysaas.com/blog/ai-agents-directory",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxreview-posts-sandbox-providers-that-handle-hund",
+      "url": "https://sandboxreview.com/posts/sandbox-providers-that-handle-hundreds-of-concurrent-ai-agents",
+      "mode": "scrape"
+    },
+    {
+      "id": "riptides-blog-ai-coding-agent-sandboxes-compared",
+      "url": "https://riptides.io/blog/ai-coding-agent-sandboxes-compared/",
+      "mode": "scrape"
+    },
+    {
+      "id": "cosmonic-ai-sandbox-compare",
+      "url": "https://cosmonic.com/ai-sandbox/compare/",
+      "mode": "scrape"
+    },
+    {
+      "id": "upstash-blog-ai-agent-sandbox-providers-compared",
+      "url": "https://upstash.com/blog/ai-agent-sandbox-providers-compared-2026",
+      "mode": "scrape"
+    },
+    {
+      "id": "blaxel-blog-sandboxes-for-coding-agents-compari",
+      "url": "https://blaxel.ai/blog/sandboxes-for-coding-agents-comparison",
+      "mode": "scrape"
+    },
+    {
+      "id": "github-opensandbox-group-opensandbox",
+      "url": "https://github.com/opensandbox-group/OpenSandbox?ref=nocodeopensource.io",
+      "mode": "scrape"
+    },
+    {
+      "id": "vercel-docs-sandbox-concepts-persistent-sandbox",
+      "url": "https://vercel.com/docs/sandbox/concepts/persistent-sandboxes",
+      "mode": "scrape"
+    },
+    {
+      "id": "docs-ai-sandboxes",
+      "url": "https://docs.docker.com/ai/sandboxes/",
+      "mode": "scrape"
     }
   ]
 }

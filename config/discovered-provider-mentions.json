@@ -1,47 +1,28 @@
 {
-  "updatedAt": "2026-11-28T22:58:01.567Z",
+  "updatedAt": "2026-11-29T23:21:36.469Z",
   "providers": [
     {
-      "name": "E2b",
-      "website": "https://e2b.dev/",
-      "sources": [
-        "mention:site:news.ycombinator.com launch agent sandbox m",
-        "discovery:mention"
-      ],
-      "extra": true,
-      "offering_type": "unknown",
-      "availability": "public",
-      "launch_stage": "ga",
-      "sandbox_capabilities": [],
-      "isolation_technologies": [
-        "firecracker"
-      ],
-      "logo_url": "https://e2b.dev/logo.png",
-      "docs": [
-        {
-          "description": "Pricing and plans",
-          "link": "https://e2b.dev/pricing"
-        }
-      ]
-    },
-    {
-      "name": "Daytona",
-      "website": "https://www.daytona.io",
+      "name": "Vercel",
+      "website": "https://vercel.com",
       "sources": [
         "mention:site:news.ycombinator.com browser use sandbox",
         "discovery:mention"
       ],
       "extra": true,
-      "offering_type": "unknown",
-      "availability": "unknown",
-      "launch_stage": "unknown",
-      "sandbox_capabilities": [],
-      "isolation_technologies": [],
-      "logo_url": "https://www.daytona.io/logo.png",
+      "offering_type": "hosted",
+      "availability": "public",
+      "launch_stage": "ga",
+      "sandbox_capabilities": [
+        "browser"
+      ],
+      "isolation_technologies": [
+        "webcontainers"
+      ],
+      "logo_url": "https://vercel.com/logo.svg",
       "docs": [
         {
-          "description": "Daytona product overview",
-          "link": "https://www.daytona.io/docs"
+          "description": "Vercel Documentation",
+          "link": "https://vercel.com/docs"
         }
       ]
     },
@@ -53,22 +34,54 @@
         "discovery:mention"
       ],
       "extra": true,
-      "offering_type": "unknown",
+      "offering_type": "hosted",
       "availability": "public",
       "launch_stage": "ga",
       "sandbox_capabilities": [
         "linux"
       ],
-      "isolation_technologies": [],
-      "logo_url": "https://modal.com/logo.png",
+      "isolation_technologies": [
+        "container"
+      ],
+      "logo_url": "https://modal.com/favicon.ico",
       "docs": [
         {
-          "description": "Modal API reference",
+          "description": "Modal Documentation",
           "link": "https://modal.com/docs"
         },
         {
-          "description": "Pricing",
+          "description": "Pricing and plans",
           "link": "https://modal.com/pricing"
+        }
+      ]
+    },
+    {
+      "name": "Daytona",
+      "website": "https://www.daytona.io",
+      "sources": [
+        "mention:site:news.ycombinator.com browser use sandbox",
+        "discovery:mention"
+      ],
+      "extra": true,
+      "offering_type": "hosted",
+      "availability": "public",
+      "launch_stage": "ga",
+      "sandbox_capabilities": [
+        "linux",
+        "microvm"
+      ],
+      "isolation_technologies": [
+        "kvm"
+      ],
+      "logo_url": "https://www.daytona.io/favicon.ico",
+      "docs": [
+        {
+          "description": "Daytona Documentation",
+          "link": "https://www.daytona.io/docs"
+        },
+        {
+          "description": "Pricing and plans",
+          "link": "https://www.daytona.io/pricing"
         }
       ]
     },
@@ -80,22 +93,23 @@
         "discovery:mention"
       ],
       "extra": true,
-      "offering_type": "unknown",
+      "offering_type": "hosted",
       "availability": "public",
       "launch_stage": "ga",
       "sandbox_capabilities": [
-        "linux",
+        "linux"
+      ],
+      "isolation_technologies": [
         "container"
       ],
-      "isolation_technologies": [],
-      "logo_url": "https://render.com/logo.png",
+      "logo_url": "https://render.com/favicon.ico",
       "docs": [
         {
-          "description": "Pricing",
+          "description": "Pricing and plans",
           "link": "https://render.com/pricing"
         },
         {
-          "description": "Render documentation",
+          "description": "Render Documentation",
           "link": "https://render.com/docs"
         }
       ]
