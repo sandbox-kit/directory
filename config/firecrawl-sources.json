@@ -1641,6 +1641,136 @@
       "id": "docs-ai-sandboxes",
       "url": "https://docs.docker.com/ai/sandboxes/",
       "mode": "scrape"
+    },
+    {
+      "id": "fly-learn-sprites-vs-e2b-vs-modal-vs-daytona",
+      "url": "https://fly.io/learn/sprites-vs-e2b-vs-modal-vs-daytona/",
+      "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-companies",
+      "url": "https://www.ycombinator.com/companies?type=devops",
+      "mode": "scrape"
+    },
+    {
+      "id": "awesome",
+      "url": "https://awesome.ai",
+      "mode": "scrape"
+    },
+    {
+      "id": "hackernews-show",
+      "url": "https://www.hackernews.com/show/",
+      "mode": "scrape"
+    },
+    {
+      "id": "sandboxindex-s-together-sandbox",
+      "url": "https://sandboxindex.dev/s/together-sandbox/",
+      "mode": "scrape"
+    },
+    {
+      "id": "producthunt-launch-ai-sandbox-roundup",
+      "url": "https://www.producthunt.com/launch/ai-sandbox-roundup",
+      "mode": "scrape"
+    },
+    {
+      "id": "github-containers-bubblewrap",
+      "url": "https://github.com/containers/bubblewrap",
+      "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-companies",
+      "url": "https://www.ycombinator.com/companies?type=engineering",
+      "mode": "scrape"
+    },
+    {
+      "id": "dev-ai-ai-agent-sandbox-ecosystem",
+      "url": "https://dev.to/ai/ai-agent-sandbox-ecosystem",
+      "mode": "scrape"
+    },
+    {
+      "id": "blog-ai-sandbox-comparison",
+      "url": "https://blog.example.com/ai-sandbox-comparison",
+      "mode": "scrape"
+    },
+    {
+      "id": "hackernews-showhn-ai-sandbox",
+      "url": "https://hackernews.com/showhn-ai-sandbox",
+      "mode": "scrape"
+    },
+    {
+      "id": "agentsandboxes-tracked",
+      "url": "https://agentsandboxes.org/tracked/",
+      "mode": "scrape"
+    },
+    {
+      "id": "agentsandboxes-discontinued",
+      "url": "https://agentsandboxes.org/discontinued/",
+      "mode": "scrape"
+    },
+    {
+      "id": "docs-reference-architecture",
+      "url": "https://docs.fly.io/reference/architecture",
+      "mode": "scrape"
+    },
+    {
+      "id": "integrationindex",
+      "url": "https://www.integrationindex.com/",
+      "mode": "scrape"
+    },
+    {
+      "id": "stealthwatchlist-ai-projects",
+      "url": "https://www.stealthwatchlist.com/ai-projects",
+      "mode": "scrape"
+    },
+    {
+      "id": "news-item",
+      "url": "https://news.ycombinator.com/item?id=48037724",
+      "mode": "scrape"
+    },
+    {
+      "id": "news-item",
+      "url": "https://news.ycombinator.com/item?id=50657713",
+      "mode": "scrape"
+    },
+    {
+      "id": "happycapy-blog-ai-cloud-sandboxes-guide",
+      "url": "https://happycapy.ai/blog/ai-cloud-sandboxes-guide",
+      "mode": "scrape"
+    },
+    {
+      "id": "opencomputer-compare",
+      "url": "https://opencomputer.dev/compare/",
+      "mode": "scrape"
+    },
+    {
+      "id": "fast-resources-best-code-execution-sandboxes-",
+      "url": "https://fast.io/resources/best-code-execution-sandboxes-ai-agents/",
+      "mode": "scrape"
+    },
+    {
+      "id": "koyeb-blog-top-sandbox-code-execution-platform",
+      "url": "https://www.koyeb.com/blog/top-sandbox-code-execution-platforms-for-ai-code-execution-2026",
+      "mode": "scrape"
+    },
+    {
+      "id": "github-release-engineers-agent-sandbox",
+      "url": "https://github.com/release-engineers/agent-sandbox",
+      "mode": "scrape"
+    },
+    {
+      "id": "github-parassharmaa-agent-sandbox",
+      "url": "https://github.com/Parassharmaa/agent-sandbox",
+      "mode": "scrape"
+    },
+    {
+      "id": "nodus-compute-blog-open-source-ai-agent-sandboxes",
+      "url": "https://www.nodus-compute.ai/blog/open-source-ai-agent-sandboxes/",
+      "mode": "scrape"
+    },
+    {
+      "id": "aws-blogs-compute-running-self-hosted-ai-age",
+      "url": "https://aws.amazon.com/blogs/compute/running-self-hosted-ai-agent-sandboxes-with-aws-lambda-microvms/",
+      "mode": "scrape"
     }
   ]
 }
