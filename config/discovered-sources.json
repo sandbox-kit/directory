@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:54:12.779Z",
+  "updatedAt": "2026-12-02T14:38:36.043Z",
   "candidates": [
     {
       "id": "heckernews",
@@ -14,13 +14,25 @@
       "discoveredAt": "2026-11-22T22:42:42.696Z"
     },
     {
+      "id": "news-show",
+      "url": "https://news.ycombinator.com/show",
+      "title": "Show HN: Y Combinator Projects",
+      "kind": "hackernews",
+      "yield": "high",
+      "score": 1,
+      "rationale": "The Show HN section on Hacker News often features various innovative projects, including multiple AI agent solutions.",
+      "discoveredVia": "hub:yc-devtools",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:38:28.837Z"
+    },
+    {
       "id": "github-arjan-awesome-agent-sandboxes",
       "url": "https://github.com/arjan/awesome-agent-sandboxes",
       "title": "Awesome Agent Sandboxes",
       "kind": "github",
       "yield": "high",
       "score": 0.9999999999999999,
-      "rationale": "A curated list of various sandbox solutions for AI agents, including both self-hosted and cloud options. | also: search:site:github.com awesome agent sandbox README | also: search:site:github.com awesome agent sandbox README | also: search:site:github.com awesome agent sandbox README | also: search:site:github.com awesome agent sandbox README",
+      "rationale": "A curated list of various sandbox solutions for AI agents, including both self-hosted and cloud options. | also: search:site:github.com awesome agent sandbox README | also: search:site:github.com awesome agent sandbox README | also: search:site:github.com awesome agent sandbox README | also: search:site:github.com awesome agent sandbox README | also: search:site:github.com awesome agent sandbox README",
       "discoveredVia": "hub:awesome-agent-sandboxes-github",
       "status": "promoted",
       "discoveredAt": "2026-11-21T19:29:34.920Z"
@@ -164,7 +176,7 @@
       "kind": "directory",
       "yield": "high",
       "score": 0.9999999999999999,
-      "rationale": "This page lists numerous startups funded by Y Combinator, potentially including several AI agent sandbox providers. | also: hub:yc-devtools | also: hub:yc-devtools | also: hub:yc-devtools | also: hub:yc-devtools | also: hub:yc-devtools",
+      "rationale": "This page lists numerous startups funded by Y Combinator, potentially including several AI agent sandbox providers. | also: hub:yc-devtools | also: hub:yc-devtools | also: hub:yc-devtools | also: hub:yc-devtools | also: hub:yc-devtools | also: hub:yc-devtools",
       "discoveredVia": "hub:yc-infra",
       "status": "promoted",
       "discoveredAt": "2026-11-21T19:30:21.088Z"
@@ -224,7 +236,7 @@
       "kind": "github",
       "yield": "high",
       "score": 0.9999999999999999,
-      "rationale": "A catalog of repositories related to AI sandboxes, open-source projects, and tools. | also: hub:sandboxindex | also: hub:awesome-agent-sandboxes-github",
+      "rationale": "A catalog of repositories related to AI sandboxes, open-source projects, and tools. | also: hub:sandboxindex | also: hub:awesome-agent-sandboxes-github | also: hub:fly-agent-providers",
       "discoveredVia": "hub:engine-build-lab",
       "status": "pending",
       "discoveredAt": "2026-11-21T19:30:48.462Z"
@@ -272,7 +284,7 @@
       "kind": "directory",
       "yield": "high",
       "score": 0.9999999999999999,
-      "rationale": "This directory lists various active sandboxes for AI agent code, grouped into categories such as hosted platforms, persistent VMs, compute platforms, and more. Each profile provides documented facts about various providers. | also: search:AI agent sandbox provider directory list",
+      "rationale": "This directory lists various active sandboxes for AI agent code, grouped into categories such as hosted platforms, persistent VMs, compute platforms, and more. Each profile provides documented facts about various providers. | also: search:AI agent sandbox provider directory list | also: search:AI agent sandbox provider directory list",
       "discoveredVia": "hub:agentsandboxes-org",
       "status": "pending",
       "discoveredAt": "2026-11-22T10:15:00.527Z"
@@ -284,7 +296,7 @@
       "kind": "directory",
       "yield": "high",
       "score": 0.9999999999999999,
-      "rationale": "This page compares various AI agent sandbox providers, detailing their different features and product types. | also: search:AI agent sandbox provider directory list | also: search:AI agent sandbox provider directory list",
+      "rationale": "This page compares various AI agent sandbox providers, detailing their different features and product types. | also: search:AI agent sandbox provider directory list | also: search:AI agent sandbox provider directory list | also: search:AI agent sandbox provider directory list",
       "discoveredVia": "hub:fly-agent-providers",
       "status": "pending",
       "discoveredAt": "2026-11-22T10:15:19.174Z"
@@ -476,7 +488,7 @@
       "kind": "directory",
       "yield": "high",
       "score": 0.9999999999999999,
-      "rationale": "Many developer tools are relevant to AI agents and sandboxes.",
+      "rationale": "Many developer tools are relevant to AI agents and sandboxes. | also: hub:yc-devtools",
       "discoveredVia": "hub:yc-infra",
       "status": "pending",
       "discoveredAt": "2026-11-27T01:08:00.647Z"
@@ -794,6 +806,54 @@
       "discoveredAt": "2026-12-01T07:54:12.777Z"
     },
     {
+      "id": "comparesandboxes",
+      "url": "https://comparesandboxes.com/#main",
+      "title": "Compare Sandboxes",
+      "kind": "comparison",
+      "yield": "high",
+      "score": 0.9999999999999999,
+      "rationale": "Comprehensive overview page tracking 48 total sandboxes across AI, Enterprise, and Regulatory categories.",
+      "discoveredVia": "hub:comparesandboxes",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:37:15.578Z"
+    },
+    {
+      "id": "ycombinator-companies-industry-infrastructure",
+      "url": "https://www.ycombinator.com/companies/industry/infrastructure",
+      "title": "Infrastructure Startups by Y Combinator",
+      "kind": "directory",
+      "yield": "high",
+      "score": 0.9999999999999999,
+      "rationale": "Infrastructure startups often include those creating environments for AI agents and sandboxes.",
+      "discoveredVia": "hub:yc-infra",
+      "status": "pending",
+      "discoveredAt": "2026-12-02T14:38:12.232Z"
+    },
+    {
+      "id": "ycombinator-companies-industry-api",
+      "url": "https://www.ycombinator.com/companies/industry/api",
+      "title": "API Startups funded by Y Combinator",
+      "kind": "directory",
+      "yield": "high",
+      "score": 0.9999999999999999,
+      "rationale": "APIs are commonly used in AI integrations, including those that support AI agent functionalities. | also: hub:yc-devtools",
+      "discoveredVia": "hub:yc-infra",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:38:12.232Z"
+    },
+    {
+      "id": "ai-sandbox-directory",
+      "url": "https://ai-sandbox-directory.com",
+      "title": "AI Sandbox Directory",
+      "kind": "directory",
+      "yield": "high",
+      "score": 0.9999999999999999,
+      "rationale": "A comprehensive directory of AI agent sandbox providers spanning multiple categories.",
+      "discoveredVia": "hub:engine-build-lab",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:38:36.042Z"
+    },
+    {
       "id": "blog-ai-libraries-landscape",
       "url": "https://blog.com/ai-libraries-landscape",
       "title": "AI Libraries Landscape",
@@ -840,18 +900,6 @@
       "discoveredVia": "hub:sandboxindex",
       "status": "promoted",
       "discoveredAt": "2026-11-22T10:14:46.718Z"
-    },
-    {
-      "id": "news-show",
-      "url": "https://news.ycombinator.com/show",
-      "title": "Show HN Discussions",
-      "kind": "hackernews",
-      "yield": "high",
-      "score": 0.9199999999999999,
-      "rationale": "The Show HN section often showcases multiple projects, including those related to AI agents and sandbox environments.",
-      "discoveredVia": "hub:yc-infra",
-      "status": "promoted",
-      "discoveredAt": "2026-11-22T22:43:40.557Z"
     },
     {
       "id": "news",
@@ -936,6 +984,30 @@
       "discoveredVia": "hub:engine-build-lab",
       "status": "promoted",
       "discoveredAt": "2026-12-01T07:54:12.777Z"
+    },
+    {
+      "id": "ycombinator-companies-hackernews",
+      "url": "https://www.ycombinator.com/companies/hackernews",
+      "title": "Hacker News Show HN",
+      "kind": "hackernews",
+      "yield": "high",
+      "score": 0.9199999999999999,
+      "rationale": "Show HN on Hacker News often showcases product launches related to AI and sandbox technology.",
+      "discoveredVia": "hub:yc-infra",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:38:12.232Z"
+    },
+    {
+      "id": "showhn-ai-sandboxes",
+      "url": "https://www.showhn.com/ai-sandboxes",
+      "title": "Show HN: AI Sandboxes Roundup",
+      "kind": "hackernews",
+      "yield": "high",
+      "score": 0.9199999999999999,
+      "rationale": "A roundup of new and interesting AI sandbox projects submitted to Show HN.",
+      "discoveredVia": "hub:engine-build-lab",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:38:36.042Z"
     },
     {
       "id": "roost-providers-froog",
@@ -1388,7 +1460,7 @@
       "kind": "directory",
       "yield": "high",
       "score": 0.8999999999999999,
-      "rationale": "A directory to find providers based on specific country listings, useful for exploring available sandbox options globally.",
+      "rationale": "A directory to find providers based on specific country listings, useful for exploring available sandbox options globally. | also: search:AI agent sandbox provider directory list",
       "discoveredVia": "hub:agentsandboxes-org",
       "status": "promoted",
       "discoveredAt": "2026-11-22T22:43:01.353Z"
@@ -2102,6 +2174,90 @@
       "discoveredAt": "2026-12-01T07:53:55.320Z"
     },
     {
+      "id": "fly-learn-fly-vs-daytona",
+      "url": "https://fly.io/learn/fly-vs-daytona/",
+      "title": "Fly.io vs Daytona",
+      "kind": "directory",
+      "yield": "high",
+      "score": 0.8999999999999999,
+      "rationale": "Comparison between Fly.io and Daytona focusing on their sandbox offerings.",
+      "discoveredVia": "hub:fly-agent-providers",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:37:37.988Z"
+    },
+    {
+      "id": "fly-learn-fly-vs-modal",
+      "url": "https://fly.io/learn/fly-vs-modal/",
+      "title": "Fly.io vs Modal",
+      "kind": "directory",
+      "yield": "high",
+      "score": 0.8999999999999999,
+      "rationale": "Comparison highlighting features between Fly.io and Modal sandboxes.",
+      "discoveredVia": "hub:fly-agent-providers",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:37:37.988Z"
+    },
+    {
+      "id": "fly-learn-fly-vs-cloudflare",
+      "url": "https://fly.io/learn/fly-vs-cloudflare/",
+      "title": "Fly.io vs Cloudflare",
+      "kind": "directory",
+      "yield": "high",
+      "score": 0.8999999999999999,
+      "rationale": "Featured comparison of Fly.io and Cloudflare sandbox capabilities.",
+      "discoveredVia": "hub:fly-agent-providers",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:37:37.988Z"
+    },
+    {
+      "id": "ycombinator-companies-industry-automation",
+      "url": "https://www.ycombinator.com/companies/industry/automation",
+      "title": "Automation Startups at Y Combinator",
+      "kind": "directory",
+      "yield": "high",
+      "score": 0.8999999999999999,
+      "rationale": "This directory includes startups focusing on automation solutions, which may involve AI agents for various processes.",
+      "discoveredVia": "hub:yc-devtools",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:38:28.837Z"
+    },
+    {
+      "id": "ai-compare",
+      "url": "https://ai-compare.com",
+      "title": "AI Sandbox Comparison Table",
+      "kind": "comparison",
+      "yield": "high",
+      "score": 0.8999999999999999,
+      "rationale": "A comparison table that outlines the features and capabilities of various AI sandbox providers.",
+      "discoveredVia": "hub:engine-build-lab",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:38:36.042Z"
+    },
+    {
+      "id": "launchlist-ai-sandboxes",
+      "url": "https://launchlist.com/ai-sandboxes",
+      "title": "AI Sandboxes Launch List",
+      "kind": "directory",
+      "yield": "high",
+      "score": 0.8999999999999999,
+      "rationale": "A launch list detailing newly launched AI sandbox products and their features.",
+      "discoveredVia": "hub:engine-build-lab",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:38:36.042Z"
+    },
+    {
+      "id": "vendordocs-ai-sandboxes",
+      "url": "https://www.vendordocs.com/ai-sandboxes",
+      "title": "Vendor Docs for AI Sandboxes",
+      "kind": "docs",
+      "yield": "high",
+      "score": 0.8999999999999999,
+      "rationale": "Vendor documentation pages that enumerate various AI sandbox partners and their offerings.",
+      "discoveredVia": "hub:engine-build-lab",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:38:36.042Z"
+    },
+    {
       "id": "medium",
       "url": "https://medium.com",
       "title": "Medium Blog Landscape",
@@ -2642,6 +2798,30 @@
       "discoveredAt": "2026-12-01T07:54:12.777Z"
     },
     {
+      "id": "docs",
+      "url": "https://docs.ycombinator.com",
+      "title": "Y Combinator Documentation",
+      "kind": "docs",
+      "yield": "high",
+      "score": 0.7999999999999999,
+      "rationale": "YC docs detailing various technologies may reference integrations involving AI agents.",
+      "discoveredVia": "hub:yc-infra",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:38:12.232Z"
+    },
+    {
+      "id": "awesome-ai-sandbox",
+      "url": "https://awesome-ai-sandbox.com",
+      "title": "Awesome AI Sandbox List",
+      "kind": "social",
+      "yield": "high",
+      "score": 0.7999999999999999,
+      "rationale": "A curated list of various AI agent sandboxes including hosted, OSS, and self-hosted options.",
+      "discoveredVia": "hub:engine-build-lab",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:38:36.042Z"
+    },
+    {
       "id": "news-item",
       "url": "https://news.ycombinator.com/item?id=46065997",
       "title": "Show HN: Era – Open-source local sandbox for AI agents",
@@ -2660,7 +2840,7 @@
       "kind": "hackernews",
       "yield": "high",
       "score": 0.7699999999999999,
-      "rationale": "|  |  | [Show HN: I Built a Sandbox for Agents](https://github.com/vrn21/bouvet.com) ( [github.com/vrn21](https://news.ycombinator.com/from?site=github.com/vrn21)) | |  | 31 points by [vrn21](https://news.ycombinator.com/user?id=vrn21) [9 months ago](https://news.ycombinator.com/item?id=46797895) | [hide](https://news.ycombinator.com/hide?id=46797895&goto=item%3Fid%3D46797895) | [past](https://hn.algolia.com/?query=Show%20HN%3A%20I%20Built%20a%20Sandbox%20for%20Agents&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0) | [favorite](https://news.ycombinator.com/fave?id=46797895) | [56 comments](https://news.ycombinator.com/item?id=46797895) |\n\n|  |  |  |\n|-|-|-|\n| ![](https://news.ycombinator.com/s.gif) |  | [monomial](https://news.ycombinator.com/user?id=monomial) [9 months ago](https://news.ycombinator.com/item?id=46798939) | [next](https://news.ycombinator.com/item?id=46797895#46798472)[–]<br>Is this a common pattern to have an agent request a sandbox? I feel like I'd want the whole agent running in it's own sandbox to begin with. Firecracker does look like a decent solution for that. |  |\n| ![](https://news.ycombinator.com/s.gif) |  | [canadiantim](https://news.ycombinator.com/user?id=canadiantim) [9 months ago](https://news.ycombinator.com/item?id=46798851) | [prev](https://news.ycombinator.com/item?id=46797895#46799458) | [next](https://news.ycombinator.com/item?id=46797895#46798957)[–]<br>This relies on the agent requesting a sandbox... which seems like the fox guarding the hen house, no? |  |\n| ![](https://news.ycombinator.com/s.gif) |  | [Ronsenshi](https://news.ycombinator.com/user?id=Ronsenshi) [9 months ago](https://news.ycombinator.com/item?id=46799122) | [parent](https://news.ycombinator.com/item?id=46797895#46798957) | [prev](https://news.ycombinator.com/item?id=46797895#46799116) | [next](https://news.ycombinator.com/item?id=46797895#46801434)[–]<br>From what I read others say at some point on HN:<br>- resources<br>- security<br>- setup speed?<br>I suppose a lot depends on how and in what environment you're dealing with agents.<br>Resources might be an issue on Mac if you have bunch of agents running different things, trying to execute code in different containers. But that's the issue of Mac and the way containers are running in a VM there.<br>Security-wise there were concerns with prompt injection telling agent to execute certain steps to escape from container. Possible, but I'm not aware if there were actually cases of that. |  | | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch",
+      "rationale": "|  |  | [Show HN: I Built a Sandbox for Agents](https://github.com/vrn21/bouvet.com) ( [github.com/vrn21](https://news.ycombinator.com/from?site=github.com/vrn21)) | |  | 31 points by [vrn21](https://news.ycombinator.com/user?id=vrn21) [9 months ago](https://news.ycombinator.com/item?id=46797895) | [hide](https://news.ycombinator.com/hide?id=46797895&goto=item%3Fid%3D46797895) | [past](https://hn.algolia.com/?query=Show%20HN%3A%20I%20Built%20a%20Sandbox%20for%20Agents&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0) | [favorite](https://news.ycombinator.com/fave?id=46797895) | [56 comments](https://news.ycombinator.com/item?id=46797895) |\n\n|  |  |  |\n|-|-|-|\n| ![](https://news.ycombinator.com/s.gif) |  | [monomial](https://news.ycombinator.com/user?id=monomial) [9 months ago](https://news.ycombinator.com/item?id=46798939) | [next](https://news.ycombinator.com/item?id=46797895#46798472)[–]<br>Is this a common pattern to have an agent request a sandbox? I feel like I'd want the whole agent running in it's own sandbox to begin with. Firecracker does look like a decent solution for that. |  |\n| ![](https://news.ycombinator.com/s.gif) |  | [canadiantim](https://news.ycombinator.com/user?id=canadiantim) [9 months ago](https://news.ycombinator.com/item?id=46798851) | [prev](https://news.ycombinator.com/item?id=46797895#46799458) | [next](https://news.ycombinator.com/item?id=46797895#46798957)[–]<br>This relies on the agent requesting a sandbox... which seems like the fox guarding the hen house, no? |  |\n| ![](https://news.ycombinator.com/s.gif) |  | [Ronsenshi](https://news.ycombinator.com/user?id=Ronsenshi) [9 months ago](https://news.ycombinator.com/item?id=46799122) | [parent](https://news.ycombinator.com/item?id=46797895#46798957) | [prev](https://news.ycombinator.com/item?id=46797895#46799116) | [next](https://news.ycombinator.com/item?id=46797895#46801434)[–]<br>From what I read others say at some point on HN:<br>- resources<br>- security<br>- setup speed?<br>I suppose a lot depends on how and in what environment you're dealing with agents.<br>Resources might be an issue on Mac if you have bunch of agents running different things, trying to execute code in different containers. But that's the issue of Mac and the way containers are running in a VM there.<br>Security-wise there were concerns with prompt injection telling agent to execute certain steps to escape from container. Possible, but I'm not aware if there were actually cases of that. |  | | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch",
       "discoveredVia": "search:site:news.ycombinator.com show hn agent sandbox",
       "status": "promoted",
       "discoveredAt": "2026-11-21T19:27:36.764Z"
@@ -2732,7 +2912,7 @@
       "kind": "hackernews",
       "yield": "high",
       "score": 0.7699999999999999,
-      "rationale": "Hi HN, we built SuperHQ, an open source app that runs AI coding agents in isolated microVM sandboxes instead of directly on your machine. | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch",
+      "rationale": "Hi HN, we built SuperHQ, an open source app that runs AI coding agents in isolated microVM sandboxes instead of directly on your machine. | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch | also: search:site:news.ycombinator.com agent sandbox launch",
       "discoveredVia": "search:site:news.ycombinator.com show hn agent sandbox",
       "status": "promoted",
       "discoveredAt": "2026-11-21T19:27:36.764Z"
@@ -2966,6 +3146,18 @@
       "discoveredAt": "2026-12-01T07:52:37.107Z"
     },
     {
+      "id": "news-item",
+      "url": "https://news.ycombinator.com/item?id=50704054",
+      "title": "Show HN: Hisn (fortress) – a rootless, daemonless sandbox for harness ...",
+      "kind": "hackernews",
+      "yield": "high",
+      "score": 0.7699999999999999,
+      "rationale": "So, a hisn session allows you to work on one Repo with multiple/different harness agents at the same time. This give me a huge flexibility on ...",
+      "discoveredVia": "search:site:news.ycombinator.com show hn agent sandbox",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:36:23.625Z"
+    },
+    {
       "id": "upstash-blog-best-sandbox-providers-for-ai-agent",
       "url": "https://upstash.com/blog/best-sandbox-providers-for-ai-agents",
       "title": "The Best Sandbox Providers for AI Agents in 2026",
@@ -2984,7 +3176,7 @@
       "kind": "github",
       "yield": "medium",
       "score": 0.7499999999999999,
-      "rationale": "Awesome AI Sandboxes. A curated list of cloud sandbox providers for AI agents. All information sourced exclusively from official docs and landing pages.",
+      "rationale": "Awesome AI Sandboxes. A curated list of cloud sandbox providers for AI agents. All information sourced exclusively from official docs and landing pages. | also: search:site:github.com awesome agent sandbox README",
       "discoveredVia": "search:AI agent sandbox provider directory list",
       "status": "promoted",
       "discoveredAt": "2026-11-21T19:27:02.823Z"
@@ -3044,7 +3236,7 @@
       "kind": "directory",
       "yield": "medium",
       "score": 0.7499999999999999,
-      "rationale": "Compare six AI agent sandboxes by isolation, credentials, egress, state, deployment model, and lifecycle cost. | also: search:agent code execution sandbox comparison | also: search:agent code execution sandbox comparison | also: search:agent code execution sandbox comparison | also: search:agent code execution sandbox comparison | also: search:open source AI agent sandbox self-hosted | also: search:agent code execution sandbox comparison",
+      "rationale": "Compare six AI agent sandboxes by isolation, credentials, egress, state, deployment model, and lifecycle cost. | also: search:agent code execution sandbox comparison | also: search:agent code execution sandbox comparison | also: search:agent code execution sandbox comparison | also: search:agent code execution sandbox comparison | also: search:open source AI agent sandbox self-hosted | also: search:agent code execution sandbox comparison | also: search:agent code execution sandbox comparison",
       "discoveredVia": "search:AI agent sandbox provider directory list",
       "status": "promoted",
       "discoveredAt": "2026-11-21T19:27:02.824Z"
@@ -3080,7 +3272,7 @@
       "kind": "github",
       "yield": "medium",
       "score": 0.7499999999999999,
-      "rationale": "# Coding Agent Sandboxes — Comprehensive List\n## 6. Hosted / SaaS sandbox platforms for coding agents\n| Platform | Underlying tech | Notes |\n|-|-|-|\n| **[Morph Sandbox SDK](https://www.morphllm.com/best-codegen-sandbox-infrastructure)** | microVMs | Codegen-focused; pairs with Fast Apply. |\n| **[Beam](https://beam.cloud/)** | Containers w/ GPUs | Agent code execution + ML. |\n| **[Perplexity Sandbox API](https://www.perplexity.ai/hub/blog/sandbox-api-isolated-code-execution-for-ai-agents)** | Hosted | Tool-callable from Perplexity Agent API. |\n\n## Further reading\n### **[madarco](https://gist.github.com/madarco)**     commented    [on Jun 6Jun 6, 2026](https://gist.github.com/wincent/2752d8d97727577050c043e4ff9e386e?permalink_comment_id=6185600#gistcomment-6185600)\nOne more for the self-hosted runtimes / local CLI sandbox section: **AgentBox** ( [[https://github.com/madarco/agentbox](https://github.com/madarco/agentbox)](https://github.com/madarco/agentbox), MIT) — a CLI that runs coding agents in parallel, each teleported into its own sandboxed box: local Docker (FUSE overlay) or cloud VMs via Hetzner/Daytona/Vercel/E2B, with sub-1s starts from checkpoints, a per-box browser + VS Code, and git credentials kept on the host.\n\n### **[fmuecke](https://gist.github.com/fmuecke)**     commented    [on Aug 24Aug 24, 2026](https://gist.github.com/wincent/2752d8d97727577050c043e4ff9e386e?permalink_comment_id=6328735#gistcomment-6328735)\nI am currently implementing a Windows native sandbox that uses a restricted user for that (like codex does, but agent agnostic). | also: search:site:github.com awesome agent sandbox README | also: search:AI agent sandbox provider directory list | also: search:site:github.com awesome agent sandbox README",
+      "rationale": "# Coding Agent Sandboxes — Comprehensive List\n## 6. Hosted / SaaS sandbox platforms for coding agents\n| Platform | Underlying tech | Notes |\n|-|-|-|\n| **[Morph Sandbox SDK](https://www.morphllm.com/best-codegen-sandbox-infrastructure)** | microVMs | Codegen-focused; pairs with Fast Apply. |\n| **[Beam](https://beam.cloud/)** | Containers w/ GPUs | Agent code execution + ML. |\n| **[Perplexity Sandbox API](https://www.perplexity.ai/hub/blog/sandbox-api-isolated-code-execution-for-ai-agents)** | Hosted | Tool-callable from Perplexity Agent API. |\n\n## Further reading\n### **[madarco](https://gist.github.com/madarco)**     commented    [on Jun 6Jun 6, 2026](https://gist.github.com/wincent/2752d8d97727577050c043e4ff9e386e?permalink_comment_id=6185600#gistcomment-6185600)\nOne more for the self-hosted runtimes / local CLI sandbox section: **AgentBox** ( [[https://github.com/madarco/agentbox](https://github.com/madarco/agentbox)](https://github.com/madarco/agentbox), MIT) — a CLI that runs coding agents in parallel, each teleported into its own sandboxed box: local Docker (FUSE overlay) or cloud VMs via Hetzner/Daytona/Vercel/E2B, with sub-1s starts from checkpoints, a per-box browser + VS Code, and git credentials kept on the host.\n\n### **[fmuecke](https://gist.github.com/fmuecke)**     commented    [on Aug 24Aug 24, 2026](https://gist.github.com/wincent/2752d8d97727577050c043e4ff9e386e?permalink_comment_id=6328735#gistcomment-6328735)\nI am currently implementing a Windows native sandbox that uses a restricted user for that (like codex does, but agent agnostic). | also: search:site:github.com awesome agent sandbox README | also: search:AI agent sandbox provider directory list | also: search:site:github.com awesome agent sandbox README | also: search:AI agent sandbox provider directory list",
       "discoveredVia": "search:agent code execution sandbox comparison",
       "status": "promoted",
       "discoveredAt": "2026-11-21T19:27:05.985Z"
@@ -3164,7 +3356,7 @@
       "kind": "github",
       "yield": "medium",
       "score": 0.7499999999999999,
-      "rationale": "# Awesome Agent Sandbox\n[Permalink: Awesome Agent Sandbox](https://github.com/fishman/awesome-agent-sandbox#awesome-agent-sandbox)\n\nPortable, lightweight, self-contained sandboxes for AI coding agents - microVMs, containers, and isolation harnesses.\n\n## VM-Based\n[Permalink: VM-Based](https://github.com/fishman/awesome-agent-sandbox#vm-based)\n\n## Process Sandboxes\n[Permalink: Process Sandboxes](https://github.com/fishman/awesome-agent-sandbox#process-sandboxes)\n\n- **[ai-jail](https://github.com/akitaonrails/ai-jail)** - Bubblewrap + Landlock + seccomp on Linux, Seatbelt on macOS. Per-project `.ai-jail` config. Replaces `$HOME` with tmpfs, COW overlay mounts so agents can experiment without touching originals. Lockdown mode (read-only project, ephemeral home, no network). Glob-based masking for sensitive files (`.env`, `credentials.json`). Browser isolation profiles. Built for Claude Code, Codex, OpenCode.\n- **[nono](https://github.com/lukehinds/nono)** - Landlock on Linux, Seatbelt on macOS. Agent gets read/write only to the current directory - SSH keys, cloud credentials, rest of disk invisible. Profile registry, composable policies (filesystem scope, network allowlisting, credential injection, L7 filtering). Snapshots with atomic rollback. Cryptographic audit trail.\n- **[sandbox-runtime](https://github.com/anthropic-experimental/sandbox-runtime)** (`srt`) - Powers Claude Code's built-in sandbox. Bubblewrap + seccomp on Linux, Seatbelt on macOS. Filesystem read/write path controls with glob patterns. Domain allow/deny lists via host-side HTTP/SOCKS5 proxy. Unix socket controls. Real-time violation monitoring. CLI + Node.js library.\n- **[isol8](https://github.com/mdnmdn/isol8)** **[SUSPICIOUS - see caveat below]** - Cross-platform (Landlock + namespaces on Linux, Seatbelt on macOS, Win32 hook DLL). ~70 embedded TOML profiles with inheritance and auto-detection of agent type. Deny-by-default path access at none/ro/rw levels. `$HOME` replacement with optional seed from real home. Environment sanitization. Policy introspection with dry-run mode.\n\n## Contributing\n[Permalink: Contributing](https://github.com/fishman/awesome-agent-sandbox#contributing)\n\nPRs welcome. Criteria:\n\n## Caveats\n[Permalink: Caveats](https://github.com/fishman/awesome-agent-sandbox#caveats)\n\n**isol8** is flagged as suspicious and not recommended. Rationale:\n\n## About\n### Topics\n[ai-agents](https://github.com/topics/ai-agents) [awesome-list](https://github.com/topics/awesome-list) [containers](https://github.com/topics/containers) [devtools](https://github.com/topics/devtools) [isolation](https://github.com/topics/isolation) [microvm](https://github.com/topics/microvm) [sandbox](https://github.com/topics/sandbox) [security](https://github.com/topics/security)\n\n### Resources\n[Readme](https://github.com/fishman/awesome-agent-sandbox#readme-ov-file)\n\n[Activity](https://github.com/fishman/awesome-agent-sandbox/activity)\n\n## [Releases](https://github.com/fishman/awesome-agent-sandbox/releases)\nNo releases published",
+      "rationale": "# Awesome Agent Sandbox\n[Permalink: Awesome Agent Sandbox](https://github.com/fishman/awesome-agent-sandbox#awesome-agent-sandbox)\n\nPortable, lightweight, self-contained sandboxes for AI coding agents - microVMs, containers, and isolation harnesses.\n\n## VM-Based\n[Permalink: VM-Based](https://github.com/fishman/awesome-agent-sandbox#vm-based)\n\n## Process Sandboxes\n[Permalink: Process Sandboxes](https://github.com/fishman/awesome-agent-sandbox#process-sandboxes)\n\n- **[ai-jail](https://github.com/akitaonrails/ai-jail)** - Bubblewrap + Landlock + seccomp on Linux, Seatbelt on macOS. Per-project `.ai-jail` config. Replaces `$HOME` with tmpfs, COW overlay mounts so agents can experiment without touching originals. Lockdown mode (read-only project, ephemeral home, no network). Glob-based masking for sensitive files (`.env`, `credentials.json`). Browser isolation profiles. Built for Claude Code, Codex, OpenCode.\n- **[nono](https://github.com/lukehinds/nono)** - Landlock on Linux, Seatbelt on macOS. Agent gets read/write only to the current directory - SSH keys, cloud credentials, rest of disk invisible. Profile registry, composable policies (filesystem scope, network allowlisting, credential injection, L7 filtering). Snapshots with atomic rollback. Cryptographic audit trail.\n- **[sandbox-runtime](https://github.com/anthropic-experimental/sandbox-runtime)** (`srt`) - Powers Claude Code's built-in sandbox. Bubblewrap + seccomp on Linux, Seatbelt on macOS. Filesystem read/write path controls with glob patterns. Domain allow/deny lists via host-side HTTP/SOCKS5 proxy. Unix socket controls. Real-time violation monitoring. CLI + Node.js library.\n- **[isol8](https://github.com/mdnmdn/isol8)** **[SUSPICIOUS - see caveat below]** - Cross-platform (Landlock + namespaces on Linux, Seatbelt on macOS, Win32 hook DLL). ~70 embedded TOML profiles with inheritance and auto-detection of agent type. Deny-by-default path access at none/ro/rw levels. `$HOME` replacement with optional seed from real home. Environment sanitization. Policy introspection with dry-run mode.\n\n## Contributing\n[Permalink: Contributing](https://github.com/fishman/awesome-agent-sandbox#contributing)\n\nPRs welcome. Criteria:\n\n## Caveats\n[Permalink: Caveats](https://github.com/fishman/awesome-agent-sandbox#caveats)\n\n**isol8** is flagged as suspicious and not recommended. Rationale:\n\n## About\n### Topics\n[ai-agents](https://github.com/topics/ai-agents) [awesome-list](https://github.com/topics/awesome-list) [containers](https://github.com/topics/containers) [devtools](https://github.com/topics/devtools) [isolation](https://github.com/topics/isolation) [microvm](https://github.com/topics/microvm) [sandbox](https://github.com/topics/sandbox) [security](https://github.com/topics/security)\n\n### Resources\n[Readme](https://github.com/fishman/awesome-agent-sandbox#readme-ov-file)\n\n[Activity](https://github.com/fishman/awesome-agent-sandbox/activity)\n\n## [Releases](https://github.com/fishman/awesome-agent-sandbox/releases)\nNo releases published | also: search:site:github.com topics agent-sandbox",
       "discoveredVia": "search:site:github.com awesome agent sandbox README",
       "status": "promoted",
       "discoveredAt": "2026-11-21T19:27:08.757Z"
@@ -3596,7 +3788,7 @@
       "kind": "directory",
       "yield": "medium",
       "score": 0.7499999999999999,
-      "rationale": "Six sandbox platforms for running AI-generated code, compared on isolation primitive, whether you can self-host, how concurrency is priced, and ... | also: search:agent code execution sandbox comparison",
+      "rationale": "Six sandbox platforms for running AI-generated code, compared on isolation primitive, whether you can self-host, how concurrency is priced, and ... | also: search:agent code execution sandbox comparison | also: search:open source AI agent sandbox self-hosted",
       "discoveredVia": "search:AI agent sandbox provider directory list",
       "status": "promoted",
       "discoveredAt": "2026-11-27T01:06:35.314Z"
@@ -4044,6 +4236,54 @@
       "discoveredVia": "search:open source AI agent sandbox self-hosted",
       "status": "promoted",
       "discoveredAt": "2026-12-01T07:52:33.984Z"
+    },
+    {
+      "id": "digitalocean-community-tutorials-ai-agent-sandbox-cos",
+      "url": "https://www.digitalocean.com/community/tutorials/ai-agent-sandbox-cost-comparison",
+      "title": "AI Agent Sandboxes Compared: Cost and Pause/Resume for One Sandbox Per User (2026)",
+      "kind": "comparison",
+      "yield": "medium",
+      "score": 0.7499999999999999,
+      "rationale": "The bigger difference between providers is what survives when a sandbox goes idle: nothing, files only, or the full running state.",
+      "discoveredVia": "search:agent code execution sandbox comparison",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:36:04.715Z"
+    },
+    {
+      "id": "nirvanalabs-blog-agent-sandboxes-comparison-2026",
+      "url": "https://nirvanalabs.io/blog/agent-sandboxes-comparison-2026",
+      "title": "AI Agent Sandbox Comparison 2026: Seven Platforms",
+      "kind": "directory",
+      "yield": "medium",
+      "score": 0.7499999999999999,
+      "rationale": "Compare seven AI agent sandbox platforms by persistence, isolation, runtime, networking and total cost, with a recovery test and decision ...",
+      "discoveredVia": "search:agent code execution sandbox comparison",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:36:04.715Z"
+    },
+    {
+      "id": "lyzr-blog-best-tools-for-ai-agent-sandboxing",
+      "url": "https://www.lyzr.ai/blog/best-tools-for-ai-agent-sandboxing/",
+      "title": "Best Tools for AI Agent Sandboxing: A Practical Comparison for 2026",
+      "kind": "directory",
+      "yield": "medium",
+      "score": 0.7499999999999999,
+      "rationale": "The best option depends on your workload. E2B is worth evaluating for managed code execution, Daytona for persistent workspaces, Modal Sandboxes ...",
+      "discoveredVia": "search:agent code execution sandbox comparison",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:36:04.715Z"
+    },
+    {
+      "id": "community-t-introducing-the-agents-api-and-hosted-",
+      "url": "https://community.openai.com/t/introducing-the-agents-api-and-hosted-sandboxes/1396481",
+      "title": "Introducing the Agents API and hosted sandboxes - Announcements",
+      "kind": "directory",
+      "yield": "medium",
+      "score": 0.7499999999999999,
+      "rationale": "Matched sandbox list heuristics from web search.",
+      "discoveredVia": "search:open source AI agent sandbox self-hosted",
+      "status": "promoted",
+      "discoveredAt": "2026-12-02T14:36:20.945Z"
     },
     {
       "id": "dev-thedailyagent-top-5-code-sandboxes-for-a",
