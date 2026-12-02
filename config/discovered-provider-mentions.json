@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-01T07:55:44.285Z",
+  "updatedAt": "2026-12-02T14:40:12.689Z",
   "providers": [
     {
       "name": "Modal",
-      "website": "https://modal.com/",
+      "website": "https://modal.com",
       "sources": [
         "mention:site:news.ycombinator.com browser use sandbox",
         "discovery:mention"
@@ -13,21 +13,57 @@
       "availability": "public",
       "launch_stage": "ga",
       "sandbox_capabilities": [
-        "linux"
+        "linux",
+        "container",
+        "ci"
       ],
       "isolation_technologies": [
-        "container"
+        "docker"
       ],
       "logo_url": "https://modal.com/logo.png",
       "docs": [
         {
-          "description": "Pricing and plans",
+          "description": "Modal documentation",
+          "link": "https://modal.com/docs"
+        },
+        {
+          "description": "Pricing for Modal services",
           "link": "https://modal.com/pricing"
         }
       ]
     },
     {
-      "name": "Daytona.io",
+      "name": "Render.com",
+      "website": "https://render.com",
+      "sources": [
+        "mention:site:news.ycombinator.com browser use sandbox",
+        "discovery:mention"
+      ],
+      "extra": true,
+      "offering_type": "hosted",
+      "availability": "public",
+      "launch_stage": "ga",
+      "sandbox_capabilities": [
+        "linux",
+        "macos"
+      ],
+      "isolation_technologies": [
+        "docker"
+      ],
+      "logo_url": "https://render.com/logo.png",
+      "docs": [
+        {
+          "description": "Render documentation",
+          "link": "https://render.com/docs"
+        },
+        {
+          "description": "Usage guide",
+          "link": "https://render.com/docs/usage"
+        }
+      ]
+    },
+    {
+      "name": "Daytona",
       "website": "https://www.daytona.io",
       "sources": [
         "mention:site:news.ycombinator.com browser use sandbox",
@@ -41,189 +77,17 @@
         "linux"
       ],
       "isolation_technologies": [
-        "container"
+        "docker"
       ],
-      "logo_url": "https://news.ycombinator.com/y18.svg",
+      "logo_url": "https://www.daytona.io/logo.png",
       "docs": [
         {
-          "description": "Service overview",
+          "description": "Daytona documentation",
           "link": "https://www.daytona.io/docs"
-        }
-      ]
-    },
-    {
-      "name": "Render",
-      "website": "https://render.com/",
-      "sources": [
-        "mention:site:news.ycombinator.com browser use sandbox",
-        "discovery:mention"
-      ],
-      "extra": true,
-      "offering_type": "hosted",
-      "availability": "public",
-      "launch_stage": "ga",
-      "sandbox_capabilities": [
-        "linux"
-      ],
-      "isolation_technologies": [
-        "container"
-      ],
-      "logo_url": "https://news.ycombinator.com/y18.svg",
-      "docs": [
-        {
-          "description": "Pricing and plans",
-          "link": "https://render.com/pricing"
-        }
-      ]
-    },
-    {
-      "name": "Modal",
-      "website": "https://modal.com/",
-      "sources": [
-        "mention:show hn e2b daytona modal agent sandbox",
-        "discovery:mention"
-      ],
-      "extra": true,
-      "offering_type": "unknown",
-      "availability": "public",
-      "launch_stage": "ga",
-      "sandbox_capabilities": [
-        "linux",
-        "microvm"
-      ],
-      "isolation_technologies": [
-        "gvisor"
-      ],
-      "logo_url": "https://modal.com/logo.png",
-      "docs": [
-        {
-          "description": "API reference",
-          "link": "https://modal.com/docs"
         },
         {
-          "description": "Pricing",
-          "link": "https://modal.com/pricing"
-        }
-      ]
-    },
-    {
-      "name": "Vercel",
-      "website": "https://vercel.com/",
-      "sources": [
-        "mention:show hn e2b daytona modal agent sandbox",
-        "discovery:mention"
-      ],
-      "extra": true,
-      "offering_type": "unknown",
-      "availability": "public",
-      "launch_stage": "ga",
-      "sandbox_capabilities": [
-        "linux",
-        "microvm"
-      ],
-      "isolation_technologies": [
-        "firecracker"
-      ],
-      "logo_url": "https://vercel.com/logo.png",
-      "docs": [
-        {
-          "description": "Documentation",
-          "link": "https://vercel.com/docs"
-        },
-        {
-          "description": "Pricing",
-          "link": "https://vercel.com/pricing"
-        }
-      ]
-    },
-    {
-      "name": "Northflank",
-      "website": "https://northflank.com/",
-      "sources": [
-        "mention:show hn e2b daytona modal agent sandbox",
-        "discovery:mention"
-      ],
-      "extra": true,
-      "offering_type": "unknown",
-      "availability": "public",
-      "launch_stage": "ga",
-      "sandbox_capabilities": [
-        "linux",
-        "microvm"
-      ],
-      "isolation_technologies": [
-        "gvisor",
-        "kata"
-      ],
-      "logo_url": "https://northflank.com/logo.png",
-      "docs": [
-        {
-          "description": "API documentation",
-          "link": "https://northflank.com/docs"
-        },
-        {
-          "description": "Pricing information",
-          "link": "https://northflank.com/pricing"
-        }
-      ]
-    },
-    {
-      "name": "Cloudflare",
-      "website": "https://cloudflare.com/",
-      "sources": [
-        "mention:show hn e2b daytona modal agent sandbox",
-        "discovery:mention"
-      ],
-      "extra": true,
-      "offering_type": "unknown",
-      "availability": "public",
-      "launch_stage": "ga",
-      "sandbox_capabilities": [
-        "linux",
-        "container",
-        "gvisor"
-      ],
-      "isolation_technologies": [
-        "gvisor"
-      ],
-      "logo_url": "https://cloudflare.com/logo.png",
-      "docs": [
-        {
-          "description": "Documentation",
-          "link": "https://cloudflare.com/docs"
-        },
-        {
-          "description": "Pricing details",
-          "link": "https://cloudflare.com/pricing"
-        }
-      ]
-    },
-    {
-      "name": "Google Agent Sandbox",
-      "website": "https://cloud.google.com/",
-      "sources": [
-        "mention:show hn e2b daytona modal agent sandbox",
-        "discovery:mention"
-      ],
-      "extra": true,
-      "offering_type": "unknown",
-      "availability": "public",
-      "launch_stage": "ga",
-      "sandbox_capabilities": [
-        "linux"
-      ],
-      "isolation_technologies": [
-        "gvisor"
-      ],
-      "logo_url": "https://cloud.google.com/logo.png",
-      "docs": [
-        {
-          "description": "Google Agent documentation",
-          "link": "https://cloud.google.com/agent/docs"
-        },
-        {
-          "description": "Pricing details",
-          "link": "https://cloud.google.com/pricing"
+          "description": "Getting started with Daytona",
+          "link": "https://www.daytona.io/getting-started"
         }
       ]
     }

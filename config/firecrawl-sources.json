@@ -1771,6 +1771,101 @@
       "id": "aws-blogs-compute-running-self-hosted-ai-age",
       "url": "https://aws.amazon.com/blogs/compute/running-self-hosted-ai-agent-sandboxes-with-aws-lambda-microvms/",
       "mode": "scrape"
+    },
+    {
+      "id": "comparesandboxes",
+      "url": "https://comparesandboxes.com/#main",
+      "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-companies-industry-api",
+      "url": "https://www.ycombinator.com/companies/industry/api",
+      "mode": "scrape"
+    },
+    {
+      "id": "ai-sandbox-directory",
+      "url": "https://ai-sandbox-directory.com",
+      "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-companies-hackernews",
+      "url": "https://www.ycombinator.com/companies/hackernews",
+      "mode": "scrape"
+    },
+    {
+      "id": "showhn-ai-sandboxes",
+      "url": "https://www.showhn.com/ai-sandboxes",
+      "mode": "scrape"
+    },
+    {
+      "id": "fly-learn-fly-vs-daytona",
+      "url": "https://fly.io/learn/fly-vs-daytona/",
+      "mode": "scrape"
+    },
+    {
+      "id": "fly-learn-fly-vs-modal",
+      "url": "https://fly.io/learn/fly-vs-modal/",
+      "mode": "scrape"
+    },
+    {
+      "id": "fly-learn-fly-vs-cloudflare",
+      "url": "https://fly.io/learn/fly-vs-cloudflare/",
+      "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-companies-industry-automation",
+      "url": "https://www.ycombinator.com/companies/industry/automation",
+      "mode": "scrape"
+    },
+    {
+      "id": "ai-compare",
+      "url": "https://ai-compare.com",
+      "mode": "scrape"
+    },
+    {
+      "id": "launchlist-ai-sandboxes",
+      "url": "https://launchlist.com/ai-sandboxes",
+      "mode": "scrape"
+    },
+    {
+      "id": "vendordocs-ai-sandboxes",
+      "url": "https://www.vendordocs.com/ai-sandboxes",
+      "mode": "scrape"
+    },
+    {
+      "id": "docs",
+      "url": "https://docs.ycombinator.com",
+      "mode": "scrape"
+    },
+    {
+      "id": "awesome-ai-sandbox",
+      "url": "https://awesome-ai-sandbox.com",
+      "mode": "scrape"
+    },
+    {
+      "id": "news-item",
+      "url": "https://news.ycombinator.com/item?id=50704054",
+      "mode": "scrape"
+    },
+    {
+      "id": "digitalocean-community-tutorials-ai-agent-sandbox-cos",
+      "url": "https://www.digitalocean.com/community/tutorials/ai-agent-sandbox-cost-comparison",
+      "mode": "scrape"
+    },
+    {
+      "id": "nirvanalabs-blog-agent-sandboxes-comparison-2026",
+      "url": "https://nirvanalabs.io/blog/agent-sandboxes-comparison-2026",
+      "mode": "scrape"
+    },
+    {
+      "id": "lyzr-blog-best-tools-for-ai-agent-sandboxing",
+      "url": "https://www.lyzr.ai/blog/best-tools-for-ai-agent-sandboxing/",
+      "mode": "scrape"
+    },
+    {
+      "id": "community-t-introducing-the-agents-api-and-hosted-",
+      "url": "https://community.openai.com/t/introducing-the-agents-api-and-hosted-sandboxes/1396481",
+      "mode": "scrape"
     }
   ]
 }
