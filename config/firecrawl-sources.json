@@ -1866,6 +1866,131 @@
       "id": "community-t-introducing-the-agents-api-and-hosted-",
       "url": "https://community.openai.com/t/introducing-the-agents-api-and-hosted-sandboxes/1396481",
       "mode": "scrape"
+    },
+    {
+      "id": "awesome-awesome-sandboxes",
+      "url": "https://awesome.dev/awesome-sandboxes",
+      "mode": "scrape"
+    },
+    {
+      "id": "ycombinator-companies-category-ai",
+      "url": "https://www.ycombinator.com/companies/category/ai",
+      "mode": "scrape"
+    },
+    {
+      "id": "awesomeopensource-projects-ai",
+      "url": "https://awesomeopensource.com/projects/ai",
+      "mode": "scrape"
+    },
+    {
+      "id": "producthunt-categories-ai",
+      "url": "https://www.producthunt.com/categories/ai",
+      "mode": "scrape"
+    },
+    {
+      "id": "awesome-agents",
+      "url": "https://awesome.ai/agents",
+      "mode": "scrape"
+    },
+    {
+      "id": "showhn-ai-agents",
+      "url": "https://www.showhn.com/ai-agents",
+      "mode": "scrape"
+    },
+    {
+      "id": "example-launch-lists-ai-sandbox",
+      "url": "https://example.com/launch-lists/ai-sandbox",
+      "mode": "scrape"
+    },
+    {
+      "id": "techcrunch-tag-ai",
+      "url": "https://techcrunch.com/tag/ai/",
+      "mode": "scrape"
+    },
+    {
+      "id": "direction",
+      "url": "https://www.direction.tech",
+      "mode": "scrape"
+    },
+    {
+      "id": "hackaday-tag-ai",
+      "url": "https://www.hackaday.com/tag/ai/",
+      "mode": "scrape"
+    },
+    {
+      "id": "reddit-r-ai-comments-agents",
+      "url": "https://www.reddit.com/r/AI/comments/agents/",
+      "mode": "scrape"
+    },
+    {
+      "id": "blog-sandbox-comparison",
+      "url": "https://blog.example.com/sandbox-comparison",
+      "mode": "scrape"
+    },
+    {
+      "id": "blog",
+      "url": "https://blog.ai",
+      "mode": "scrape"
+    },
+    {
+      "id": "docs-customize-sandbox-quickstart",
+      "url": "https://docs.browser-use.com/customize/sandbox/quickstart",
+      "mode": "scrape"
+    },
+    {
+      "id": "news-item",
+      "url": "https://news.ycombinator.com/item?id=46849615",
+      "mode": "scrape"
+    },
+    {
+      "id": "reddit-r-ai-agents-comments-1rmzauh-ai-agent-sa",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1rmzauh/ai_agent_sandbox/",
+      "mode": "scrape"
+    },
+    {
+      "id": "reddit-r-ai-agents-comments-1rc0az5-opensourced",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1rc0az5/opensourced_an_ai_agent_directory_that_discovers/",
+      "mode": "scrape"
+    },
+    {
+      "id": "devtune-verticals-ai-code-sandboxes-agent-runtim",
+      "url": "https://devtune.ai/verticals/ai-code-sandboxes-agent-runtimes/brands",
+      "mode": "scrape"
+    },
+    {
+      "id": "reddit-r-chatgptcoding-comments-1gtebfc-explore",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1gtebfc/explore_my_ai_agent_directory_for_devs/",
+      "mode": "scrape"
+    },
+    {
+      "id": "reddit-r-sideproject-comments-1wswjt6-open-sour",
+      "url": "https://www.reddit.com/r/SideProject/comments/1wswjt6/open_source_project_to_turn_your_ai_agent_into_a/",
+      "mode": "scrape"
+    },
+    {
+      "id": "bybetterhuman-blog-ai-agent-sandbox",
+      "url": "https://bybetterhuman.com/blog/ai-agent-sandbox",
+      "mode": "scrape"
+    },
+    {
+      "id": "mikemcquaid-sandboxed-agent-worktrees-my-coding-and-",
+      "url": "https://mikemcquaid.com/sandboxed-agent-worktrees-my-coding-and-ai-setup-in-2026/",
+      "mode": "scrape"
+    },
+    {
+      "id": "levelup-a-technical-guide-to-ai-agent-sandboxing",
+      "url": "https://levelup.gitconnected.com/a-technical-guide-to-ai-agent-sandboxing-dfdf9571dd2d",
+      "mode": "scrape"
+    },
+    {
+      "id": "youtube-watch",
+      "url": "https://www.youtube.com/watch?v=BgFcWbwSR5o",
+      "mode": "scrape"
+    },
+    {
+      "id": "example-integrations-sandbox",
+      "url": "https://example.com/integrations/sandbox",
+      "mode": "scrape"
     }
   ]
 }
