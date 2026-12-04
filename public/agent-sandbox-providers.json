@@ -10285,6 +10285,65 @@
     ]
   },
   {
+    "slug": "tuist-sandboxes",
+    "name": "Tuist Sandboxes",
+    "website": "https://tuist.dev",
+    "profile": "https://tuist.dev/en/docs/guides/features/sandboxes",
+    "category_guess": "Hosted agent sandbox",
+    "sources": [
+      "https://tuist.dev/en/docs/guides/features/sandboxes",
+      "hosted",
+      "sandbox.directory"
+    ],
+    "extra": true,
+    "website_status": "ok",
+    "website_check": {
+      "input_url": "https://tuist.dev",
+      "checked_at": "2026-12-04T16:55:00.000Z",
+      "http_status": 200,
+      "final_url": "https://tuist.dev/",
+      "method": "HEAD"
+    },
+    "logo_url": "https://www.google.com/s2/favicons?domain=tuist.dev&sz=128",
+    "display_name": "Tuist Sandboxes",
+    "discovery": [
+      "sandbox.directory"
+    ],
+    "isolation": [
+      "Managed sandbox runtime"
+    ],
+    "isolation_technologies": [
+      "managed_runtime"
+    ],
+    "funding": [],
+    "offering_type": "hosted",
+    "availability": "private-beta",
+    "sandbox_capabilities": [
+      "linux",
+      "macos"
+    ],
+    "docs": [
+      {
+        "description": "Sandboxes guide (platforms, CLI, REST API, pricing)",
+        "link": "https://tuist.dev/en/docs/guides/features/sandboxes"
+      },
+      {
+        "description": "tuist sandbox CLI reference",
+        "link": "https://tuist.dev/en/docs/cli/sandbox"
+      },
+      {
+        "description": "Tuist MCP for agents (sandbox tools)",
+        "link": "https://tuist.dev/en/docs/guides/features/agentic-coding/mcp"
+      },
+      {
+        "description": "Sandboxes pricing",
+        "link": "https://tuist.dev/en/docs/guides/features/sandboxes#pricing"
+      }
+    ],
+    "provider_status": "active",
+    "last_verified_at": "2026-12-04T16:55:00.000Z"
+  },
+  {
     "slug": "ucloud-sandbox-astraflow",
     "name": "UCloud Sandbox",
     "website": "https://astraflow.ucloud.cn",

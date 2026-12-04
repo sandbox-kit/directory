@@ -39,9 +39,12 @@ export function enrichProviders(rows: SandboxProvider[]): SandboxProvider[] {
     ];
     const fromLegacy = normalizeSandboxCapabilities(row.isolation);
     const caps = mergeSandboxCapabilities(row.sandbox_capabilities, fromLegacy);
+    const curatorVerified = (row.sources ?? []).some(
+      (s) => s === "sandbox.directory",
+    );
     const techs = mergeIsolationTechnologies(
       row.isolation_technologies,
-      isolationFromCapabilities(caps),
+      curatorVerified ? [] : isolationFromCapabilities(caps),
       normalizeIsolationTechnologies(row.isolation),
     );
     const isolation = buildIsolationDisplay(techs, row.isolation);
