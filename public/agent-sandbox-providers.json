@@ -20,12 +20,12 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.agent37.com/cloud",
-      "checked_at": "2026-11-24T16:02:43.616Z",
+      "checked_at": "2026-12-04T06:28:45.418Z",
       "http_status": 200,
       "final_url": "https://www.agent37.com/cloud",
       "method": "HEAD"
     },
-    "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/ab818d15979a4594472be995a13a8be6107d4517.png",
+    "logo_url": "https://www.agent37.com/hermes-logo.png",
     "display_name": "Agent 37",
     "discovery": [
       "Y Combinator (Fall 2026)",
@@ -48,6 +48,7 @@
     ],
     "isolation_technologies": [
       "firecracker",
+      "gvisor",
       "container",
       "docker",
       "kvm",
@@ -59,12 +60,13 @@
       "Y Combinator",
       "Product Hunt launch"
     ],
-    "offering_type": "oss",
+    "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
     "sandbox_capabilities": [
       "linux",
       "macos",
+      "browser",
       "microvm",
       "container"
     ],
@@ -82,6 +84,10 @@
         "link": "https://www.ycombinator.com/companies/angstrom-ai"
       },
       {
+        "description": "API reference for using the Agent 37 platform",
+        "link": "https://www.agent37.com/docs/agents-api/white-label"
+      },
+      {
         "description": "Armorer helps companies in regulated industries ship their AI systems faster and keep them secure.",
         "link": "https://www.ycombinator.com/companies/armorer-labs"
       },
@@ -96,6 +102,10 @@
       {
         "description": "Dedalus Labs builds persistent compute for AI agents.",
         "link": "https://www.ycombinator.com/companies/dedalus-labs"
+      },
+      {
+        "description": "Documentation for Arcane's serverless sandbox.",
+        "link": "https://www.ycombinator.com/companies/arcane-ai/docs"
       },
       {
         "description": "FlashDrive is a shared drive for teams and their AI agents, enabling collaboration on live files.",
@@ -120,6 +130,10 @@
       {
         "description": "Plover Labs is building AI agents that can write and maintain software autonomously.",
         "link": "https://www.ycombinator.com/companies/plover-labs"
+      },
+      {
+        "description": "Pricing and plans for Agent 37 services",
+        "link": "https://www.agent37.com/cloud"
       },
       {
         "description": "Routant is a zero-trust access layer for AI agents.",
@@ -154,7 +168,12 @@
         "link": "https://www.ycombinator.com/companies/wasmer"
       }
     ],
-    "last_verified_at": "2026-11-24T16:02:59.715Z"
+    "provider_status": "active",
+    "last_verified_at": "2026-12-04T06:29:01.214Z",
+    "reconciliation": {
+      "note": "The product is still listed as an AI agent sandbox solution with active offerings.",
+      "is_agent_sandbox": true
+    }
   },
   {
     "slug": "agent-sandbox-agentsandbox",
@@ -169,7 +188,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.agentsandbox.com",
-      "checked_at": "2026-11-24T16:02:43.618Z",
+      "checked_at": "2026-12-04T06:28:45.419Z",
       "http_status": 200,
       "final_url": "https://www.agentsandbox.com/",
       "method": "HEAD"
@@ -215,12 +234,17 @@
         "link": "https://boxyard.dev/compare/agentsandbox-vs-azure-container-apps-sandboxes"
       }
     ],
-    "last_verified_at": "2026-11-24T16:02:59.874Z"
+    "provider_status": "shutdown",
+    "last_verified_at": "2026-12-04T06:29:04.652Z",
+    "reconciliation": {
+      "note": "The listed URL does not represent an active agent sandbox product as the company appears to have shutdown.",
+      "is_agent_sandbox": false
+    }
   },
   {
     "slug": "agent-sandbox-github",
     "name": "agent-sandbox",
-    "website": "https://github.com/agent-sandbox/agent-sandbox",
+    "website": "https://agent-sandbox.github.io",
     "profile": null,
     "category_guess": "Open source / self-hosted sandbox",
     "sources": [
@@ -230,12 +254,12 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://github.com/agent-sandbox/agent-sandbox",
-      "checked_at": "2026-11-24T16:02:43.619Z",
+      "checked_at": "2026-12-04T06:28:45.420Z",
       "http_status": 200,
       "final_url": "https://github.com/agent-sandbox/agent-sandbox",
       "method": "HEAD"
     },
-    "logo_url": "https://explore-feed.github.com/topics/ai-sandbox/ai-sandbox.png",
+    "logo_url": "https://github.com/agent-sandbox/agent-sandbox/raw/main/docs/imgs/agentsandbox.png",
     "display_name": "agent-sandbox",
     "discovery": [
       "github-topic-ai-sandbox"
@@ -255,7 +279,7 @@
     "funding": [],
     "offering_type": "oss",
     "availability": "public",
-    "launch_stage": "unknown",
+    "launch_stage": "ga",
     "sandbox_capabilities": [
       "linux",
       "browser",
@@ -264,11 +288,21 @@
     ],
     "docs": [
       {
+        "description": "Documentation index for Agent-Sandbox",
+        "link": "https://agent-sandbox.github.io"
+      },
+      {
         "description": "GitHub repository for Agent Sandbox",
         "link": "https://github.com/agent-sandbox/agent-sandbox"
       }
     ],
-    "last_verified_at": "2026-11-24T16:02:59.926Z"
+    "provider_status": "active",
+    "last_verified_at": "2026-12-04T06:29:10.960Z",
+    "reconciliation": {
+      "corrected_from": "https://github.com/agent-sandbox/agent-sandbox",
+      "note": "URL corrected: The product is actively maintained with recent commits and releases, indicating that it still serves as an AI agent sandbox solution.",
+      "is_agent_sandbox": true
+    }
   },
   {
     "slug": "agent-sandbox",
@@ -287,12 +321,12 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://agent-sandbox.github.io",
-      "checked_at": "2026-11-24T16:02:43.620Z",
+      "checked_at": "2026-12-04T06:28:45.420Z",
       "http_status": 200,
       "final_url": "https://agent-sandbox.github.io/",
       "method": "HEAD"
     },
-    "logo_url": "https://www.google.com/s2/favicons?domain=adamontherun.github.io&sz=128",
+    "logo_url": "https://agent-sandbox.github.io/assets/light.jpg",
     "display_name": "agent-sandboxes",
     "discovery": [
       "GitHub"
@@ -304,15 +338,38 @@
     ],
     "isolation_technologies": [
       "firecracker",
+      "container",
       "kvm",
+      "browser_isolation",
       "managed_runtime"
     ],
     "funding": [],
+    "offering_type": "oss",
+    "availability": "public",
+    "launch_stage": "ga",
     "sandbox_capabilities": [
-      "microvm"
+      "linux",
+      "browser",
+      "desktop",
+      "microvm",
+      "container"
     ],
-    "docs": [],
-    "last_verified_at": "2026-11-24T16:02:59.982Z"
+    "docs": [
+      {
+        "description": "API reference for CLI",
+        "link": "https://agent-sandbox.github.io/cli"
+      },
+      {
+        "description": "Getting started guide for setup and installation",
+        "link": "https://agent-sandbox.github.io/quickstart"
+      }
+    ],
+    "provider_status": "active",
+    "last_verified_at": "2026-12-04T06:29:16.145Z",
+    "reconciliation": {
+      "note": "The project is described as an open-source, Kubernetes-native runtime platform for AI agents that provides isolated sandboxes for various tasks, indicating it is still active in providing sandbox capabilities.",
+      "is_agent_sandbox": true
+    }
   },
   {
     "slug": "agentcomputer-agentcomputer",
@@ -327,98 +384,64 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.agentcomputer.ai",
-      "checked_at": "2026-11-24T16:02:43.621Z",
+      "checked_at": "2026-12-04T06:28:45.421Z",
       "http_status": 200,
       "final_url": "https://www.agentcomputer.ai/",
       "method": "HEAD"
     },
-    "logo_url": "https://www.google.com/s2/favicons?domain=agentcomputer.ai&sz=128",
+    "logo_url": "https://www.agentcomputer.ai/path/to/logo.png",
     "display_name": "AgentComputer",
     "discovery": [
       "InfraForAgents"
     ],
     "isolation": [],
-    "funding": [],
-    "last_verified_at": "2026-11-24T16:03:00.034Z"
-  },
-  {
-    "slug": "databrickssandbox",
-    "name": "AgentCoreSandbox",
-    "website": "https://docs.langchain.com/oss/python/integrations/sandboxes/databricks",
-    "profile": null,
-    "category_guess": "Open source / self-hosted sandbox",
-    "sources": [
-      "firecrawl:langchain-docs"
-    ],
-    "extra": true,
-    "website_status": "ok",
-    "website_check": {
-      "input_url": "https://docs.langchain.com/oss/python/integrations/sandboxes/databricks",
-      "checked_at": "2026-11-24T16:02:43.621Z",
-      "http_status": 200,
-      "final_url": "https://docs.langchain.com/oss/python/integrations/sandboxes/databricks",
-      "method": "HEAD"
-    },
-    "logo_url": "https://static.pepy.tech/badge/databricks-langchain/month",
-    "display_name": "AgentCoreSandbox",
-    "discovery": [
-      "langchain-docs"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Docker containers"
-    ],
     "isolation_technologies": [
-      "container",
-      "docker"
+      "firecracker"
     ],
     "funding": [],
-    "offering_type": "oss",
+    "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
     "sandbox_capabilities": [
       "linux",
-      "container"
+      "microvm"
     ],
     "docs": [
       {
-        "description": "Agent Core Sandbox documentation",
-        "link": "https://pypi.org/project/langchain-agentcore-codeinterpreter/"
+        "description": "Installation instructions for agents",
+        "link": "https://agentcomputer.ai/install.sh"
       },
       {
-        "description": "Databricks Sandbox documentation",
-        "link": "https://pypi.org/project/databricks-langchain/"
-      },
-      {
-        "description": "Daytona Sandbox documentation",
-        "link": "https://pypi.org/project/langchain-daytona/"
-      },
-      {
-        "description": "Modal Sandbox documentation",
-        "link": "https://pypi.org/project/langchain-modal/"
+        "description": "Official GitHub repository",
+        "link": "https://github.com/AgentComputerAI"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.087Z"
+    "provider_status": "active",
+    "last_verified_at": "2026-12-04T06:29:22.443Z",
+    "reconciliation": {
+      "note": "The listed URL represents an active AI agent sandbox product offering isolated Firecracker instances on bare metal hosts.",
+      "is_agent_sandbox": true
+    }
   },
   {
     "slug": "ai-sdk-sandbox-microsandbox",
     "name": "ai-sdk-sandbox-microsandbox",
-    "website": "https://ai-sdk-harness.pages.dev/docs/packages/sandbox-microsandbox",
+    "website": "https://github.com/fpasquet/ai-sdk-harness",
     "profile": null,
     "category_guess": "Other / verify category",
     "sources": [
       "npm:microvm sandbox agent"
     ],
     "extra": true,
-    "website_status": "ok",
+    "website_status": "redirect",
     "website_check": {
       "input_url": "https://ai-sdk-harness.pages.dev/docs/packages/sandbox-microsandbox",
-      "checked_at": "2026-11-24T16:02:43.622Z",
+      "checked_at": "2026-12-04T06:28:45.422Z",
       "http_status": 200,
-      "final_url": "https://ai-sdk-harness.pages.dev/docs/packages/sandbox-microsandbox",
+      "final_url": "https://ai-sdk-harness.suitebase.dev/docs/packages/sandbox-microsandbox",
       "method": "HEAD"
     },
-    "logo_url": "https://www.google.com/s2/favicons?domain=ai-sdk-harness.pages.dev&sz=128",
+    "logo_url": "https://ai-sdk-harness.pages.dev/docs/logo.png",
     "display_name": "ai-sdk-sandbox-microsandbox",
     "discovery": [
       "npm"
@@ -429,55 +452,101 @@
     ],
     "isolation_technologies": [
       "firecracker",
-      "kvm"
+      "docker",
+      "kvm",
+      "hyperv"
     ],
     "funding": [],
+    "offering_type": "oss",
+    "availability": "public",
     "sandbox_capabilities": [
-      "microvm"
+      "linux",
+      "microvm",
+      "container"
     ],
-    "last_verified_at": "2026-11-24T16:03:00.137Z"
+    "docs": [
+      {
+        "description": "Sandbox API reference",
+        "link": "https://ai-sdk-harness.pages.dev/docs/packages/sandbox-microsandbox"
+      }
+    ],
+    "provider_status": "active",
+    "last_verified_at": "2026-12-04T06:29:36.306Z",
+    "reconciliation": {
+      "corrected_from": "https://ai-sdk-harness.pages.dev/docs/packages/sandbox-microsandbox",
+      "note": "URL corrected: The product is actively documented with clear references to its capabilities and installation instructions, indicating it's still being maintained.",
+      "is_agent_sandbox": true
+    }
   },
   {
     "slug": "aio-sandbox",
     "name": "AIO Sandbox",
-    "website": "https://github.com/agent-infra/sandbox",
+    "website": "https://sandbox.agent-infra.com",
     "profile": null,
     "category_guess": "Open source / self-hosted sandbox",
     "sources": [
       "firecrawl:awesome-arjan",
-      "firecrawl:awesome-fhiltscher"
+      "firecrawl:awesome-fhiltscher",
+      "firecrawl:github-arjan-awesome-agent-sandboxes"
     ],
     "extra": true,
     "website_status": "ok",
     "website_check": {
       "input_url": "https://github.com/agent-infra/sandbox",
-      "checked_at": "2026-11-24T16:02:43.623Z",
+      "checked_at": "2026-12-04T06:28:45.422Z",
       "http_status": 200,
       "final_url": "https://github.com/agent-infra/sandbox",
       "method": "HEAD"
     },
-    "logo_url": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+    "logo_url": "https://github.com/agent-infra/sandbox/raw/main/website/docs/public/aio-icon.png",
     "display_name": "AIO Sandbox",
     "discovery": [
       "awesome-arjan"
     ],
     "isolation": [],
+    "isolation_technologies": [
+      "container",
+      "docker"
+    ],
     "funding": [],
     "offering_type": "oss",
     "availability": "public",
-    "launch_stage": "unknown",
+    "launch_stage": "ga",
+    "sandbox_capabilities": [
+      "linux",
+      "browser",
+      "desktop"
+    ],
     "docs": [
       {
-        "description": "AIO Sandbox GitHub Repository",
+        "description": "AIO Sandbox project documentation",
         "link": "https://github.com/agent-infra/sandbox"
+      },
+      {
+        "description": "API reference documentation",
+        "link": "https://sandbox.agent-infra.com/api"
+      },
+      {
+        "description": "Documentation homepage for AIO Sandbox",
+        "link": "https://sandbox.agent-infra.com/"
+      },
+      {
+        "description": "Pricing and plans details",
+        "link": "https://sandbox.agent-infra.com/pricing"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.193Z"
+    "provider_status": "active",
+    "last_verified_at": "2026-12-04T06:29:39.774Z",
+    "reconciliation": {
+      "corrected_from": "https://github.com/agent-infra/sandbox",
+      "note": "URL corrected: The GitHub repository shows active development and functionality aimed at providing sandbox capabilities for AI agents.",
+      "is_agent_sandbox": true
+    }
   },
   {
     "slug": "agentbay",
     "name": "Alibaba Cloud Agent Sandbox",
-    "website": "https://www.alibabacloud.com/en/product/agentbay",
+    "website": "https://www.alibabacloud.com",
     "profile": "https://agentsandboxes.org/sandboxes/alibaba-agentbay/",
     "category_guess": "Hosted agent sandbox",
     "sources": [
@@ -498,12 +567,12 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.alibabacloud.com/en/product/agentbay",
-      "checked_at": "2026-11-24T16:02:43.780Z",
+      "checked_at": "2026-12-04T06:28:45.585Z",
       "http_status": 200,
       "final_url": "https://www.alibabacloud.com/en/product/agentbay",
       "method": "HEAD"
     },
-    "logo_url": "https://boxyard.dev/anhur-assets/alibabacloud-com-99c51c744aef6cdc.png",
+    "logo_url": "https://img.alicdn.com/imgextra/i4/O1CN01j9UVtt1j1YbF1JAKO_!!6000000004488-2-tps-1095-510.png",
     "display_name": "Alibaba Cloud Agent Sandbox",
     "discovery": [
       "Curated index",
@@ -533,9 +602,12 @@
     "launch_stage": "ga",
     "sandbox_capabilities": [
       "linux",
+      "browser",
       "desktop",
       "microvm",
-      "container"
+      "container",
+      "gpu",
+      "mobile"
     ],
     "docs": [
       {
@@ -545,6 +617,10 @@
       {
         "description": "Alibaba Cloud Agent Sandbox overview",
         "link": "https://www.alibaba.com/cloud/agent-sandbox/overview.html"
+      },
+      {
+        "description": "Amazon Bedrock AgentCore Code Interpreter vs Alibaba Cloud Agent Sandbox",
+        "link": "https://boxyard.dev/compare/alibaba-cloud-agent-sandbox-vs-aws-agentcore-code-interpreter"
       },
       {
         "description": "Comparison between AgentBay and Alibaba Cloud Agent Sandbox",
@@ -591,20 +667,34 @@
         "link": "https://www.alibabacloud.com/help/en/agent-sandbox/product-overview/billing-overview"
       },
       {
+        "description": "Pricing and plans",
+        "link": "https://www.alibabacloud.com/help/agentbay/product-overview/agentbay-billing-instructions?spm=a2c63.p38356.0.i8"
+      },
+      {
         "description": "Pricing details for Alibaba Cloud Agent Sandbox",
         "link": "https://boxyard.dev/providers/alibaba-cloud-agent-sandbox/pricing"
+      },
+      {
+        "description": "Sandbox API reference",
+        "link": "https://www.alibabacloud.com/help/agentbay/"
       },
       {
         "description": "Third-party sandbox profile",
         "link": "https://agentsandboxes.org/sandboxes/alibaba-agentbay"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.245Z"
+    "provider_status": "active",
+    "last_verified_at": "2026-12-04T06:29:52.180Z",
+    "reconciliation": {
+      "corrected_from": "https://www.alibabacloud.com/en/product/agentbay",
+      "note": "URL corrected: The provided URL leads to a currently available AI agent sandbox product for automation and remote control across various environments.",
+      "is_agent_sandbox": true
+    }
   },
   {
     "slug": "aws-sandbox",
-    "name": "Amazon Bedrock Agent Core Code Interpreter",
-    "website": "https://aws.amazon.com/about-aws/whats-new/2026/07/aws-builder-center-sandbox",
+    "name": "Amazon Bedrock AgentCore Code Interpreter",
+    "website": "https://aws.amazon.com",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
     "sources": [
@@ -620,13 +710,13 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://aws.amazon.com/about-aws/whats-new/2026/07/aws-builder-center-sandbox",
-      "checked_at": "2026-11-24T16:02:43.802Z",
+      "checked_at": "2026-12-04T06:28:45.603Z",
       "http_status": 200,
       "final_url": "https://aws.amazon.com/about-aws/whats-new/2026/07/aws-builder-center-sandbox/",
       "method": "HEAD"
     },
-    "logo_url": "https://boxyard.dev/anhur-assets/aws-amazon-com-a0b161e37ca0e309.png",
-    "display_name": "Amazon Bedrock Agent Core Code Interpreter",
+    "logo_url": "https://aws.amazon.com/favicon.ico",
+    "display_name": "Amazon Bedrock AgentCore Code Interpreter",
     "discovery": [
       "Awesome list",
       "roost.guide",
@@ -642,6 +732,7 @@
     ],
     "isolation_technologies": [
       "firecracker",
+      "container",
       "kvm",
       "virtual_desktop",
       "managed_runtime"
@@ -652,11 +743,21 @@
     "launch_stage": "ga",
     "sandbox_capabilities": [
       "linux",
+      "browser",
       "desktop",
       "microvm",
+      "container",
       "gpu"
     ],
     "docs": [
+      {
+        "description": "AWS Builder Center Workshops",
+        "link": "https://builder.aws.com/workshops"
+      },
+      {
+        "description": "AWS Pricing",
+        "link": "https://aws.amazon.com/pricing/"
+      },
       {
         "description": "Characteristics of code interpreter sessions in Amazon Bedrock",
         "link": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/code-interpreter-session-characteristics.html"
@@ -674,6 +775,10 @@
         "link": "https://boxyard.dev/compare/aws-agentcore-code-interpreter-vs-azure-container-apps-sandboxes"
       },
       {
+        "description": "Guide for building agents using the AgentCore service",
+        "link": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/code-interpreter-building-agents.html"
+      },
+      {
         "description": "Limits and specifications for Amazon Bedrock AgentCore Code Interpreter",
         "link": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html"
       },
@@ -682,7 +787,13 @@
         "link": "https://aws.amazon.com/bedrock/agentcore/pricing/"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.301Z"
+    "provider_status": "active",
+    "last_verified_at": "2026-12-04T06:29:56.911Z",
+    "reconciliation": {
+      "corrected_from": "https://aws.amazon.com/about-aws/whats-new/2026/07/aws-builder-center-sandbox",
+      "note": "URL corrected: The product is still listed as offering free sandbox environments for builders.",
+      "is_agent_sandbox": true
+    }
   },
   {
     "slug": "amika-rigs",
@@ -697,7 +808,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.amika.dev",
-      "checked_at": "2026-11-24T16:02:44.013Z",
+      "checked_at": "2026-12-04T06:28:45.828Z",
       "http_status": 200,
       "final_url": "https://www.amika.dev/",
       "method": "HEAD"
@@ -715,7 +826,7 @@
       "managed_runtime"
     ],
     "funding": [],
-    "last_verified_at": "2026-11-24T16:03:00.353Z"
+    "last_verified_at": "2026-12-04T06:29:57.088Z"
   },
   {
     "slug": "anchor-browser",
@@ -737,7 +848,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://anchorbrowser.io",
-      "checked_at": "2026-11-24T16:02:44.321Z",
+      "checked_at": "2026-12-04T06:28:46.108Z",
       "http_status": 200,
       "final_url": "https://anchorbrowser.io/",
       "method": "HEAD"
@@ -790,7 +901,7 @@
         "link": "https://agentsandboxes.org/sandboxes/anchor-browser"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.407Z"
+    "last_verified_at": "2026-12-04T06:29:57.148Z"
   },
   {
     "slug": "apify-ai-code-sandbox",
@@ -806,7 +917,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://apify.com",
-      "checked_at": "2026-11-24T16:02:44.340Z",
+      "checked_at": "2026-12-04T06:28:46.174Z",
       "http_status": 200,
       "final_url": "https://apify.com/",
       "method": "HEAD"
@@ -859,6 +970,10 @@
         "link": "https://www.apify.com/ai-code-sandbox"
       },
       {
+        "description": "Comparison guide between Blaxel and Apify AI Code Sandbox",
+        "link": "https://boxyard.dev/compare/apify-ai-code-sandbox-vs-blaxel"
+      },
+      {
         "description": "Comparison of AWS Lambda MicroVMs vs Apify AI Code Sandbox",
         "link": "https://boxyard.dev/compare/apify-ai-code-sandbox-vs-aws-lambda-microvms"
       },
@@ -871,7 +986,7 @@
         "link": "https://docs.apify.com/actors/running/usage-and-resources"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.457Z"
+    "last_verified_at": "2026-12-04T06:29:57.207Z"
   },
   {
     "slug": "archil",
@@ -893,7 +1008,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://archil.com",
-      "checked_at": "2026-11-24T16:02:44.346Z",
+      "checked_at": "2026-12-04T06:28:46.428Z",
       "http_status": 200,
       "final_url": "https://archil.com/",
       "method": "HEAD"
@@ -943,7 +1058,7 @@
         "link": "https://agentsandboxes.org/sandboxes/archil"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.511Z"
+    "last_verified_at": "2026-12-04T06:29:57.270Z"
   },
   {
     "slug": "arker",
@@ -960,7 +1075,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://arker.ai",
-      "checked_at": "2026-11-24T16:02:44.382Z",
+      "checked_at": "2026-12-04T06:28:46.545Z",
       "http_status": 200,
       "final_url": "https://arker.ai/",
       "method": "HEAD"
@@ -976,7 +1091,7 @@
       "managed_runtime"
     ],
     "funding": [],
-    "last_verified_at": "2026-11-24T16:03:00.566Z"
+    "last_verified_at": "2026-12-04T06:29:57.333Z"
   },
   {
     "slug": "azure-container-apps-dynamic-sessions",
@@ -992,7 +1107,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://azure.microsoft.com/en-us/products/container-apps",
-      "checked_at": "2026-11-24T16:02:44.447Z",
+      "checked_at": "2026-12-04T06:28:46.560Z",
       "http_status": 200,
       "final_url": "https://azure.microsoft.com/en-us/products/container-apps",
       "method": "HEAD"
@@ -1011,7 +1126,7 @@
       "managed_runtime"
     ],
     "funding": [],
-    "last_verified_at": "2026-11-24T16:03:00.620Z"
+    "last_verified_at": "2026-12-04T06:29:57.394Z"
   },
   {
     "slug": "azure-container-apps-sandboxes",
@@ -1027,7 +1142,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://sandboxes.azure.com",
-      "checked_at": "2026-11-24T16:02:44.535Z",
+      "checked_at": "2026-12-04T06:28:46.610Z",
       "http_status": 200,
       "final_url": "https://sandboxes.azure.com/",
       "method": "HEAD"
@@ -1062,12 +1177,16 @@
     ],
     "docs": [
       {
+        "description": "Azure Container Apps Sandboxes Overview",
+        "link": "https://sandboxes.azure.com/"
+      },
+      {
         "description": "Azure Container Apps Sandboxes profile",
         "link": "https://boxyard.dev/providers/azure-container-apps-sandboxes"
       },
       {
-        "description": "Official website",
-        "link": "https://sandboxes.azure.com/"
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-azure-container-apps-sandboxes"
       },
       {
         "description": "Overview and features of Azure Container Apps Sandboxes",
@@ -1082,7 +1201,7 @@
         "link": "https://sandboxes.azure.com/docs/sandboxes/sandbox"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.670Z"
+    "last_verified_at": "2026-12-04T06:29:57.454Z"
   },
   {
     "slug": "baponi",
@@ -1109,7 +1228,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://baponi.ai",
-      "checked_at": "2026-11-24T16:02:44.573Z",
+      "checked_at": "2026-12-04T06:28:46.682Z",
       "http_status": 200,
       "final_url": "https://baponi.ai/",
       "method": "HEAD"
@@ -1149,7 +1268,7 @@
         "link": "https://agentsandboxes.org/sandboxes/baponi"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.723Z"
+    "last_verified_at": "2026-12-04T06:29:57.514Z"
   },
   {
     "slug": "baseten-sandboxes",
@@ -1171,7 +1290,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://docs.baseten.co/sandboxes/overview.md",
-      "checked_at": "2026-11-24T16:02:44.596Z",
+      "checked_at": "2026-12-04T06:28:46.694Z",
       "http_status": 200,
       "final_url": "https://docs.baseten.co/sandboxes/overview.md",
       "method": "HEAD"
@@ -1228,11 +1347,11 @@
         "link": "https://agentsandboxes.org/sandboxes/baseten-sandboxes"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.771Z"
+    "last_verified_at": "2026-12-04T06:29:57.577Z"
   },
   {
     "slug": "beam-sandboxes",
-    "name": "Beam",
+    "name": "Beam Sandboxes",
     "website": "https://www.beam.cloud",
     "profile": "https://agentsandboxes.org/sandboxes/beam/",
     "category_guess": "Hosted agent sandbox",
@@ -1259,13 +1378,13 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.beam.cloud",
-      "checked_at": "2026-11-24T16:02:44.625Z",
+      "checked_at": "2026-12-04T06:28:46.695Z",
       "http_status": 200,
       "final_url": "https://www.beam.cloud/",
       "method": "HEAD"
     },
     "logo_url": "https://boxyard.dev/anhur-assets/beam-cloud-978fe3b6ca7e559c.png",
-    "display_name": "Beam",
+    "display_name": "Beam Sandboxes",
     "discovery": [
       "Curated index",
       "Awesome list",
@@ -1313,6 +1432,14 @@
         "link": "https://beam.cloud"
       },
       {
+        "description": "Beam Sandboxes Overview",
+        "link": "https://www.beam.cloud/sandbox"
+      },
+      {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-beam"
+      },
+      {
         "description": "Configuration documentation for Beam Sandboxes",
         "link": "https://docs.beam.cloud/v2/sandbox/configuration"
       },
@@ -1341,7 +1468,7 @@
         "link": "https://agentsandboxes.org/sandboxes/beam"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.825Z"
+    "last_verified_at": "2026-12-04T06:29:57.641Z"
   },
   {
     "slug": "blaxel",
@@ -1378,7 +1505,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://blaxel.ai",
-      "checked_at": "2026-11-24T16:02:44.654Z",
+      "checked_at": "2026-12-04T06:28:46.701Z",
       "http_status": 200,
       "final_url": "https://blaxel.ai/",
       "method": "HEAD"
@@ -1450,7 +1577,7 @@
         "link": "https://agentsandboxes.org/sandboxes/blaxel"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.876Z"
+    "last_verified_at": "2026-12-04T06:29:57.700Z"
   },
   {
     "slug": "bluerock-agent-sandbox",
@@ -1469,7 +1596,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.bluerock.io",
-      "checked_at": "2026-11-24T16:02:44.684Z",
+      "checked_at": "2026-12-04T06:28:46.730Z",
       "http_status": 200,
       "final_url": "https://www.bluerock.io/",
       "method": "HEAD"
@@ -1496,7 +1623,7 @@
         "link": "https://www.bluerock.io/products/agent-sandbox"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.933Z"
+    "last_verified_at": "2026-12-04T06:29:57.762Z"
   },
   {
     "slug": "boat",
@@ -1522,7 +1649,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://boat.dev",
-      "checked_at": "2026-11-24T16:02:44.723Z",
+      "checked_at": "2026-12-04T06:28:46.801Z",
       "http_status": 200,
       "final_url": "https://boat.dev/",
       "method": "HEAD"
@@ -1586,7 +1713,7 @@
         "link": "https://agentsandboxes.org/sandboxes/boat"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:00.983Z"
+    "last_verified_at": "2026-12-04T06:29:57.822Z"
   },
   {
     "slug": "boxd",
@@ -1609,7 +1736,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://boxd.sh",
-      "checked_at": "2026-11-24T16:02:44.796Z",
+      "checked_at": "2026-12-04T06:28:46.872Z",
       "http_status": 200,
       "final_url": "https://boxd.sh/",
       "method": "HEAD"
@@ -1636,7 +1763,7 @@
     "sandbox_capabilities": [
       "microvm"
     ],
-    "last_verified_at": "2026-11-24T16:03:01.039Z"
+    "last_verified_at": "2026-12-04T06:29:57.884Z"
   },
   {
     "slug": "brimble",
@@ -1653,7 +1780,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://brimble.io",
-      "checked_at": "2026-11-24T16:02:44.818Z",
+      "checked_at": "2026-12-04T06:28:46.888Z",
       "http_status": 200,
       "final_url": "https://www.brimble.io/",
       "method": "HEAD"
@@ -1678,9 +1805,13 @@
       {
         "description": "Brimble Sandboxes homepage",
         "link": "https://www.brimble.io/sandboxes"
+      },
+      {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-brimble-sandboxes"
       }
     ],
-    "last_verified_at": "2026-11-24T16:03:01.088Z"
+    "last_verified_at": "2026-12-04T06:29:57.947Z"
   },
   {
     "slug": "browser-use-cloud",
@@ -1702,7 +1833,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://browser-use.com",
-      "checked_at": "2026-11-24T16:02:44.819Z",
+      "checked_at": "2026-12-04T06:28:46.931Z",
       "http_status": 200,
       "final_url": "https://browser-use.com/",
       "method": "HEAD"
@@ -1775,7 +1906,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.browserbase.com",
-      "checked_at": "2026-11-24T16:02:44.929Z",
+      "checked_at": "2026-12-04T06:28:46.955Z",
       "http_status": 200,
       "final_url": "https://www.browserbase.com/",
       "method": "HEAD"
@@ -1851,7 +1982,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.browserless.io",
-      "checked_at": "2026-11-24T16:02:44.991Z",
+      "checked_at": "2026-12-04T06:28:47.009Z",
       "http_status": 200,
       "final_url": "https://www.browserless.io/",
       "method": "HEAD"
@@ -1915,7 +2046,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://buddy.works/sandboxes",
-      "checked_at": "2026-11-24T16:02:45.020Z",
+      "checked_at": "2026-12-04T06:28:47.049Z",
       "http_status": 200,
       "final_url": "https://buddy.works/sandboxes",
       "method": "HEAD"
@@ -1943,12 +2074,16 @@
     ],
     "docs": [
       {
+        "description": "Buddy Sandboxes Overview",
+        "link": "https://buddy.works/sandboxes"
+      },
+      {
         "description": "Buddy Sandboxes provide persistent VMs for coding.",
         "link": "https://boxyard.dev/providers/buddy-sandboxes"
       },
       {
-        "description": "Official site",
-        "link": "https://buddy.works/sandboxes"
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-buddy-sandboxes"
       }
     ],
     "last_verified_at": "2026-11-21T20:13:34.088Z"
@@ -1966,7 +2101,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.byteplus.com/en/solutions/ai-cloud-native-sandbox",
-      "checked_at": "2026-11-24T16:02:45.027Z",
+      "checked_at": "2026-12-04T06:28:47.097Z",
       "http_status": 200,
       "final_url": "https://www.byteplus.com/en/solutions/ai-cloud-native-sandbox",
       "method": "HEAD"
@@ -1997,12 +2132,16 @@
     ],
     "docs": [
       {
+        "description": "BytePlus AI Cloud Native Sandbox Overview",
+        "link": "https://www.byteplus.com/en/solutions/ai-cloud-native-sandbox"
+      },
+      {
         "description": "BytePlus AI Cloud Native Sandbox profile",
         "link": "https://boxyard.dev/providers/byteplus-cloud-sandbox"
       },
       {
-        "description": "Official website",
-        "link": "https://www.byteplus.com/en/solutions/ai-cloud-native-sandbox"
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-byteplus-cloud-sandbox"
       }
     ]
   },
@@ -2032,11 +2171,11 @@
       "firecrawl:roost-providers-celesto"
     ],
     "extra": true,
-    "website_status": "broken",
+    "website_status": "ok",
     "website_check": {
       "input_url": "https://celesto.ai",
-      "checked_at": "2026-11-24T16:02:45.159Z",
-      "http_status": 429,
+      "checked_at": "2026-12-04T06:28:47.098Z",
+      "http_status": 200,
       "final_url": "https://celesto.ai/",
       "method": "HEAD"
     },
@@ -2120,7 +2259,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
-      "checked_at": "2026-11-24T16:02:45.182Z",
+      "checked_at": "2026-12-04T06:28:47.197Z",
       "http_status": 200,
       "final_url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
       "method": "HEAD"
@@ -2190,7 +2329,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://developers.cloudflare.com/sandbox",
-      "checked_at": "2026-11-24T16:02:45.224Z",
+      "checked_at": "2026-12-04T06:28:47.255Z",
       "http_status": 200,
       "final_url": "https://developers.cloudflare.com/sandbox/",
       "method": "HEAD"
@@ -2214,6 +2353,8 @@
       "Container sandbox",
       "Docker containers",
       "KVM hardware VM",
+      "Cloud Hypervisor",
+      "WASM / isolate runtime",
       "Remote browser"
     ],
     "isolation_technologies": [
@@ -2221,6 +2362,8 @@
       "container",
       "docker",
       "kvm",
+      "cloud_hypervisor",
+      "wasm_isolate",
       "remote_browser"
     ],
     "funding": [
@@ -2232,7 +2375,8 @@
     "sandbox_capabilities": [
       "linux",
       "microvm",
-      "container"
+      "container",
+      "edge"
     ],
     "docs": [
       {
@@ -2256,12 +2400,20 @@
         "link": "https://github.com/cloudflare/sandbox-sdk"
       },
       {
+        "description": "Overview of Cloudflare Sandbox",
+        "link": "https://cloudflare.com/sandbox/"
+      },
+      {
         "description": "Pricing / billing",
         "link": "https://developers.cloudflare.com/containers/pricing"
       },
       {
         "description": "Pricing / billing",
         "link": "https://developers.cloudflare.com/browser-run/pricing"
+      },
+      {
+        "description": "Pricing for Cloudflare Sandbox",
+        "link": "https://cloudflare.com/sandbox/pricing"
       },
       {
         "description": "Sandbox SDK documentation",
@@ -2289,7 +2441,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://coasty.ai/platform/",
-      "checked_at": "2026-11-24T16:02:45.372Z",
+      "checked_at": "2026-12-04T06:28:47.357Z",
       "http_status": 200,
       "final_url": "https://coasty.ai/platform/",
       "method": "HEAD"
@@ -2326,7 +2478,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://codapi.org",
-      "checked_at": "2026-11-24T16:02:45.388Z",
+      "checked_at": "2026-12-04T06:28:47.382Z",
       "http_status": 200,
       "final_url": "https://codapi.org/",
       "method": "HEAD"
@@ -2393,7 +2545,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://coder.com",
-      "checked_at": "2026-11-24T16:02:45.429Z",
+      "checked_at": "2026-12-04T06:28:47.383Z",
       "http_status": 200,
       "final_url": "https://coder.com/",
       "method": "HEAD"
@@ -2469,7 +2621,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://learn.chatgpt.com/docs/sandboxing",
-      "checked_at": "2026-11-24T16:02:45.472Z",
+      "checked_at": "2026-12-04T06:28:47.440Z",
       "http_status": 200,
       "final_url": "https://learn.chatgpt.com/docs/sandboxing",
       "method": "HEAD"
@@ -2525,7 +2677,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://collimate.ai",
-      "checked_at": "2026-11-24T16:02:45.532Z",
+      "checked_at": "2026-12-04T06:28:47.455Z",
       "http_status": 200,
       "final_url": "https://collimate.ai/",
       "method": "HEAD"
@@ -2565,7 +2717,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://controlplane.com/platform/ai-agents",
-      "checked_at": "2026-11-24T16:02:45.553Z",
+      "checked_at": "2026-12-04T06:28:47.542Z",
       "http_status": 200,
       "final_url": "https://controlplane.com/platform/ai-agents",
       "method": "HEAD"
@@ -2645,7 +2797,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://createos.sh",
-      "checked_at": "2026-11-24T16:02:45.580Z",
+      "checked_at": "2026-12-04T06:28:47.567Z",
       "http_status": 200,
       "final_url": "https://createos.sh/",
       "method": "HEAD"
@@ -2699,7 +2851,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://cua.ai",
-      "checked_at": "2026-11-24T16:02:45.603Z",
+      "checked_at": "2026-12-04T06:28:47.580Z",
       "http_status": 200,
       "final_url": "https://cua.ai/",
       "method": "HEAD"
@@ -2764,7 +2916,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://cubesandbox.com",
-      "checked_at": "2026-11-24T16:02:45.627Z",
+      "checked_at": "2026-12-04T06:28:47.597Z",
       "http_status": 200,
       "final_url": "https://cubesandbox.com/",
       "method": "HEAD"
@@ -2783,6 +2935,84 @@
       "managed_runtime"
     ],
     "funding": []
+  },
+  {
+    "slug": "databrickssandbox",
+    "name": "DatabricksSandbox",
+    "website": "https://docs.langchain.com/oss/python/integrations/sandboxes/databricks",
+    "profile": null,
+    "category_guess": "Open source / self-hosted sandbox",
+    "sources": [
+      "firecrawl:langchain-docs"
+    ],
+    "extra": true,
+    "website_status": "ok",
+    "website_check": {
+      "input_url": "https://docs.langchain.com/oss/python/integrations/sandboxes/databricks",
+      "checked_at": "2026-12-04T06:28:45.421Z",
+      "http_status": 200,
+      "final_url": "https://docs.langchain.com/oss/python/integrations/sandboxes/databricks",
+      "method": "HEAD"
+    },
+    "logo_url": "https://www.databricks.com/logo.png",
+    "display_name": "DatabricksSandbox",
+    "discovery": [
+      "langchain-docs"
+    ],
+    "isolation": [
+      "Container sandbox",
+      "Docker containers"
+    ],
+    "isolation_technologies": [
+      "firecracker",
+      "container",
+      "docker"
+    ],
+    "funding": [],
+    "offering_type": "hybrid",
+    "availability": "public",
+    "launch_stage": "ga",
+    "sandbox_capabilities": [
+      "linux",
+      "browser",
+      "container"
+    ],
+    "docs": [
+      {
+        "description": "Agent Core Sandbox documentation",
+        "link": "https://pypi.org/project/langchain-agentcore-codeinterpreter/"
+      },
+      {
+        "description": "Complete documentation index.",
+        "link": "https://docs.langchain.com/llms.txt"
+      },
+      {
+        "description": "Databricks Sandbox documentation",
+        "link": "https://pypi.org/project/databricks-langchain/"
+      },
+      {
+        "description": "Databricks Sandbox Documentation",
+        "link": "https://docs.langchain.com/oss/python/integrations/sandboxes/databricks"
+      },
+      {
+        "description": "Daytona Sandbox documentation",
+        "link": "https://pypi.org/project/langchain-daytona/"
+      },
+      {
+        "description": "Modal Sandbox documentation",
+        "link": "https://pypi.org/project/langchain-modal/"
+      },
+      {
+        "description": "Pricing and plans.",
+        "link": "https://www.databricks.com/pricing"
+      }
+    ],
+    "provider_status": "active",
+    "last_verified_at": "2026-12-04T06:29:30.399Z",
+    "reconciliation": {
+      "note": "The DatabricksSandbox is described as a managed, isolated compute environment on the Databricks platform.",
+      "is_agent_sandbox": true
+    }
   },
   {
     "slug": "datalayer-runtimes",
@@ -2804,7 +3034,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://datalayer.ai",
-      "checked_at": "2026-11-24T16:02:45.699Z",
+      "checked_at": "2026-12-04T06:28:47.608Z",
       "http_status": 200,
       "final_url": "https://datalayer.ai/",
       "method": "HEAD"
@@ -2884,7 +3114,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.daytona.io",
-      "checked_at": "2026-11-24T16:02:45.777Z",
+      "checked_at": "2026-12-04T06:28:47.675Z",
       "http_status": 200,
       "final_url": "https://www.daytona.io/",
       "method": "HEAD"
@@ -2999,7 +3229,7 @@
     "website_status": "broken",
     "website_check": {
       "input_url": "https://declaw.ai",
-      "checked_at": "2026-11-24T16:02:45.788Z",
+      "checked_at": "2026-12-04T06:28:47.697Z",
       "method": "HEAD",
       "error": "fetch failed"
     },
@@ -3030,7 +3260,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://dedaluslabs.ai",
-      "checked_at": "2026-11-24T16:02:45.836Z",
+      "checked_at": "2026-12-04T06:28:47.709Z",
       "http_status": 200,
       "final_url": "https://www.dedaluslabs.ai/",
       "method": "HEAD"
@@ -3080,7 +3310,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://deno.com/deploy/sandbox",
-      "checked_at": "2026-11-24T16:02:45.884Z",
+      "checked_at": "2026-12-04T06:28:47.734Z",
       "http_status": 200,
       "final_url": "https://deno.com/deploy/sandbox",
       "method": "HEAD"
@@ -3154,7 +3384,7 @@
     "website_status": "broken",
     "website_check": {
       "input_url": "https://docs.deno.com/sandboxes",
-      "checked_at": "2026-11-24T16:02:45.940Z",
+      "checked_at": "2026-12-04T06:28:47.876Z",
       "http_status": 404,
       "final_url": "https://docs.deno.com/sandboxes",
       "method": "HEAD"
@@ -3198,7 +3428,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://depot.dev/docs/sandboxes/overview",
-      "checked_at": "2026-11-24T16:02:45.956Z",
+      "checked_at": "2026-12-04T06:28:47.926Z",
       "http_status": 200,
       "final_url": "https://depot.dev/docs/sandboxes/overview",
       "method": "HEAD"
@@ -3237,6 +3467,10 @@
     ],
     "docs": [
       {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-depot"
+      },
+      {
         "description": "Depot Sandboxes homepage",
         "link": "https://depot.dev/docs/sandboxes/overview"
       },
@@ -3270,7 +3504,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://developers.openai.com/api/docs/guides/tools-code-interpreter",
-      "checked_at": "2026-11-24T16:02:46.014Z",
+      "checked_at": "2026-12-04T06:28:47.931Z",
       "http_status": 200,
       "final_url": "https://developers.openai.com/api/docs/guides/tools-code-interpreter",
       "method": "HEAD"
@@ -3321,7 +3555,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://dexto.ai",
-      "checked_at": "2026-11-24T16:02:46.015Z",
+      "checked_at": "2026-12-04T06:28:47.941Z",
       "http_status": 200,
       "final_url": "https://dexto.ai/",
       "method": "HEAD"
@@ -3361,7 +3595,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.digitalocean.com/products/managed-agents",
-      "checked_at": "2026-11-24T16:02:46.045Z",
+      "checked_at": "2026-12-04T06:28:47.953Z",
       "http_status": 200,
       "final_url": "https://www.digitalocean.com/products/managed-agents",
       "method": "HEAD"
@@ -3437,7 +3671,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.docker.com/press-release/cloud-sandboxes-extending-secure-ai-agent-isolation-beyond-the-laptop",
-      "checked_at": "2026-11-24T16:02:46.103Z",
+      "checked_at": "2026-12-04T06:28:47.986Z",
       "http_status": 200,
       "final_url": "https://www.docker.com/press-release/cloud-sandboxes-extending-secure-ai-agent-isolation-beyond-the-laptop/",
       "method": "HEAD"
@@ -3518,7 +3752,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://docs.docker.com/ai/sandboxes",
-      "checked_at": "2026-11-24T16:02:46.146Z",
+      "checked_at": "2026-12-04T06:28:48.014Z",
       "http_status": 200,
       "final_url": "https://docs.docker.com/ai/sandboxes",
       "method": "HEAD"
@@ -3591,7 +3825,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://soulteary.com/2023/07/25/open-source-implementation-of-openai-code-interpreter-gpt-code-ui.html",
-      "checked_at": "2026-11-24T16:02:46.209Z",
+      "checked_at": "2026-12-04T06:28:48.040Z",
       "http_status": 200,
       "final_url": "https://soulteary.com/2023/07/25/open-source-implementation-of-openai-code-interpreter-gpt-code-ui.html",
       "method": "HEAD"
@@ -3616,8 +3850,115 @@
     ]
   },
   {
-    "slug": "e2b",
+    "slug": "e2b-docs",
     "name": "E2B",
+    "website": "https://docs.e2b.dev/sandbox/persistence",
+    "profile": null,
+    "category_guess": "Hosted agent sandbox",
+    "sources": [
+      "firecrawl:fly-agent-providers",
+      "firecrawl:fly-learn-agent-sandbox-providers"
+    ],
+    "extra": true,
+    "website_status": "ok",
+    "website_check": {
+      "input_url": "https://docs.e2b.dev/sandbox/persistence",
+      "checked_at": "2026-12-04T06:28:54.864Z",
+      "http_status": 200,
+      "final_url": "https://docs.e2b.dev/sandbox/persistence",
+      "method": "HEAD"
+    },
+    "logo_url": "https://docs.e2b.dev/img/logo.png",
+    "display_name": "E2B",
+    "discovery": [
+      "fly-agent-providers",
+      "fly-learn-agent-sandbox-providers"
+    ],
+    "isolation": [
+      "Firecracker microVM",
+      "Virtual desktop"
+    ],
+    "isolation_technologies": [
+      "firecracker",
+      "virtual_desktop"
+    ],
+    "funding": [],
+    "offering_type": "hosted",
+    "availability": "public",
+    "launch_stage": "ga",
+    "sandbox_capabilities": [
+      "linux",
+      "desktop"
+    ],
+    "docs": [
+      {
+        "description": "Billing and limits",
+        "link": "https://docs.e2b.dev/billing"
+      },
+      {
+        "description": "Sandbox persistence",
+        "link": "https://docs.e2b.dev/sandbox/persistence"
+      }
+    ]
+  },
+  {
+    "slug": "e2b-sandbox",
+    "name": "E2B Sandbox",
+    "website": "https://e2b-sandbox.com",
+    "profile": null,
+    "category_guess": "Discovered",
+    "sources": [
+      "mention:site:medium.com we use e2b for agent sandboxes",
+      "discovery:mention"
+    ],
+    "extra": true,
+    "website_status": "broken",
+    "website_check": {
+      "input_url": "https://e2b-sandbox.com",
+      "checked_at": "2026-12-04T06:28:54.963Z",
+      "method": "HEAD",
+      "error": "fetch failed"
+    },
+    "logo_url": "https://e2b-sandbox.com/logo.png",
+    "display_name": "E2B Sandbox",
+    "discovery": [
+      "mention",
+      "discovery"
+    ],
+    "isolation": [
+      "gVisor",
+      "Container sandbox",
+      "Browser isolation",
+      "Remote browser"
+    ],
+    "isolation_technologies": [
+      "gvisor",
+      "container",
+      "browser_isolation",
+      "remote_browser"
+    ],
+    "funding": [],
+    "offering_type": "hosted",
+    "availability": "public",
+    "launch_stage": "ga",
+    "sandbox_capabilities": [
+      "linux",
+      "browser"
+    ],
+    "docs": [
+      {
+        "description": "Pricing and plans",
+        "link": "https://e2b-sandbox.com/pricing"
+      },
+      {
+        "description": "Sandbox API reference",
+        "link": "https://e2b-sandbox.com/docs/api"
+      }
+    ]
+  },
+  {
+    "slug": "e2b",
+    "name": "E2BSandbox",
     "website": "https://e2b.dev",
     "profile": "https://agentsandboxes.org/sandboxes/e2b/",
     "category_guess": "Hosted sandbox platforms",
@@ -3662,13 +4003,13 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://e2b.dev",
-      "checked_at": "2026-11-24T16:02:46.243Z",
+      "checked_at": "2026-12-04T06:28:48.090Z",
       "http_status": 200,
       "final_url": "https://e2b.dev/",
       "method": "HEAD"
     },
     "logo_url": "https://boxyard.dev/anhur-assets/e2b-dev-8db0650e4123d9bb.png",
-    "display_name": "E2B",
+    "display_name": "E2BSandbox",
     "discovery": [
       "Curated index",
       "Awesome list",
@@ -3776,7 +4117,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox",
-      "checked_at": "2026-11-24T16:02:46.282Z",
+      "checked_at": "2026-12-04T06:28:48.114Z",
       "http_status": 200,
       "final_url": "https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox",
       "method": "HEAD"
@@ -3787,10 +4128,12 @@
       "github-topic-ai-sandbox"
     ],
     "isolation": [
-      "Container sandbox"
+      "Container sandbox",
+      "Docker containers"
     ],
     "isolation_technologies": [
-      "container"
+      "container",
+      "docker"
     ],
     "funding": [],
     "offering_type": "oss",
@@ -3820,7 +4163,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://eqvps.com/en/sandboxes",
-      "checked_at": "2026-11-24T16:02:46.286Z",
+      "checked_at": "2026-12-04T06:28:48.119Z",
       "http_status": 200,
       "final_url": "https://eqvps.com/en/sandboxes",
       "method": "HEAD"
@@ -3848,12 +4191,16 @@
     ],
     "docs": [
       {
-        "description": "EQVPS Sandboxes profile",
-        "link": "https://boxyard.dev/providers/eqvps-sandboxes"
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-eqvps-sandboxes"
       },
       {
-        "description": "Official website",
+        "description": "EQVPS Sandboxes Overview",
         "link": "https://eqvps.com/en/sandboxes"
+      },
+      {
+        "description": "EQVPS Sandboxes profile",
+        "link": "https://boxyard.dev/providers/eqvps-sandboxes"
       }
     ]
   },
@@ -3883,7 +4230,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://exe.dev",
-      "checked_at": "2026-11-24T16:02:46.365Z",
+      "checked_at": "2026-12-04T06:28:48.150Z",
       "http_status": 200,
       "final_url": "https://exe.dev/",
       "method": "HEAD"
@@ -3970,7 +4317,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.freestyle.sh",
-      "checked_at": "2026-11-24T16:02:46.366Z",
+      "checked_at": "2026-12-04T06:28:48.242Z",
       "http_status": 200,
       "final_url": "https://www.freestyle.sh/",
       "method": "HEAD"
@@ -4023,7 +4370,7 @@
         "link": "https://docs.runloop.ai/docs/transitions/overview"
       },
       {
-        "description": "Freestyle documentation",
+        "description": "Freestyle documentation for full Linux KVM VMs.",
         "link": "https://freestyle.sh"
       },
       {
@@ -4055,7 +4402,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://aistudio.google.com/docs/code-execution",
-      "checked_at": "2026-11-24T16:02:46.431Z",
+      "checked_at": "2026-12-04T06:28:48.249Z",
       "http_status": 200,
       "final_url": "https://aistudio.google.com/docs/code-execution",
       "method": "HEAD"
@@ -4108,7 +4455,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/sandbox/code-execution-overview",
-      "checked_at": "2026-11-24T16:02:46.523Z",
+      "checked_at": "2026-12-04T06:28:48.250Z",
       "http_status": 200,
       "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/sandbox/code-execution-overview",
       "method": "HEAD"
@@ -4137,6 +4484,10 @@
     ],
     "docs": [
       {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-google-agent-platform-code-execution"
+      },
+      {
         "description": "Documentation hub",
         "link": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/sandbox"
       },
@@ -4149,12 +4500,12 @@
         "link": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/sandbox/code-execution-quickstart"
       },
       {
-        "description": "Gemini Enterprise Agent Platform Code Execution profile",
-        "link": "https://boxyard.dev/providers/google-agent-platform-code-execution"
+        "description": "Gemini Enterprise Agent Platform Code Execution Overview",
+        "link": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/sandbox/code-execution-overview"
       },
       {
-        "description": "Official documentation",
-        "link": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/sandbox/code-execution-overview"
+        "description": "Gemini Enterprise Agent Platform Code Execution profile",
+        "link": "https://boxyard.dev/providers/google-agent-platform-code-execution"
       },
       {
         "description": "Pricing / billing",
@@ -4186,7 +4537,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces",
-      "checked_at": "2026-11-24T16:02:46.552Z",
+      "checked_at": "2026-12-04T06:28:48.253Z",
       "http_status": 200,
       "final_url": "https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces",
       "method": "HEAD"
@@ -4262,7 +4613,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://glot.io",
-      "checked_at": "2026-11-24T16:02:46.560Z",
+      "checked_at": "2026-12-04T06:28:48.254Z",
       "http_status": 200,
       "final_url": "https://glot.io/",
       "method": "HEAD"
@@ -4329,9 +4680,9 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
-      "checked_at": "2026-11-24T16:02:46.576Z",
+      "checked_at": "2026-12-04T06:28:48.363Z",
       "http_status": 200,
-      "final_url": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
+      "final_url": "https://cloud.google.com/gemini/platform",
       "method": "HEAD"
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=cloud.google.com&sz=128",
@@ -4355,7 +4706,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://fullstack-agent-ui.vercel.app",
-      "checked_at": "2026-11-24T16:02:46.705Z",
+      "checked_at": "2026-12-04T06:28:48.388Z",
       "http_status": 200,
       "final_url": "https://fullstack-agent-ui.vercel.app/login?next=%2F",
       "method": "HEAD"
@@ -4397,7 +4748,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://hopx.ai",
-      "checked_at": "2026-11-24T16:02:46.819Z",
+      "checked_at": "2026-12-04T06:28:48.572Z",
       "http_status": 200,
       "final_url": "https://hopx.ai/",
       "method": "HEAD"
@@ -4478,7 +4829,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://huggingface.co/docs/huggingface_hub/main/en/guides/sandbox",
-      "checked_at": "2026-11-24T16:02:46.885Z",
+      "checked_at": "2026-12-04T06:28:48.762Z",
       "http_status": 200,
       "final_url": "https://huggingface.co/docs/huggingface_hub/main/en/guides/sandbox",
       "method": "HEAD"
@@ -4493,13 +4844,17 @@
       "Firecracker microVM",
       "Container sandbox",
       "Docker containers",
-      "KVM hardware VM"
+      "KVM hardware VM",
+      "Browser isolation",
+      "Remote browser"
     ],
     "isolation_technologies": [
       "firecracker",
       "container",
       "docker",
-      "kvm"
+      "kvm",
+      "browser_isolation",
+      "remote_browser"
     ],
     "funding": [],
     "offering_type": "hosted",
@@ -4507,6 +4862,7 @@
     "launch_stage": "ga",
     "sandbox_capabilities": [
       "linux",
+      "browser",
       "microvm",
       "container",
       "gpu"
@@ -4515,6 +4871,10 @@
       {
         "description": "Comparison between Blaxel and Hugging Face Sandboxes",
         "link": "https://boxyard.dev/compare/blaxel-vs-hugging-face-sandbox"
+      },
+      {
+        "description": "Hugging Face Sandboxes documentation",
+        "link": "https://huggingface.co/docs/hub/sandboxes"
       }
     ]
   },
@@ -4538,7 +4898,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://hyperbeam.com",
-      "checked_at": "2026-11-24T16:02:46.907Z",
+      "checked_at": "2026-12-04T06:28:48.763Z",
       "http_status": 200,
       "final_url": "https://hyperbeam.com/",
       "method": "HEAD"
@@ -4615,7 +4975,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.hyperbrowser.ai",
-      "checked_at": "2026-11-24T16:02:46.931Z",
+      "checked_at": "2026-12-04T06:28:48.783Z",
       "http_status": 200,
       "final_url": "https://www.hyperbrowser.ai/",
       "method": "HEAD"
@@ -4627,10 +4987,12 @@
       "boxyard.dev"
     ],
     "isolation": [
+      "Firecracker microVM",
       "Virtual desktop",
       "Remote browser"
     ],
     "isolation_technologies": [
+      "firecracker",
       "virtual_desktop",
       "remote_browser"
     ],
@@ -4643,6 +5005,10 @@
       "gpu"
     ],
     "docs": [
+      {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-hyperbrowser-sandboxes"
+      },
       {
         "description": "Documentation hub",
         "link": "https://hyperbrowser.ai/docs"
@@ -4664,12 +5030,12 @@
         "link": "https://hyperbrowser.ai/docs/sessions/regions.md"
       },
       {
-        "description": "Hyperbrowser Sandboxes profile",
-        "link": "https://boxyard.dev/providers/hyperbrowser-sandboxes"
+        "description": "Hyperbrowser Sandboxes Homepage",
+        "link": "https://www.hyperbrowser.ai/sandboxes"
       },
       {
-        "description": "Official website",
-        "link": "https://www.hyperbrowser.ai/sandboxes"
+        "description": "Hyperbrowser Sandboxes profile",
+        "link": "https://boxyard.dev/providers/hyperbrowser-sandboxes"
       },
       {
         "description": "Pricing / billing",
@@ -4697,7 +5063,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://instabox.sh",
-      "checked_at": "2026-11-24T16:02:46.946Z",
+      "checked_at": "2026-12-04T06:28:48.878Z",
       "http_status": 200,
       "final_url": "https://instabox.sh/",
       "method": "HEAD"
@@ -4744,7 +5110,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://instavm.io",
-      "checked_at": "2026-11-24T16:02:46.979Z",
+      "checked_at": "2026-12-04T06:28:48.947Z",
       "http_status": 200,
       "final_url": "https://instavm.io/",
       "method": "HEAD"
@@ -4814,7 +5180,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.tryisle.com",
-      "checked_at": "2026-11-24T16:02:47.088Z",
+      "checked_at": "2026-12-04T06:28:48.960Z",
       "http_status": 200,
       "final_url": "https://www.tryisle.com/",
       "method": "HEAD"
@@ -4858,7 +5224,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://islo.dev",
-      "checked_at": "2026-11-24T16:02:47.110Z",
+      "checked_at": "2026-12-04T06:28:48.967Z",
       "http_status": 200,
       "final_url": "https://islo.dev/",
       "method": "HEAD"
@@ -4926,7 +5292,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://isorun.ai",
-      "checked_at": "2026-11-24T16:02:47.141Z",
+      "checked_at": "2026-12-04T06:28:49.025Z",
       "http_status": 200,
       "final_url": "https://isorun.ai/",
       "method": "HEAD"
@@ -4966,7 +5332,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.jdoodle.com/compiler-api",
-      "checked_at": "2026-11-24T16:02:47.148Z",
+      "checked_at": "2026-12-04T06:28:49.069Z",
       "http_status": 200,
       "final_url": "https://www.jdoodle.com/compiler-api",
       "method": "HEAD"
@@ -5032,7 +5398,7 @@
     "website_status": "broken",
     "website_check": {
       "input_url": "https://jilebi.ai",
-      "checked_at": "2026-11-24T16:02:47.153Z",
+      "checked_at": "2026-12-04T06:28:49.085Z",
       "http_status": 403,
       "final_url": "https://jilebi.ai/",
       "method": "HEAD"
@@ -5066,7 +5432,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://judge0.com",
-      "checked_at": "2026-11-24T16:02:47.186Z",
+      "checked_at": "2026-12-04T06:28:49.113Z",
       "http_status": 200,
       "final_url": "https://judge0.com/",
       "method": "HEAD"
@@ -5136,7 +5502,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://kasm.com",
-      "checked_at": "2026-11-24T16:02:47.292Z",
+      "checked_at": "2026-12-04T06:28:49.183Z",
       "http_status": 200,
       "final_url": "https://kasm.com/",
       "method": "HEAD"
@@ -5191,7 +5557,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://kedge.dev",
-      "checked_at": "2026-11-24T16:02:47.341Z",
+      "checked_at": "2026-12-04T06:28:49.188Z",
       "http_status": 200,
       "final_url": "https://kedge.dev/",
       "method": "HEAD"
@@ -5230,7 +5596,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.kernel.sh",
-      "checked_at": "2026-11-24T16:02:47.355Z",
+      "checked_at": "2026-12-04T06:28:49.195Z",
       "http_status": 200,
       "final_url": "https://www.kernel.sh/",
       "method": "HEAD"
@@ -5310,7 +5676,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.koyeb.com/pricing",
-      "checked_at": "2026-11-24T16:02:47.378Z",
+      "checked_at": "2026-12-04T06:28:49.200Z",
       "http_status": 200,
       "final_url": "https://www.koyeb.com/pricing",
       "method": "HEAD"
@@ -5394,13 +5760,14 @@
       "manual:name-audit",
       "InfraForAgents",
       "firecrawl:awesome-arjan",
-      "firecrawl:awesome-fhiltscher"
+      "firecrawl:awesome-fhiltscher",
+      "firecrawl:github-arjan-awesome-agent-sandboxes"
     ],
     "extra": true,
     "website_status": "ok",
     "website_check": {
       "input_url": "https://agent-sandbox.sigs.k8s.io/",
-      "checked_at": "2026-11-24T16:02:47.426Z",
+      "checked_at": "2026-12-04T06:28:49.246Z",
       "http_status": 200,
       "final_url": "https://agent-sandbox.sigs.k8s.io/",
       "method": "HEAD"
@@ -5412,7 +5779,8 @@
       "agentsandboxes.org",
       "Manual curation",
       "awesome-arjan",
-      "awesome-fhiltscher"
+      "awesome-fhiltscher",
+      "github-arjan-awesome-agent-sandboxes"
     ],
     "isolation": [
       "Firecracker microVM",
@@ -5470,7 +5838,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.langchain.com/langsmith/sandboxes",
-      "checked_at": "2026-11-24T16:02:47.534Z",
+      "checked_at": "2026-12-04T06:28:49.358Z",
       "http_status": 200,
       "final_url": "https://www.langchain.com/langsmith/sandboxes",
       "method": "HEAD"
@@ -5502,12 +5870,16 @@
     ],
     "docs": [
       {
-        "description": "LangSmith Sandboxes profile",
-        "link": "https://boxyard.dev/providers/langsmith-sandboxes"
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-langsmith-sandboxes"
       },
       {
-        "description": "Official website",
+        "description": "LangSmith Sandboxes Overview",
         "link": "https://www.langchain.com/langsmith/sandboxes"
+      },
+      {
+        "description": "LangSmith Sandboxes profile",
+        "link": "https://boxyard.dev/providers/langsmith-sandboxes"
       }
     ]
   },
@@ -5532,7 +5904,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://leap0.dev",
-      "checked_at": "2026-11-24T16:02:47.609Z",
+      "checked_at": "2026-12-04T06:28:49.384Z",
       "http_status": 200,
       "final_url": "https://leap0.dev/",
       "method": "HEAD"
@@ -5603,7 +5975,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://lightning.ai/docs/platform/build/sandbox",
-      "checked_at": "2026-11-24T16:02:47.613Z",
+      "checked_at": "2026-12-04T06:28:49.393Z",
       "http_status": 200,
       "final_url": "https://lightning.ai/docs/platform/build/sandbox",
       "method": "HEAD"
@@ -5676,7 +6048,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://lightpanda.io",
-      "checked_at": "2026-11-24T16:02:47.653Z",
+      "checked_at": "2026-12-04T06:28:49.441Z",
       "http_status": 200,
       "final_url": "https://lightpanda.io/",
       "method": "HEAD"
@@ -5745,7 +6117,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://lizard.build/sandboxes",
-      "checked_at": "2026-11-24T16:02:47.671Z",
+      "checked_at": "2026-12-04T06:28:49.495Z",
       "http_status": 200,
       "final_url": "https://lizard.build/",
       "method": "HEAD"
@@ -5777,12 +6149,12 @@
     ],
     "docs": [
       {
-        "description": "Lizard Sandboxes Documentation",
-        "link": "https://lizard.build/docs"
+        "description": "Lizard Sandboxes documentation",
+        "link": "https://lizard.build/sandboxes"
       },
       {
-        "description": "Lizard Sandboxes homepage",
-        "link": "https://lizard.build/sandboxes"
+        "description": "Lizard Sandboxes Documentation",
+        "link": "https://lizard.build/docs"
       }
     ]
   },
@@ -5800,7 +6172,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://vndee.github.io/llm-sandbox",
-      "checked_at": "2026-11-24T16:02:47.702Z",
+      "checked_at": "2026-12-04T06:28:49.497Z",
       "http_status": 200,
       "final_url": "https://vndee.github.io/llm-sandbox/",
       "method": "HEAD"
@@ -5836,7 +6208,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://arxiv.org/abs/2601.16206",
-      "checked_at": "2026-11-24T16:02:47.789Z",
+      "checked_at": "2026-12-04T06:28:49.543Z",
       "http_status": 200,
       "final_url": "https://arxiv.org/abs/2601.16206",
       "method": "HEAD"
@@ -5868,7 +6240,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://machine0.io",
-      "checked_at": "2026-11-24T16:02:47.829Z",
+      "checked_at": "2026-12-04T06:28:49.591Z",
       "http_status": 200,
       "final_url": "https://machine0.io/",
       "method": "HEAD"
@@ -5906,7 +6278,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://microsandbox.dev",
-      "checked_at": "2026-11-24T16:02:47.852Z",
+      "checked_at": "2026-12-04T06:28:49.669Z",
       "http_status": 200,
       "final_url": "https://microsandbox.dev/",
       "method": "HEAD"
@@ -5940,7 +6312,7 @@
     ],
     "docs": [
       {
-        "description": "Microsandbox GitHub repository",
+        "description": "Microsandbox project documentation",
         "link": "https://github.com/zerocore-ai/microsandbox"
       }
     ]
@@ -5960,7 +6332,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://reef.clawbits.ai",
-      "checked_at": "2026-11-24T16:02:47.947Z",
+      "checked_at": "2026-12-04T06:28:49.680Z",
       "http_status": 200,
       "final_url": "https://reef.clawbits.ai/",
       "method": "HEAD"
@@ -6001,7 +6373,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://minimal.dev",
-      "checked_at": "2026-11-24T16:02:47.999Z",
+      "checked_at": "2026-12-04T06:28:49.717Z",
       "http_status": 200,
       "final_url": "https://minimal.dev/",
       "method": "HEAD"
@@ -6062,7 +6434,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://miosa.ai",
-      "checked_at": "2026-11-24T16:02:48.061Z",
+      "checked_at": "2026-12-04T06:28:49.760Z",
       "http_status": 200,
       "final_url": "https://miosa.ai/",
       "method": "HEAD"
@@ -6107,9 +6479,9 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://docs.mistral.ai/agents/tools/built-in/code_interpreter",
-      "checked_at": "2026-11-24T16:02:48.123Z",
+      "checked_at": "2026-12-04T06:28:49.806Z",
       "http_status": 200,
-      "final_url": "https://docs.mistral.ai/studio/agents/agent-tools/code_interpreter",
+      "final_url": "https://docs.mistral.ai/studio/agents/agent-tools/code-interpreter",
       "method": "HEAD"
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=docs.mistral.ai&sz=128",
@@ -6154,7 +6526,7 @@
   },
   {
     "slug": "modal-sandboxes",
-    "name": "Modal",
+    "name": "Modal Sandboxes",
     "website": "https://modal.com/use-cases/sandboxes",
     "profile": "https://agentsandboxes.org/sandboxes/modal/",
     "category_guess": "Hosted agent sandbox",
@@ -6190,13 +6562,13 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://modal.com/use-cases/sandboxes",
-      "checked_at": "2026-11-24T16:02:48.133Z",
+      "checked_at": "2026-12-04T06:28:49.807Z",
       "http_status": 200,
       "final_url": "https://modal.com/products/sandboxes",
       "method": "HEAD"
     },
     "logo_url": "https://boxyard.dev/anhur-assets/modal-com-0dff7c9016c80b75.png",
-    "display_name": "Modal",
+    "display_name": "Modal Sandboxes",
     "discovery": [
       "Curated index",
       "Awesome list",
@@ -6260,6 +6632,10 @@
         "link": "https://modal.com/docs/guide/sandbox"
       },
       {
+        "description": "Modal Sandboxes documentation",
+        "link": "https://modal.com/docs/guide/sandboxes"
+      },
+      {
         "description": "Official platform information",
         "link": "https://modal.com"
       },
@@ -6274,10 +6650,6 @@
       {
         "description": "Pricing and quotas",
         "link": "https://modal.com/pricing"
-      },
-      {
-        "description": "Programmatic sandboxes guide",
-        "link": "https://modal.com/docs/guide/sandboxes"
       },
       {
         "description": "Sandbox snapshots documentation",
@@ -6311,7 +6683,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://cloud.morph.so",
-      "checked_at": "2026-11-24T16:02:48.232Z",
+      "checked_at": "2026-12-04T06:28:49.849Z",
       "http_status": 200,
       "final_url": "https://cloud.morph.so/web/",
       "method": "HEAD"
@@ -6369,7 +6741,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://sandbox.mosaicos.com",
-      "checked_at": "2026-11-24T16:02:48.248Z",
+      "checked_at": "2026-12-04T06:28:49.873Z",
       "http_status": 200,
       "final_url": "https://sandbox.mosaicos.com/",
       "method": "HEAD"
@@ -6392,7 +6764,7 @@
   },
   {
     "slug": "munito-ai",
-    "name": "Munito AI Sandboxes",
+    "name": "Munito AI",
     "website": "https://munito.ai/sandboxes",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
@@ -6403,13 +6775,13 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://munito.ai/sandboxes",
-      "checked_at": "2026-11-24T16:02:48.268Z",
+      "checked_at": "2026-12-04T06:28:49.932Z",
       "http_status": 200,
       "final_url": "https://munito.ai/sandboxes",
       "method": "HEAD"
     },
     "logo_url": "https://roost.guide/logos/munito.svg",
-    "display_name": "Munito AI Sandboxes",
+    "display_name": "Munito AI",
     "discovery": [
       "roost-providers-munito"
     ],
@@ -6447,7 +6819,7 @@
         "link": "https://docs.munito.ai/sandboxes/persistence"
       },
       {
-        "description": "Templates for sandbox environments",
+        "description": "Sandbox templates and configuration",
         "link": "https://docs.munito.ai/sandboxes/templates"
       }
     ]
@@ -6475,7 +6847,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://namespace.so",
-      "checked_at": "2026-11-24T16:02:48.353Z",
+      "checked_at": "2026-12-04T06:28:49.963Z",
       "http_status": 200,
       "final_url": "https://namespace.so/",
       "method": "HEAD"
@@ -6552,7 +6924,7 @@
     "website_status": "broken",
     "website_check": {
       "input_url": "https://tokenfactory.nebius.com/sandboxes/about",
-      "checked_at": "2026-11-24T16:02:48.410Z",
+      "checked_at": "2026-12-04T06:28:50.018Z",
       "http_status": 403,
       "final_url": "https://tokenfactory.nebius.com/sandboxes/about",
       "method": "HEAD"
@@ -6584,8 +6956,8 @@
     "website_status": "broken",
     "website_check": {
       "input_url": "https://kvcache-ai.github.io/AgentENV/latest/concepts/sandboxes.html",
-      "checked_at": "2026-11-24T16:02:48.477Z",
-      "http_status": 503,
+      "checked_at": "2026-12-04T06:28:50.117Z",
+      "http_status": 404,
       "final_url": "https://kvcache-ai.github.io/AgentENV/latest/concepts/sandboxes.html",
       "method": "HEAD"
     },
@@ -6612,7 +6984,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://nodus-compute.ai",
-      "checked_at": "2026-11-24T16:02:48.498Z",
+      "checked_at": "2026-12-04T06:28:50.166Z",
       "http_status": 200,
       "final_url": "https://nodus-compute.ai/",
       "method": "HEAD"
@@ -6653,7 +7025,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://nono.sh",
-      "checked_at": "2026-11-24T16:02:48.576Z",
+      "checked_at": "2026-12-04T06:28:50.182Z",
       "http_status": 200,
       "final_url": "https://nono.sh/",
       "method": "HEAD"
@@ -6735,7 +7107,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://northflank.com/product/sandboxes",
-      "checked_at": "2026-11-24T16:02:48.584Z",
+      "checked_at": "2026-12-04T06:28:50.278Z",
       "http_status": 200,
       "final_url": "https://northflank.com/product/sandboxes",
       "method": "HEAD"
@@ -6786,7 +7158,7 @@
         "link": "https://northflank.com/docs/v1/application/sandboxes"
       },
       {
-        "description": "Northflank documentation",
+        "description": "Northflank documentation and offerings.",
         "link": "https://northflank.com"
       },
       {
@@ -6827,7 +7199,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://notte.cc",
-      "checked_at": "2026-11-24T16:02:48.636Z",
+      "checked_at": "2026-12-04T06:28:50.311Z",
       "http_status": 200,
       "final_url": "https://www.notte.cc/",
       "method": "HEAD"
@@ -6920,7 +7292,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://novita.ai/sandbox",
-      "checked_at": "2026-11-24T16:02:48.645Z",
+      "checked_at": "2026-12-04T06:28:50.314Z",
       "http_status": 200,
       "final_url": "https://novita.ai/sandbox",
       "method": "HEAD"
@@ -7005,7 +7377,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://omnirun.io",
-      "checked_at": "2026-11-24T16:02:48.647Z",
+      "checked_at": "2026-12-04T06:28:50.333Z",
       "http_status": 200,
       "final_url": "https://omnirun.io/",
       "method": "HEAD"
@@ -7046,7 +7418,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://ona.com",
-      "checked_at": "2026-11-24T16:02:48.694Z",
+      "checked_at": "2026-12-04T06:28:50.362Z",
       "http_status": 200,
       "final_url": "https://ona.com/",
       "method": "HEAD"
@@ -7117,7 +7489,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://onecompiler.com/apis",
-      "checked_at": "2026-11-24T16:02:48.735Z",
+      "checked_at": "2026-12-04T06:28:50.375Z",
       "http_status": 200,
       "final_url": "https://onecompiler.com/apis",
       "method": "HEAD"
@@ -7160,7 +7532,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://openai.com",
-      "checked_at": "2026-11-24T16:02:48.790Z",
+      "checked_at": "2026-12-04T06:28:50.490Z",
       "http_status": 200,
       "final_url": "https://openai.com/",
       "method": "HEAD"
@@ -7172,16 +7544,22 @@
       "boxyard"
     ],
     "isolation": [
+      "gVisor",
       "Container sandbox",
       "Docker containers",
+      "Browser isolation",
       "Virtual desktop",
+      "Remote browser",
       "Managed sandbox runtime",
       "Cloud-managed execution"
     ],
     "isolation_technologies": [
+      "gvisor",
       "container",
       "docker",
+      "browser_isolation",
       "virtual_desktop",
+      "remote_browser",
       "managed_runtime"
     ],
     "funding": [],
@@ -7190,6 +7568,7 @@
     "launch_stage": "ga",
     "sandbox_capabilities": [
       "linux",
+      "browser",
       "desktop",
       "container",
       "gpu"
@@ -7202,6 +7581,10 @@
       {
         "description": "Comparison between AgentBay and OpenAI Code Interpreter",
         "link": "https://boxyard.dev/providers/agentbay/compare/agentbay-vs-openai-code-interpreter"
+      },
+      {
+        "description": "Comparison guide between Blaxel and OpenAI Code Interpreter",
+        "link": "https://boxyard.dev/compare/openai-code-interpreter-vs-blaxel"
       },
       {
         "description": "Comparison of AWS Lambda MicroVMs vs OpenAI Code Interpreter",
@@ -7243,7 +7626,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://opencomputer.dev",
-      "checked_at": "2026-11-24T16:02:48.818Z",
+      "checked_at": "2026-12-04T06:28:50.541Z",
       "http_status": 200,
       "final_url": "https://opencomputer.dev/",
       "method": "HEAD"
@@ -7313,7 +7696,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://docs.openhands.dev/sdk/guides/agent-server/overview",
-      "checked_at": "2026-11-24T16:02:48.821Z",
+      "checked_at": "2026-12-04T06:28:50.609Z",
       "http_status": 200,
       "final_url": "https://docs.openhands.dev/sdk/guides/agent-server/overview",
       "method": "HEAD"
@@ -7380,7 +7763,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://openpond.ai",
-      "checked_at": "2026-11-24T16:02:48.933Z",
+      "checked_at": "2026-12-04T06:28:50.657Z",
       "http_status": 200,
       "final_url": "https://openpond.ai/",
       "method": "HEAD"
@@ -7408,12 +7791,16 @@
     ],
     "docs": [
       {
-        "description": "Official website",
-        "link": "https://openpond.ai/"
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-openpond-sandboxes"
       },
       {
         "description": "OpenPond Sandboxes details",
         "link": "https://example.com/openpond"
+      },
+      {
+        "description": "OpenPond Sandboxes Homepage",
+        "link": "https://openpond.ai/"
       },
       {
         "description": "OpenPond Sandboxes profile",
@@ -7437,7 +7824,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://open-sandbox.ai",
-      "checked_at": "2026-11-24T16:02:48.947Z",
+      "checked_at": "2026-12-04T06:28:50.665Z",
       "http_status": 200,
       "final_url": "https://open-sandbox.ai/",
       "method": "HEAD"
@@ -7466,6 +7853,50 @@
     ]
   },
   {
+    "slug": "openshellsandbox",
+    "name": "OpenShellSandbox",
+    "website": "https://github.com/langchain-ai/langchain-nvidia/tree/main/libs/openshell",
+    "profile": null,
+    "category_guess": "Open source / self-hosted sandbox",
+    "sources": [
+      "firecrawl:langchain-docs"
+    ],
+    "extra": true,
+    "website_status": "ok",
+    "website_check": {
+      "input_url": "https://github.com/langchain-ai/langchain-nvidia/tree/main/libs/openshell",
+      "checked_at": "2026-12-04T06:28:54.311Z",
+      "http_status": 200,
+      "final_url": "https://github.com/langchain-ai/langchain-nvidia/tree/main/libs/openshell",
+      "method": "HEAD"
+    },
+    "logo_url": "https://static.pepy.tech/badge/langchain-nvidia-openshell/month",
+    "display_name": "OpenShellSandbox",
+    "discovery": [
+      "langchain-docs"
+    ],
+    "isolation": [
+      "Container sandbox"
+    ],
+    "isolation_technologies": [
+      "container"
+    ],
+    "funding": [],
+    "offering_type": "oss",
+    "availability": "public",
+    "launch_stage": "ga",
+    "sandbox_capabilities": [
+      "linux",
+      "container"
+    ],
+    "docs": [
+      {
+        "description": "Open Shell Sandbox Documentation",
+        "link": "https://github.com/langchain-ai/langchain-nvidia/tree/main/libs/openshell"
+      }
+    ]
+  },
+  {
     "slug": "orgo",
     "name": "Orgo",
     "website": "https://www.orgo.ai",
@@ -7487,7 +7918,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.orgo.ai",
-      "checked_at": "2026-11-24T16:02:48.965Z",
+      "checked_at": "2026-12-04T06:28:50.690Z",
       "http_status": 200,
       "final_url": "https://www.orgo.ai/",
       "method": "HEAD"
@@ -7548,7 +7979,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://orkestr.eu/sandboxes",
-      "checked_at": "2026-11-24T16:02:48.982Z",
+      "checked_at": "2026-12-04T06:28:50.723Z",
       "http_status": 200,
       "final_url": "https://orkestr.eu/sandboxes",
       "method": "HEAD"
@@ -7585,7 +8016,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.pandastack.ai",
-      "checked_at": "2026-11-24T16:02:49.097Z",
+      "checked_at": "2026-12-04T06:28:50.760Z",
       "http_status": 200,
       "final_url": "https://www.pandastack.ai/",
       "method": "HEAD"
@@ -7617,7 +8048,11 @@
     ],
     "docs": [
       {
-        "description": "Official website",
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-pandastack"
+      },
+      {
+        "description": "PandaStack Sandbox Overview",
         "link": "https://www.pandastack.ai/features/sandboxes/"
       },
       {
@@ -7641,7 +8076,7 @@
     "website_status": "broken",
     "website_check": {
       "input_url": "https://www.paperpod.dev",
-      "checked_at": "2026-11-24T16:02:49.107Z",
+      "checked_at": "2026-12-04T06:28:50.840Z",
       "http_status": 404,
       "final_url": "https://www.paperpod.dev/",
       "method": "HEAD"
@@ -7674,7 +8109,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.perplexity.ai",
-      "checked_at": "2026-11-24T16:02:49.208Z",
+      "checked_at": "2026-12-04T06:28:50.845Z",
       "http_status": 200,
       "final_url": "https://www.perplexity.ai/",
       "method": "HEAD"
@@ -7690,6 +8125,10 @@
     "availability": "public",
     "launch_stage": "ga",
     "docs": [
+      {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-perplexity-sandbox"
+      },
       {
         "description": "Perplexity Sandbox homepage",
         "link": "https://www.perplexity.ai/"
@@ -7708,12 +8147,13 @@
       "InfraForAgents"
     ],
     "extra": true,
-    "website_status": "broken",
+    "website_status": "ok",
     "website_check": {
       "input_url": "https://ppio.com",
-      "checked_at": "2026-11-24T16:02:49.257Z",
-      "method": "HEAD",
-      "error": "fetch failed"
+      "checked_at": "2026-12-04T06:28:50.856Z",
+      "http_status": 200,
+      "final_url": "https://ppio.com/",
+      "method": "HEAD"
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=ppio.com&sz=128",
     "display_name": "PPIO",
@@ -7747,7 +8187,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.primeintellect.ai",
-      "checked_at": "2026-11-24T16:02:49.280Z",
+      "checked_at": "2026-12-04T06:28:50.896Z",
       "http_status": 200,
       "final_url": "https://www.primeintellect.ai/",
       "method": "HEAD"
@@ -7779,6 +8219,10 @@
     ],
     "docs": [
       {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-prime-intellect-sandboxes"
+      },
+      {
         "description": "Documentation hub",
         "link": "https://docs.primeintellect.ai/sandboxes/overview"
       },
@@ -7791,7 +8235,7 @@
         "link": "https://boxyard.dev/providers/prime-intellect-sandboxes"
       },
       {
-        "description": "Official website",
+        "description": "Prime Sandboxes Overview",
         "link": "https://www.primeintellect.ai/sandboxes"
       },
       {
@@ -7813,7 +8257,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://prized.dev/docs/sandboxes-langchain?utm_source=langchain&utm_medium=listing&utm_campaign=lw-sdk",
-      "checked_at": "2026-11-24T16:02:49.302Z",
+      "checked_at": "2026-12-04T06:28:50.915Z",
       "http_status": 200,
       "final_url": "https://prized.dev/docs/sandboxes-langchain?utm_source=langchain&utm_medium=listing&utm_campaign=lw-sdk",
       "method": "HEAD"
@@ -7843,7 +8287,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://pullrun.dev",
-      "checked_at": "2026-11-24T16:02:49.339Z",
+      "checked_at": "2026-12-04T06:28:50.935Z",
       "http_status": 200,
       "final_url": "https://pullrun.dev/",
       "method": "HEAD"
@@ -7901,7 +8345,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://qbox.sh",
-      "checked_at": "2026-11-24T16:02:49.343Z",
+      "checked_at": "2026-12-04T06:28:51.016Z",
       "http_status": 200,
       "final_url": "https://www.qbox.sh/",
       "method": "HEAD"
@@ -7962,7 +8406,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://quave.one",
-      "checked_at": "2026-11-24T16:02:49.344Z",
+      "checked_at": "2026-12-04T06:28:51.059Z",
       "http_status": 200,
       "final_url": "https://quave.one/",
       "method": "HEAD"
@@ -7999,7 +8443,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://docs.railway.com/sandboxes.md",
-      "checked_at": "2026-11-24T16:02:49.483Z",
+      "checked_at": "2026-12-04T06:28:51.163Z",
       "http_status": 200,
       "final_url": "https://docs.railway.com/sandboxes.md",
       "method": "HEAD"
@@ -8031,6 +8475,10 @@
       "container"
     ],
     "docs": [
+      {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-railway-sandboxes"
+      },
       {
         "description": "Documentation hub",
         "link": "https://docs.railway.com/sandboxes.md"
@@ -8066,7 +8514,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://render.com/docs/sandboxes",
-      "checked_at": "2026-11-24T16:02:49.557Z",
+      "checked_at": "2026-12-04T06:28:51.247Z",
       "http_status": 200,
       "final_url": "https://render.com/docs/sandboxes",
       "method": "HEAD"
@@ -8100,6 +8548,10 @@
         "link": "https://render.com"
       },
       {
+        "description": "Pricing",
+        "link": "https://render.com/pricing"
+      },
+      {
         "description": "Render documentation",
         "link": "https://render.com/docs"
       }
@@ -8120,7 +8572,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://rivet.dev/agentos",
-      "checked_at": "2026-11-24T16:02:49.639Z",
+      "checked_at": "2026-12-04T06:28:51.444Z",
       "http_status": 200,
       "final_url": "https://rivet.dev/agentos/",
       "method": "HEAD"
@@ -8159,7 +8611,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://runloop.ai",
-      "checked_at": "2026-11-24T16:02:49.911Z",
+      "checked_at": "2026-12-04T06:28:51.482Z",
       "http_status": 200,
       "final_url": "https://runloop.ai/",
       "method": "HEAD"
@@ -8186,6 +8638,50 @@
     ]
   },
   {
+    "slug": "runloopsandbox",
+    "name": "RunloopSandbox",
+    "website": "https://docs.runloop.ai/docs/overview/what-is-runloop",
+    "profile": null,
+    "category_guess": "Open source / self-hosted sandbox",
+    "sources": [
+      "firecrawl:langchain-docs"
+    ],
+    "extra": true,
+    "website_status": "ok",
+    "website_check": {
+      "input_url": "https://docs.runloop.ai/docs/overview/what-is-runloop",
+      "checked_at": "2026-12-04T06:28:54.260Z",
+      "http_status": 200,
+      "final_url": "https://docs.runloop.ai/docs/overview/what-is-runloop",
+      "method": "HEAD"
+    },
+    "logo_url": "https://static.pepy.tech/badge/langchain-runloop/month",
+    "display_name": "RunloopSandbox",
+    "discovery": [
+      "langchain-docs"
+    ],
+    "isolation": [
+      "Container sandbox"
+    ],
+    "isolation_technologies": [
+      "container"
+    ],
+    "funding": [],
+    "offering_type": "oss",
+    "availability": "public",
+    "launch_stage": "ga",
+    "sandbox_capabilities": [
+      "linux",
+      "container"
+    ],
+    "docs": [
+      {
+        "description": "Runloop Sandbox Documentation",
+        "link": "https://docs.runloop.ai/docs/overview/what-is-runloop"
+      }
+    ]
+  },
+  {
     "slug": "runpod-sandboxes",
     "name": "RunPod Sandboxes",
     "website": "https://www.runpod.io",
@@ -8199,7 +8695,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.runpod.io",
-      "checked_at": "2026-11-24T16:02:50.017Z",
+      "checked_at": "2026-12-04T06:28:51.584Z",
       "http_status": 200,
       "final_url": "https://www.runpod.io/",
       "method": "HEAD"
@@ -8233,7 +8729,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://runta.com",
-      "checked_at": "2026-11-24T16:02:50.044Z",
+      "checked_at": "2026-12-04T06:28:51.643Z",
       "http_status": 200,
       "final_url": "https://runta.com/",
       "method": "HEAD"
@@ -8278,7 +8774,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://withruntime.com",
-      "checked_at": "2026-11-24T16:02:50.078Z",
+      "checked_at": "2026-12-04T06:28:51.670Z",
       "http_status": 200,
       "final_url": "https://withruntime.com/",
       "method": "HEAD"
@@ -8350,7 +8846,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.sailresearch.com/sailboxes",
-      "checked_at": "2026-11-24T16:02:50.153Z",
+      "checked_at": "2026-12-04T06:28:51.671Z",
       "http_status": 200,
       "final_url": "https://www.sailresearch.com/sailboxes",
       "method": "HEAD"
@@ -8383,7 +8879,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.salesforce.com/platform/sandboxes-environments/salesforce-sandbox-guide",
-      "checked_at": "2026-11-24T16:02:50.222Z",
+      "checked_at": "2026-12-04T06:28:51.693Z",
       "http_status": 200,
       "final_url": "https://www.salesforce.com/platform/sandboxes-environments/salesforce-sandbox-guide/",
       "method": "HEAD"
@@ -8416,7 +8912,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://capakit.com",
-      "checked_at": "2026-11-24T16:02:50.305Z",
+      "checked_at": "2026-12-04T06:28:51.717Z",
       "http_status": 200,
       "final_url": "https://capakit.com/",
       "method": "HEAD"
@@ -8451,7 +8947,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://sandbox-as-a-service.com",
-      "checked_at": "2026-11-24T16:02:50.400Z",
+      "checked_at": "2026-12-04T06:28:51.733Z",
       "http_status": 200,
       "final_url": "https://sandbox-as-a-service.com/",
       "method": "HEAD"
@@ -8486,7 +8982,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://questom-sandbox-agent.vercel.app",
-      "checked_at": "2026-11-24T16:02:50.402Z",
+      "checked_at": "2026-12-04T06:28:51.785Z",
       "http_status": 200,
       "final_url": "https://questom-sandbox-agent.vercel.app/",
       "method": "HEAD"
@@ -8525,7 +9021,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://sandbox0.ai",
-      "checked_at": "2026-11-24T16:02:50.474Z",
+      "checked_at": "2026-12-04T06:28:51.996Z",
       "http_status": 200,
       "final_url": "https://sandbox0.ai/",
       "method": "HEAD"
@@ -8539,10 +9035,12 @@
     ],
     "isolation": [
       "gVisor",
+      "Virtual desktop",
       "Managed sandbox runtime"
     ],
     "isolation_technologies": [
       "gvisor",
+      "virtual_desktop",
       "managed_runtime"
     ],
     "funding": [],
@@ -8551,9 +9049,14 @@
     "launch_stage": "ga",
     "sandbox_capabilities": [
       "linux",
+      "desktop",
       "gvisor"
     ],
     "docs": [
+      {
+        "description": "Documentation for Sandbox0",
+        "link": "https://boxyard.dev/providers/sandbox0/docs"
+      },
       {
         "description": "Homepage for Sandbox0.",
         "link": "https://sandbox0.ai/"
@@ -8577,7 +9080,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://sandboxed.ai",
-      "checked_at": "2026-11-24T16:02:50.553Z",
+      "checked_at": "2026-12-04T06:28:52.041Z",
       "http_status": 200,
       "final_url": "https://www.sandboxed.ai/",
       "method": "HEAD"
@@ -8606,12 +9109,12 @@
       "npm:microvm sandbox agent"
     ],
     "extra": true,
-    "website_status": "ok",
+    "website_status": "redirect",
     "website_check": {
       "input_url": "https://sandboxer.com/docs/mcp",
-      "checked_at": "2026-11-24T16:02:50.633Z",
+      "checked_at": "2026-12-04T06:28:52.046Z",
       "http_status": 200,
-      "final_url": "https://sandboxer.com/docs/mcp",
+      "final_url": "https://www.northbayventures.com/?utm_source=sandboxer&utm_medium=referral&utm_campaign=sandboxer_redirect",
       "method": "HEAD"
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=sandboxer.com&sz=128",
@@ -8647,7 +9150,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://shardflux.dev",
-      "checked_at": "2026-11-24T16:02:50.635Z",
+      "checked_at": "2026-12-04T06:28:52.119Z",
       "http_status": 200,
       "final_url": "https://shardflux.dev/",
       "method": "HEAD"
@@ -8679,7 +9182,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://shellbox.dev",
-      "checked_at": "2026-11-24T16:02:50.668Z",
+      "checked_at": "2026-12-04T06:28:52.177Z",
       "http_status": 200,
       "final_url": "https://shellbox.dev/",
       "method": "HEAD"
@@ -8716,7 +9219,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://smolmachines.com",
-      "checked_at": "2026-11-24T16:02:50.798Z",
+      "checked_at": "2026-12-04T06:28:52.230Z",
       "http_status": 200,
       "final_url": "https://smolmachines.com/",
       "method": "HEAD"
@@ -8753,7 +9256,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.getsolari.com/sandboxes",
-      "checked_at": "2026-11-24T16:02:50.833Z",
+      "checked_at": "2026-12-04T06:28:52.370Z",
       "http_status": 200,
       "final_url": "https://www.getsolari.com/sandboxes",
       "method": "HEAD"
@@ -8786,6 +9289,10 @@
     ],
     "docs": [
       {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-solari"
+      },
+      {
         "description": "Solari profile",
         "link": "https://boxyard.dev/providers/solari"
       },
@@ -8808,7 +9315,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://spens.refwd.ai",
-      "checked_at": "2026-11-24T16:02:50.944Z",
+      "checked_at": "2026-12-04T06:28:52.410Z",
       "http_status": 200,
       "final_url": "https://spens.refwd.ai/",
       "method": "HEAD"
@@ -8847,7 +9354,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://sphere-engine.com",
-      "checked_at": "2026-11-24T16:02:51.034Z",
+      "checked_at": "2026-12-04T06:28:52.411Z",
       "http_status": 200,
       "final_url": "https://sphere-engine.com/",
       "method": "HEAD"
@@ -8916,7 +9423,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://spinframework.dev",
-      "checked_at": "2026-11-24T16:02:51.086Z",
+      "checked_at": "2026-12-04T06:28:52.456Z",
       "http_status": 200,
       "final_url": "https://spinframework.dev/",
       "method": "HEAD"
@@ -8951,7 +9458,7 @@
   },
   {
     "slug": "fly-io-sprites",
-    "name": "Sprites (Fly.io)",
+    "name": "Sprites",
     "website": "https://fly.io/sprites",
     "profile": "https://agentsandboxes.org/sandboxes/fly-sprites/",
     "category_guess": "Hosted agent sandbox",
@@ -8990,13 +9497,13 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://fly.io/sprites",
-      "checked_at": "2026-11-24T16:02:51.111Z",
+      "checked_at": "2026-12-04T06:28:52.484Z",
       "http_status": 200,
       "final_url": "https://fly.io/sprites/",
       "method": "HEAD"
     },
     "logo_url": "https://boxyard.dev/anhur-assets/fly-io-f61c1150b20acf0c.png",
-    "display_name": "Sprites (Fly.io)",
+    "display_name": "Sprites",
     "discovery": [
       "Curated index",
       "Awesome list",
@@ -9125,7 +9632,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://sandbox.stateset.app",
-      "checked_at": "2026-11-24T16:02:51.199Z",
+      "checked_at": "2026-12-04T06:28:52.654Z",
       "http_status": 200,
       "final_url": "https://sandbox.stateset.app/",
       "method": "HEAD"
@@ -9169,7 +9676,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://steel.dev",
-      "checked_at": "2026-11-24T16:02:51.386Z",
+      "checked_at": "2026-12-04T06:28:52.662Z",
       "http_status": 200,
       "final_url": "https://steel.dev/",
       "method": "HEAD"
@@ -9238,7 +9745,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://docs.stripe.com/sandboxes",
-      "checked_at": "2026-11-24T16:02:51.387Z",
+      "checked_at": "2026-12-04T06:28:52.776Z",
       "http_status": 200,
       "final_url": "https://docs.stripe.com/sandboxes",
       "method": "HEAD"
@@ -9284,7 +9791,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.superserve.ai",
-      "checked_at": "2026-11-24T16:02:51.421Z",
+      "checked_at": "2026-12-04T06:28:52.778Z",
       "http_status": 200,
       "final_url": "https://www.superserve.ai/",
       "method": "HEAD"
@@ -9365,7 +9872,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://docs.superserve.ai/introduction",
-      "checked_at": "2026-11-24T16:02:51.426Z",
+      "checked_at": "2026-12-04T06:28:52.861Z",
       "http_status": 200,
       "final_url": "https://docs.superserve.ai/introduction",
       "method": "HEAD"
@@ -9533,7 +10040,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://github.com/SWE-agent/SWE-ReX",
-      "checked_at": "2026-11-24T16:02:51.501Z",
+      "checked_at": "2026-12-04T06:28:52.868Z",
       "http_status": 200,
       "final_url": "https://github.com/SWE-agent/SWE-ReX",
       "method": "HEAD"
@@ -9816,7 +10323,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://tama.computer",
-      "checked_at": "2026-11-24T16:02:51.599Z",
+      "checked_at": "2026-12-04T06:28:52.869Z",
       "http_status": 200,
       "final_url": "https://tama.computer/",
       "method": "HEAD"
@@ -9850,7 +10357,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.tangle.tools",
-      "checked_at": "2026-11-24T16:02:51.645Z",
+      "checked_at": "2026-12-04T06:28:52.898Z",
       "http_status": 200,
       "final_url": "https://www.tangle.tools/",
       "method": "HEAD"
@@ -9887,7 +10394,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://temps.sh",
-      "checked_at": "2026-11-24T16:02:51.649Z",
+      "checked_at": "2026-12-04T06:28:52.909Z",
       "http_status": 200,
       "final_url": "https://temps.sh/",
       "method": "HEAD"
@@ -9939,7 +10446,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://cloud.tencent.com",
-      "checked_at": "2026-11-24T16:02:51.758Z",
+      "checked_at": "2026-12-04T06:28:53.091Z",
       "http_status": 200,
       "final_url": "https://cloud.tencent.com/",
       "method": "HEAD"
@@ -9985,7 +10492,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://luxor.ai/products/sandbox",
-      "checked_at": "2026-11-24T16:02:51.846Z",
+      "checked_at": "2026-12-04T06:28:53.178Z",
       "http_status": 200,
       "final_url": "https://luxor.ai/products/sandbox",
       "method": "HEAD"
@@ -10071,7 +10578,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.tensorlake.ai",
-      "checked_at": "2026-11-24T16:02:51.864Z",
+      "checked_at": "2026-12-04T06:28:53.201Z",
       "http_status": 200,
       "final_url": "https://www.tensorlake.ai/",
       "method": "HEAD"
@@ -10107,6 +10614,10 @@
     ],
     "docs": [
       {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-tensorlake"
+      },
+      {
         "description": "Documentation hub",
         "link": "https://docs.tensorlake.ai"
       },
@@ -10131,12 +10642,12 @@
         "link": "https://docs.tensorlake.ai/sandboxes/networking.md"
       },
       {
-        "description": "Official website",
-        "link": "https://www.tensorlake.ai/"
-      },
-      {
         "description": "Pricing / billing",
         "link": "https://www.tensorlake.ai/pricing"
+      },
+      {
+        "description": "Tensorlake Homepage",
+        "link": "https://www.tensorlake.ai/"
       },
       {
         "description": "Tensorlake Sandboxes profile",
@@ -10161,7 +10672,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.thundercompute.com/products/sandboxes",
-      "checked_at": "2026-11-24T16:02:52.052Z",
+      "checked_at": "2026-12-04T06:28:53.233Z",
       "http_status": 200,
       "final_url": "https://www.thundercompute.com/products/sandboxes",
       "method": "HEAD"
@@ -10189,6 +10700,10 @@
       "gpu"
     ],
     "docs": [
+      {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-thunder-sandboxes"
+      },
       {
         "description": "Thunder Sandboxes offers isolated, short-lived sandboxes for agents.",
         "link": "https://www.thundercompute.com/products/sandboxes"
@@ -10225,7 +10740,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.together.ai/code-sandbox",
-      "checked_at": "2026-11-24T16:02:52.085Z",
+      "checked_at": "2026-12-04T06:28:53.343Z",
       "http_status": 200,
       "final_url": "https://www.together.ai/sandbox",
       "method": "HEAD"
@@ -10259,6 +10774,10 @@
     ],
     "docs": [
       {
+        "description": "Comparison with Anthropic Code Execution",
+        "link": "https://boxyard.dev/compare/anthropic-code-execution-vs-together-code-sandbox"
+      },
+      {
         "description": "Documentation hub",
         "link": "https://docs.together.ai/docs/together-code-sandbox"
       },
@@ -10267,16 +10786,16 @@
         "link": "https://github.com/togethercomputer/together-sandbox"
       },
       {
-        "description": "Official website",
-        "link": "https://www.together.ai/sandbox"
-      },
-      {
         "description": "Pricing / billing",
         "link": "https://www.together.ai/pricing"
       },
       {
         "description": "Third-party sandbox profile",
         "link": "https://agentsandboxes.org/sandboxes/codesandbox"
+      },
+      {
+        "description": "Together Sandbox Homepage",
+        "link": "https://www.together.ai/sandbox"
       },
       {
         "description": "Together Sandbox profile",
@@ -10297,7 +10816,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://astraflow.ucloud.cn",
-      "checked_at": "2026-11-24T16:02:52.157Z",
+      "checked_at": "2026-12-04T06:28:53.374Z",
       "http_status": 200,
       "final_url": "https://astraflow.ucloud.cn/",
       "method": "HEAD"
@@ -10331,7 +10850,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://unikraft.com",
-      "checked_at": "2026-11-24T16:02:52.166Z",
+      "checked_at": "2026-12-04T06:28:53.384Z",
       "http_status": 200,
       "final_url": "https://unikraft.com/",
       "method": "HEAD"
@@ -10413,7 +10932,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://upstash.com/docs/box/overall/how-it-works",
-      "checked_at": "2026-11-24T16:02:52.195Z",
+      "checked_at": "2026-12-04T06:28:53.408Z",
       "http_status": 200,
       "final_url": "https://upstash.com/docs/box/overall/how-it-works",
       "method": "HEAD"
@@ -10492,7 +11011,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.val.town",
-      "checked_at": "2026-11-24T16:02:52.299Z",
+      "checked_at": "2026-12-04T06:28:53.455Z",
       "http_status": 200,
       "final_url": "https://www.val.town/",
       "method": "HEAD"
@@ -10543,7 +11062,7 @@
   },
   {
     "slug": "vercel-sandbox",
-    "name": "Vercel Sandbox",
+    "name": "VercelSandbox",
     "website": "https://vercel.com/docs/vercel-sandbox",
     "profile": "https://agentsandboxes.org/sandboxes/vercel-sandbox/",
     "category_guess": "Hosted sandbox platforms",
@@ -10575,13 +11094,13 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://vercel.com/docs/vercel-sandbox",
-      "checked_at": "2026-11-24T16:02:52.386Z",
+      "checked_at": "2026-12-04T06:28:53.478Z",
       "http_status": 200,
       "final_url": "https://vercel.com/docs/sandbox",
       "method": "HEAD"
     },
     "logo_url": "https://static.pepy.tech/badge/langchain-vercel-sandbox/month",
-    "display_name": "Vercel Sandbox",
+    "display_name": "VercelSandbox",
     "discovery": [
       "Curated index",
       "Awesome list",
@@ -10679,7 +11198,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://veris.ai/sandbox",
-      "checked_at": "2026-11-24T16:02:52.474Z",
+      "checked_at": "2026-12-04T06:28:53.940Z",
       "http_status": 200,
       "final_url": "https://veris.ai/veris-benchmark",
       "method": "HEAD"
@@ -10711,7 +11230,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://vitehub.dev/docs/agents/sandboxes",
-      "checked_at": "2026-11-24T16:02:52.648Z",
+      "checked_at": "2026-12-04T06:28:54.019Z",
       "http_status": 200,
       "final_url": "https://vitehub.dev/docs/agents/sandboxes",
       "method": "HEAD"
@@ -10744,7 +11263,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://www.volcengine.com",
-      "checked_at": "2026-11-24T16:02:52.713Z",
+      "checked_at": "2026-12-04T06:28:54.066Z",
       "http_status": 200,
       "final_url": "https://www.volcengine.com/",
       "method": "HEAD"
@@ -10783,7 +11302,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://webcontainers.io",
-      "checked_at": "2026-11-24T16:02:52.720Z",
+      "checked_at": "2026-12-04T06:28:54.137Z",
       "http_status": 200,
       "final_url": "https://webcontainers.io/",
       "method": "HEAD"
@@ -10842,7 +11361,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox",
-      "checked_at": "2026-11-24T16:02:52.777Z",
+      "checked_at": "2026-12-04T06:28:54.202Z",
       "http_status": 200,
       "final_url": "https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox",
       "method": "HEAD"
@@ -10895,7 +11414,7 @@
     "website_status": "ok",
     "website_check": {
       "input_url": "https://yepcode.io",
-      "checked_at": "2026-11-24T16:02:52.849Z",
+      "checked_at": "2026-12-04T06:28:54.248Z",
       "http_status": 200,
       "final_url": "https://yepcode.io/",
       "method": "HEAD"
