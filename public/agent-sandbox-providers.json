@@ -62,12 +62,7 @@
     "offering_type": "oss",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "macos",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "macos", "microvm", "container"],
     "docs": [
       {
         "description": "Agent 37 builds the cheapest sandboxes for running AI agents.",
@@ -162,9 +157,7 @@
     "website": "https://www.agentsandbox.com",
     "profile": null,
     "category_guess": "Hybrid hosted + self-hosted sandbox",
-    "sources": [
-      "firecrawl:boxyard"
-    ],
+    "sources": ["firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -176,9 +169,7 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/agentsandbox-co-07ad3b36e8ec6368.png",
     "display_name": "Agent Sandbox",
-    "discovery": [
-      "boxyard"
-    ],
+    "discovery": ["boxyard"],
     "isolation": [
       "Firecracker microVM",
       "Container sandbox",
@@ -199,12 +190,7 @@
     "offering_type": "hybrid",
     "availability": "public",
     "launch_stage": "beta",
-    "sandbox_capabilities": [
-      "linux",
-      "browser",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "browser", "microvm", "container"],
     "docs": [
       {
         "description": "Comparison of AWS Lambda MicroVMs vs Agent Sandbox",
@@ -223,9 +209,7 @@
     "website": "https://github.com/agent-sandbox/agent-sandbox",
     "profile": null,
     "category_guess": "Open source / self-hosted sandbox",
-    "sources": [
-      "firecrawl:github-topic-ai-sandbox"
-    ],
+    "sources": ["firecrawl:github-topic-ai-sandbox"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -237,9 +221,7 @@
     },
     "logo_url": "https://explore-feed.github.com/topics/ai-sandbox/ai-sandbox.png",
     "display_name": "agent-sandbox",
-    "discovery": [
-      "github-topic-ai-sandbox"
-    ],
+    "discovery": ["github-topic-ai-sandbox"],
     "isolation": [
       "Container sandbox",
       "Browser isolation",
@@ -256,12 +238,7 @@
     "offering_type": "oss",
     "availability": "public",
     "launch_stage": "unknown",
-    "sandbox_capabilities": [
-      "linux",
-      "browser",
-      "desktop",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "browser", "desktop", "container"],
     "docs": [
       {
         "description": "GitHub repository for Agent Sandbox",
@@ -294,23 +271,15 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=adamontherun.github.io&sz=128",
     "display_name": "agent-sandboxes",
-    "discovery": [
-      "GitHub"
-    ],
+    "discovery": ["GitHub"],
     "isolation": [
       "Firecracker microVM",
       "KVM hardware VM",
       "Managed sandbox runtime"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "docs": [],
     "last_verified_at": "2026-11-24T16:02:59.982Z"
   },
@@ -320,9 +289,7 @@
     "website": "https://www.agentcomputer.ai",
     "profile": null,
     "category_guess": "Discovered",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -334,9 +301,7 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=agentcomputer.ai&sz=128",
     "display_name": "AgentComputer",
-    "discovery": [
-      "InfraForAgents"
-    ],
+    "discovery": ["InfraForAgents"],
     "isolation": [],
     "funding": [],
     "last_verified_at": "2026-11-24T16:03:00.034Z"
@@ -347,9 +312,7 @@
     "website": "https://docs.langchain.com/oss/python/integrations/sandboxes/databricks",
     "profile": null,
     "category_guess": "Open source / self-hosted sandbox",
-    "sources": [
-      "firecrawl:langchain-docs"
-    ],
+    "sources": ["firecrawl:langchain-docs"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -361,25 +324,14 @@
     },
     "logo_url": "https://static.pepy.tech/badge/databricks-langchain/month",
     "display_name": "AgentCoreSandbox",
-    "discovery": [
-      "langchain-docs"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Docker containers"
-    ],
-    "isolation_technologies": [
-      "container",
-      "docker"
-    ],
+    "discovery": ["langchain-docs"],
+    "isolation": ["Container sandbox", "Docker containers"],
+    "isolation_technologies": ["container", "docker"],
     "funding": [],
     "offering_type": "oss",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Agent Core Sandbox documentation",
@@ -406,9 +358,7 @@
     "website": "https://ai-sdk-harness.pages.dev/docs/packages/sandbox-microsandbox",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "npm:microvm sandbox agent"
-    ],
+    "sources": ["npm:microvm sandbox agent"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -420,21 +370,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=ai-sdk-harness.pages.dev&sz=128",
     "display_name": "ai-sdk-sandbox-microsandbox",
-    "discovery": [
-      "npm"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "discovery": ["npm"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "last_verified_at": "2026-11-24T16:03:00.137Z"
   },
   {
@@ -443,10 +383,7 @@
     "website": "https://github.com/agent-infra/sandbox",
     "profile": null,
     "category_guess": "Open source / self-hosted sandbox",
-    "sources": [
-      "firecrawl:awesome-arjan",
-      "firecrawl:awesome-fhiltscher"
-    ],
+    "sources": ["firecrawl:awesome-arjan", "firecrawl:awesome-fhiltscher"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -458,9 +395,7 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
     "display_name": "AIO Sandbox",
-    "discovery": [
-      "awesome-arjan"
-    ],
+    "discovery": ["awesome-arjan"],
     "isolation": [],
     "funding": [],
     "offering_type": "oss",
@@ -505,12 +440,7 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/alibabacloud-com-99c51c744aef6cdc.png",
     "display_name": "Alibaba Cloud Agent Sandbox",
-    "discovery": [
-      "Curated index",
-      "InfraForAgents",
-      "boxyard.dev",
-      "boxyard"
-    ],
+    "discovery": ["Curated index", "InfraForAgents", "boxyard.dev", "boxyard"],
     "isolation": [
       "Firecracker microVM",
       "Container sandbox",
@@ -531,12 +461,7 @@
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "desktop",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "desktop", "microvm", "container"],
     "docs": [
       {
         "description": "Alibaba Cloud Agent Sandbox managed microVM sandboxes.",
@@ -650,12 +575,7 @@
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "desktop",
-      "microvm",
-      "gpu"
-    ],
+    "sandbox_capabilities": ["linux", "desktop", "microvm", "gpu"],
     "docs": [
       {
         "description": "Characteristics of code interpreter sessions in Amazon Bedrock",
@@ -690,9 +610,7 @@
     "website": "https://www.amika.dev",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -704,16 +622,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=amika.dev&sz=128",
     "display_name": "Amika Rigs",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "last_verified_at": "2026-11-24T16:03:00.353Z"
   },
@@ -744,17 +655,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=anchorbrowser.io&sz=128",
     "display_name": "Anchor Browser",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
     "funding": [],
     "docs": [
       {
@@ -798,10 +701,7 @@
     "website": "https://apify.com",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
-    "sources": [
-      "boxyard",
-      "firecrawl:boxyard"
-    ],
+    "sources": ["boxyard", "firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -813,9 +713,7 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/apify-com-ee442310c73c147b.png",
     "display_name": "Apify AI Code Sandbox",
-    "discovery": [
-      "boxyard.dev"
-    ],
+    "discovery": ["boxyard.dev"],
     "isolation": [
       "gVisor",
       "Container sandbox",
@@ -900,23 +798,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=archil.com&sz=128",
     "display_name": "Archil",
-    "discovery": [
-      "Curated index",
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM",
-      "Persistent VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "discovery": ["Curated index", "InfraForAgents"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM", "Persistent VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -951,11 +837,7 @@
     "website": "https://arker.ai",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "hosted",
-      "url-fix",
-      "InfraForAgents"
-    ],
+    "sources": ["hosted", "url-fix", "InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -968,13 +850,8 @@
     "logo_url": "https://www.google.com/s2/favicons?domain=arker.ai&sz=128",
     "display_name": "Arker",
     "discovery": [],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "last_verified_at": "2026-11-24T16:03:00.566Z"
   },
@@ -984,10 +861,7 @@
     "website": "https://azure.microsoft.com/en-us/products/container-apps",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents",
-      "boxyard"
-    ],
+    "sources": ["InfraForAgents", "boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -999,17 +873,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=azure.microsoft.com&sz=128",
     "display_name": "Azure Container Apps Dynamic Sessions",
-    "discovery": [
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents", "boxyard.dev"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "last_verified_at": "2026-11-24T16:03:00.620Z"
   },
@@ -1019,10 +885,7 @@
     "website": "https://sandboxes.azure.com",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
-    "sources": [
-      "boxyard",
-      "firecrawl:boxyard"
-    ],
+    "sources": ["boxyard", "firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -1034,9 +897,7 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/azure-microsoft-com-84e4790056cbe24b.png",
     "display_name": "Azure Container Apps Sandboxes",
-    "discovery": [
-      "boxyard.dev"
-    ],
+    "discovery": ["boxyard.dev"],
     "isolation": [
       "Firecracker microVM",
       "Container sandbox",
@@ -1055,11 +916,7 @@
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container"],
     "docs": [
       {
         "description": "Azure Container Apps Sandboxes profile",
@@ -1123,13 +980,8 @@
       "InfraForAgents",
       "LangChain"
     ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Shared code runner"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "isolation": ["Managed sandbox runtime", "Shared code runner"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -1178,26 +1030,16 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=docs.baseten.co&sz=128",
     "display_name": "Baseten Sandboxes",
-    "discovery": [
-      "Curated index"
-    ],
+    "discovery": ["Curated index"],
     "isolation": [
       "Firecracker microVM",
       "Container sandbox",
       "KVM hardware VM",
       "MicroVM"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "container",
-      "kvm"
-    ],
+    "isolation_technologies": ["firecracker", "container", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -1300,13 +1142,7 @@
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "beta",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container",
-      "gvisor",
-      "gpu"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container", "gvisor", "gpu"],
     "docs": [
       {
         "description": "Beam documentation",
@@ -1415,19 +1251,11 @@
       "virtual_desktop",
       "managed_runtime"
     ],
-    "funding": [
-      "8VC",
-      "General Catalyst"
-    ],
+    "funding": ["8VC", "General Catalyst"],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "desktop",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "desktop", "microvm", "container"],
     "docs": [
       {
         "description": "Blaxel overview",
@@ -1476,17 +1304,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=bluerock.io&sz=128",
     "display_name": "BlueRock Agent Sandbox",
-    "discovery": [
-      "Awesome list",
-      "roost.guide"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Awesome list", "roost.guide"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
@@ -1536,22 +1356,10 @@
       "InfraForAgents",
       "boxyard.dev"
     ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM",
-      "Persistent VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
-    "funding": [
-      "Y Combinator (Fall 2026)",
-      "Y Combinator"
-    ],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "isolation": ["Firecracker microVM", "KVM hardware VM", "Persistent VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
+    "funding": ["Y Combinator (Fall 2026)", "Y Combinator"],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -1624,18 +1432,10 @@
       "boxyard.dev",
       "LangChain"
     ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "last_verified_at": "2026-11-24T16:03:01.039Z"
   },
   {
@@ -1644,11 +1444,7 @@
     "website": "https://brimble.io",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
-    "sources": [
-      "hosted",
-      "InfraForAgents",
-      "firecrawl:boxyard"
-    ],
+    "sources": ["hosted", "InfraForAgents", "firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -1660,16 +1456,9 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/brimble-io-f7270dfe6908168e.png",
     "display_name": "Brimble Sandboxes",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
@@ -1709,17 +1498,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=browser-use.com&sz=128",
     "display_name": "Browser Use Cloud",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
     "funding": [],
     "docs": [
       {
@@ -1782,23 +1563,10 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=browserbase.com&sz=128",
     "display_name": "Browserbase",
-    "discovery": [
-      "Curated index",
-      "agentsandboxes.org",
-      "Product Hunt"
-    ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
-    "funding": [
-      "Y Combinator",
-      "Basecase Capital"
-    ],
+    "discovery": ["Curated index", "agentsandboxes.org", "Product Hunt"],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
+    "funding": ["Y Combinator", "Basecase Capital"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -1858,17 +1626,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=browserless.io&sz=128",
     "display_name": "Browserless",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
     "funding": [],
     "docs": [
       {
@@ -1922,25 +1682,14 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/buddy-works-21f504fce9d2d8cd.png",
     "display_name": "Buddy Sandboxes",
-    "discovery": [
-      "roost.guide",
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["roost.guide", "InfraForAgents", "boxyard.dev"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux"
-    ],
+    "sandbox_capabilities": ["linux"],
     "docs": [
       {
         "description": "Buddy Sandboxes provide persistent VMs for coding.",
@@ -1959,9 +1708,7 @@
     "website": "https://www.byteplus.com/en/solutions/ai-cloud-native-sandbox",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
-    "sources": [
-      "firecrawl:boxyard"
-    ],
+    "sources": ["firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -1973,28 +1720,14 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/byteplus-com-b3d77257c064e2d4.png",
     "display_name": "BytePlus AI Cloud Native Sandbox",
-    "discovery": [
-      "boxyard"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM",
-      "Virtual desktop"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "virtual_desktop"
-    ],
+    "discovery": ["boxyard"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM", "Virtual desktop"],
+    "isolation_technologies": ["firecracker", "kvm", "virtual_desktop"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "desktop",
-      "microvm"
-    ],
+    "sandbox_capabilities": ["linux", "desktop", "microvm"],
     "docs": [
       {
         "description": "BytePlus AI Cloud Native Sandbox profile",
@@ -2065,11 +1798,7 @@
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "desktop",
-      "microvm"
-    ],
+    "sandbox_capabilities": ["linux", "desktop", "microvm"],
     "docs": [
       {
         "description": "Agent sandbox documentation",
@@ -2127,16 +1856,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=platform.claude.com&sz=128",
     "display_name": "Claude code execution tool",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -2223,17 +1945,11 @@
       "kvm",
       "remote_browser"
     ],
-    "funding": [
-      "Product Hunt launch"
-    ],
+    "funding": ["Product Hunt launch"],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container"],
     "docs": [
       {
         "description": "Cloudflare Sandbox concepts documentation",
@@ -2280,11 +1996,7 @@
     "website": "https://coasty.ai/platform/",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "hosted",
-      "url-fix",
-      "InfraForAgents"
-    ],
+    "sources": ["hosted", "url-fix", "InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -2297,13 +2009,8 @@
     "logo_url": "https://www.google.com/s2/favicons?domain=coasty.ai&sz=128",
     "display_name": "Coasty Machines",
     "discovery": [],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -2333,16 +2040,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=codapi.org&sz=128",
     "display_name": "Codapi",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Shared code runner"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Shared code runner"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -2400,22 +2100,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=coder.com&sz=128",
     "display_name": "Coder",
-    "discovery": [
-      "Curated index",
-      "Awesome list"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Dev container"
-    ],
-    "isolation_technologies": [
-      "container"
-    ],
+    "discovery": ["Curated index", "Awesome list"],
+    "isolation": ["Container sandbox", "Dev container"],
+    "isolation_technologies": ["container"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -2476,16 +2165,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=learn.chatgpt.com&sz=128",
     "display_name": "Codex CLI sandboxing",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -2517,10 +2199,7 @@
     "website": "https://collimate.ai",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents",
-      "boxyard"
-    ],
+    "sources": ["InfraForAgents", "boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -2532,17 +2211,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=collimate.ai&sz=128",
     "display_name": "Collimate Sandboxes",
-    "discovery": [
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents", "boxyard.dev"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -2572,26 +2243,16 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=controlplane.com&sz=128",
     "display_name": "Control Plane Sandboxes",
-    "discovery": [
-      "Curated index"
-    ],
+    "discovery": ["Curated index"],
     "isolation": [
       "Firecracker microVM",
       "Container sandbox",
       "KVM hardware VM",
       "MicroVM"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "container",
-      "kvm"
-    ],
+    "isolation_technologies": ["firecracker", "container", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -2661,20 +2322,10 @@
       "boxyard.dev",
       "Product Hunt"
     ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
-    "funding": [
-      "Product Hunt launch"
-    ],
-    "sandbox_capabilities": [
-      "microvm"
-    ]
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
+    "funding": ["Product Hunt launch"],
+    "sandbox_capabilities": ["microvm"]
   },
   {
     "slug": "cua",
@@ -2712,17 +2363,9 @@
       "agentsandboxes.org",
       "Product Hunt"
     ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
-    "funding": [
-      "Product Hunt launch"
-    ],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
+    "funding": ["Product Hunt launch"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -2756,10 +2399,7 @@
     "website": "https://cubesandbox.com",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "github:agent sandbox",
-      "InfraForAgents"
-    ],
+    "sources": ["github:agent sandbox", "InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -2771,17 +2411,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=cubesandbox.com&sz=128",
     "display_name": "CubeSandbox",
-    "discovery": [
-      "GitHub",
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["GitHub", "InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -2811,16 +2443,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=datalayer.ai&sz=128",
     "display_name": "Datalayer Runtimes",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -2922,11 +2547,7 @@
       "apple_virtualization",
       "managed_runtime"
     ],
-    "funding": [
-      "Y Combinator",
-      "Decibel",
-      "500 Global"
-    ],
+    "funding": ["Y Combinator", "Decibel", "500 Global"],
     "offering_type": "oss",
     "availability": "public",
     "launch_stage": "ga",
@@ -2991,10 +2612,7 @@
     "website": "https://declaw.ai",
     "profile": null,
     "category_guess": "Discovered",
-    "sources": [
-      "InfraForAgents",
-      "awesome-fhiltscher"
-    ],
+    "sources": ["InfraForAgents", "awesome-fhiltscher"],
     "extra": true,
     "website_status": "broken",
     "website_check": {
@@ -3005,10 +2623,7 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=declaw.ai&sz=128",
     "display_name": "Declaw Sandboxes",
-    "discovery": [
-      "InfraForAgents",
-      "awesome-list"
-    ],
+    "discovery": ["InfraForAgents", "awesome-list"],
     "isolation": [],
     "funding": []
   },
@@ -3044,13 +2659,8 @@
       "boxyard.dev",
       "Product Hunt"
     ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [
       "Y Combinator (Summer 2025)",
       "Y Combinator",
@@ -3087,11 +2697,7 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=deno.com&sz=128",
     "display_name": "Deno Deploy Sandbox",
-    "discovery": [
-      "Curated index",
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
+    "discovery": ["Curated index", "InfraForAgents", "boxyard.dev"],
     "isolation": [
       "Firecracker microVM",
       "KVM hardware VM",
@@ -3099,15 +2705,9 @@
       "Firecracker / microVM",
       "Cloud sandbox API"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -3161,9 +2761,7 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=docs.deno.com&sz=128",
     "display_name": "Deno Sandboxes",
-    "discovery": [
-      "awesome-list"
-    ],
+    "discovery": ["awesome-list"],
     "isolation": [],
     "funding": [],
     "offering_type": "hosted",
@@ -3218,23 +2816,12 @@
       "KVM hardware VM",
       "MicroVM"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "container",
-      "kvm"
-    ],
-    "funding": [
-      "Y Combinator (Winter 2023)",
-      "Y Combinator"
-    ],
+    "isolation_technologies": ["firecracker", "container", "kvm"],
+    "funding": ["Y Combinator (Winter 2023)", "Y Combinator"],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container"],
     "docs": [
       {
         "description": "Depot Sandboxes homepage",
@@ -3277,16 +2864,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=developers.openai.com&sz=128",
     "display_name": "Developers",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -3313,10 +2893,7 @@
     "website": "https://dexto.ai",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "hosted",
-      "InfraForAgents"
-    ],
+    "sources": ["hosted", "InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -3328,16 +2905,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=dexto.ai&sz=128",
     "display_name": "Dexto",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -3368,17 +2938,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=digitalocean.com&sz=128",
     "display_name": "DigitalOcean Harness Runtime",
-    "discovery": [
-      "Curated index",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Cloud-managed execution"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index", "boxyard.dev"],
+    "isolation": ["Managed sandbox runtime", "Cloud-managed execution"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -3444,24 +3006,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=docker.com&sz=128",
     "display_name": "Docker Cloud Sandboxes",
-    "discovery": [
-      "Curated index",
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Docker containers"
-    ],
-    "isolation_technologies": [
-      "container",
-      "docker"
-    ],
+    "discovery": ["Curated index", "InfraForAgents", "boxyard.dev"],
+    "isolation": ["Container sandbox", "Docker containers"],
+    "isolation_technologies": ["container", "docker"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -3525,24 +3074,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=docs.docker.com&sz=128",
     "display_name": "Docker Sandboxes",
-    "discovery": [
-      "Curated index",
-      "GitHub"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Docker containers",
-      "Local isolation"
-    ],
-    "isolation_technologies": [
-      "container",
-      "docker"
-    ],
+    "discovery": ["Curated index", "GitHub"],
+    "isolation": ["Container sandbox", "Docker containers", "Local isolation"],
+    "isolation_technologies": ["container", "docker"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -3584,9 +3120,7 @@
     "website": "https://soulteary.com/2023/07/25/open-source-implementation-of-openai-code-interpreter-gpt-code-ui.html",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "github-topic:code-interpreter"
-    ],
+    "sources": ["github-topic:code-interpreter"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -3598,22 +3132,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=soulteary.com&sz=128",
     "display_name": "docker-code-interpreter",
-    "discovery": [
-      "GitHub"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Docker containers"
-    ],
-    "isolation_technologies": [
-      "container",
-      "docker"
-    ],
+    "discovery": ["GitHub"],
+    "isolation": ["Container sandbox", "Docker containers"],
+    "isolation_technologies": ["container", "docker"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ]
+    "sandbox_capabilities": ["linux", "container"]
   },
   {
     "slug": "e2b",
@@ -3699,19 +3222,11 @@
       "virtual_desktop",
       "managed_runtime"
     ],
-    "funding": [
-      "Insight Partners",
-      "Y Combinator (S23)"
-    ],
+    "funding": ["Insight Partners", "Y Combinator (S23)"],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "desktop",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "desktop", "microvm", "container"],
     "docs": [
       {
         "description": "Billing and limits documentation",
@@ -3769,9 +3284,7 @@
     "website": "https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox",
     "profile": null,
     "category_guess": "Open source / self-hosted sandbox",
-    "sources": [
-      "firecrawl:github-topic-ai-sandbox"
-    ],
+    "sources": ["firecrawl:github-topic-ai-sandbox"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -3783,23 +3296,14 @@
     },
     "logo_url": "https://explore-feed.github.com/topics/ai-sandbox/ai-sandbox.png",
     "display_name": "Ephemeral-AI-Lab",
-    "discovery": [
-      "github-topic-ai-sandbox"
-    ],
-    "isolation": [
-      "Container sandbox"
-    ],
-    "isolation_technologies": [
-      "container"
-    ],
+    "discovery": ["github-topic-ai-sandbox"],
+    "isolation": ["Container sandbox"],
+    "isolation_technologies": ["container"],
     "funding": [],
     "offering_type": "oss",
     "availability": "public",
     "launch_stage": "unknown",
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "GitHub repository for Ephemeral Sandbox",
@@ -3813,9 +3317,7 @@
     "website": "https://eqvps.com/en/sandboxes",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
-    "sources": [
-      "firecrawl:boxyard"
-    ],
+    "sources": ["firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -3827,25 +3329,14 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/eqvps-com-5c9208d4d503281e.png",
     "display_name": "EQVPS Sandboxes",
-    "discovery": [
-      "boxyard"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "discovery": ["boxyard"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm"
-    ],
+    "sandbox_capabilities": ["linux", "microvm"],
     "docs": [
       {
         "description": "EQVPS Sandboxes profile",
@@ -3897,19 +3388,10 @@
       "GitHub",
       "boxyard.dev"
     ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM",
-      "Persistent VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "isolation": ["Firecracker microVM", "KVM hardware VM", "Persistent VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -3995,11 +3477,7 @@
       "Virtual desktop",
       "Persistent VM"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "virtual_desktop"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "virtual_desktop"],
     "funding": [
       "Y Combinator (Summer 2024)",
       "Y Combinator",
@@ -4008,11 +3486,7 @@
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "desktop",
-      "microvm"
-    ],
+    "sandbox_capabilities": ["linux", "desktop", "microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -4062,16 +3536,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=aistudio.google.com&sz=128",
     "display_name": "Gemini API code execution",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -4115,26 +3582,14 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/cloud-google-com-795269589e39d4fc.png",
     "display_name": "Gemini Enterprise Agent Platform Code Execution",
-    "discovery": [
-      "Curated index",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Managed sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "container",
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index", "boxyard.dev"],
+    "isolation": ["Container sandbox", "Managed sandbox runtime"],
+    "isolation_technologies": ["container", "managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -4193,21 +3648,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=docs.github.com&sz=128",
     "display_name": "GitHub Codespaces",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Dev container"
-    ],
-    "isolation_technologies": [
-      "container"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Container sandbox", "Dev container"],
+    "isolation_technologies": ["container"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -4269,22 +3714,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=glot.io&sz=128",
     "display_name": "glot.io",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Docker containers"
-    ],
-    "isolation_technologies": [
-      "container",
-      "docker"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Container sandbox", "Docker containers"],
+    "isolation_technologies": ["container", "docker"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "GitHub docs (in-repo)",
@@ -4322,9 +3756,7 @@
     "website": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
     "profile": null,
     "category_guess": "Discovered",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -4336,9 +3768,7 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=cloud.google.com&sz=128",
     "display_name": "Google Agent Platform Sandbox",
-    "discovery": [
-      "InfraForAgents"
-    ],
+    "discovery": ["InfraForAgents"],
     "isolation": [],
     "funding": []
   },
@@ -4348,9 +3778,7 @@
     "website": "https://fullstack-agent-ui.vercel.app",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "github:langsmith sandbox"
-    ],
+    "sources": ["github:langsmith sandbox"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -4362,16 +3790,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=fullstack-agent-ui.vercel.app&sz=128",
     "display_name": "HITL-Agent-with-Sandbox",
-    "discovery": [
-      "GitHub"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["GitHub"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -4417,17 +3838,9 @@
       "Firecracker / microVM",
       "Cloud sandbox API"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
-    "funding": [
-      "Y Combinator (W24)"
-    ],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
+    "funding": ["Y Combinator (W24)"],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -4469,11 +3882,7 @@
     "website": "https://huggingface.co/docs/huggingface_hub/main/en/guides/sandbox",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
-    "sources": [
-      "InfraForAgents",
-      "awesome-arjan",
-      "firecrawl:boxyard"
-    ],
+    "sources": ["InfraForAgents", "awesome-arjan", "firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -4485,32 +3894,19 @@
     },
     "logo_url": "https://huggingface.co/assets/hugging-face-logo.png",
     "display_name": "Hugging Face Sandboxes",
-    "discovery": [
-      "InfraForAgents",
-      "awesome-list"
-    ],
+    "discovery": ["InfraForAgents", "awesome-list"],
     "isolation": [
       "Firecracker microVM",
       "Container sandbox",
       "Docker containers",
       "KVM hardware VM"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "container",
-      "docker",
-      "kvm"
-    ],
+    "isolation_technologies": ["firecracker", "container", "docker", "kvm"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container",
-      "gpu"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container", "gpu"],
     "docs": [
       {
         "description": "Comparison between Blaxel and Hugging Face Sandboxes",
@@ -4545,17 +3941,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=hyperbeam.com&sz=128",
     "display_name": "Hyperbeam",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
     "funding": [],
     "docs": [
       {
@@ -4622,26 +4010,14 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/hyperbrowser-ai-8aa483f2426f3580.png",
     "display_name": "Hyperbrowser Sandboxes",
-    "discovery": [
-      "Curated index",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
+    "discovery": ["Curated index", "boxyard.dev"],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "gpu"
-    ],
+    "sandbox_capabilities": ["linux", "gpu"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -4704,23 +4080,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=instabox.sh&sz=128",
     "display_name": "InstaBox",
-    "discovery": [
-      "roost.guide",
-      "InfraForAgents",
-      "GitHub"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "discovery": ["roost.guide", "InfraForAgents", "GitHub"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ]
+    "sandbox_capabilities": ["microvm"]
   },
   {
     "slug": "instavm",
@@ -4765,15 +4129,9 @@
       "Firecracker / microVM",
       "Cloud sandbox API"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -4807,9 +4165,7 @@
     "website": "https://www.tryisle.com",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -4821,16 +4177,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=tryisle.com&sz=128",
     "display_name": "Isle",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -4872,19 +4221,10 @@
       "InfraForAgents",
       "boxyard.dev"
     ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM",
-      "Persistent VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "isolation": ["Firecracker microVM", "KVM hardware VM", "Persistent VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -4918,10 +4258,7 @@
     "website": "https://isorun.ai",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents",
-      "boxyard"
-    ],
+    "sources": ["InfraForAgents", "boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -4933,17 +4270,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=isorun.ai&sz=128",
     "display_name": "Isorun Sandboxes",
-    "discovery": [
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents", "boxyard.dev"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -4973,16 +4302,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=jdoodle.com&sz=128",
     "display_name": "JDoodle Compiler API",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -5025,9 +4347,7 @@
     "website": "https://jilebi.ai",
     "profile": null,
     "category_guess": "Discovered",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "broken",
     "website_check": {
@@ -5039,9 +4359,7 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=jilebi.ai&sz=128",
     "display_name": "jilebi",
-    "discovery": [
-      "InfraForAgents"
-    ],
+    "discovery": ["InfraForAgents"],
     "isolation": [],
     "funding": []
   },
@@ -5073,17 +4391,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=judge0.com&sz=128",
     "display_name": "Judge0",
-    "discovery": [
-      "Curated index",
-      "agentsandboxes.org"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Shared code runner"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index", "agentsandboxes.org"],
+    "isolation": ["Managed sandbox runtime", "Shared code runner"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -5143,17 +4453,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=kasm.com&sz=128",
     "display_name": "Kasm Workspaces",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
     "funding": [],
     "docs": [
       {
@@ -5184,9 +4486,7 @@
     "website": "https://kedge.dev",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -5198,16 +4498,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=kedge.dev&sz=128",
     "display_name": "Kedge Workspaces",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -5237,20 +4530,10 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=kernel.sh&sz=128",
     "display_name": "Kernel",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
-    "funding": [
-      "Unusual Ventures"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
+    "funding": ["Unusual Ventures"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -5339,12 +4622,7 @@
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "gvisor",
-      "gpu"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "gvisor", "gpu"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -5432,12 +4710,7 @@
     "funding": [],
     "offering_type": "oss",
     "availability": "public",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container",
-      "gvisor"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container", "gvisor"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -5477,29 +4750,18 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/langchain-com-d65fe7a5cc99f2e8.png",
     "display_name": "LangSmith Sandboxes",
-    "discovery": [
-      "InfraForAgents",
-      "sandboxindex.dev",
-      "boxyard.dev"
-    ],
+    "discovery": ["InfraForAgents", "sandboxindex.dev", "boxyard.dev"],
     "isolation": [
       "Firecracker microVM",
       "KVM hardware VM",
       "Managed sandbox runtime"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm"
-    ],
+    "sandbox_capabilities": ["linux", "microvm"],
     "docs": [
       {
         "description": "LangSmith Sandboxes profile",
@@ -5553,17 +4815,9 @@
       "Firecracker / microVM",
       "Cloud sandbox API"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
-    "funding": [
-      "Y Combinator"
-    ],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
+    "funding": ["Y Combinator"],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -5610,16 +4864,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=lightning.ai&sz=128",
     "display_name": "Lightning AI Sandbox",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -5683,17 +4930,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=lightpanda.io&sz=128",
     "display_name": "Lightpanda",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
     "funding": [],
     "docs": [
       {
@@ -5761,20 +5000,12 @@
       "boxyard.dev",
       "LangChain"
     ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Lizard Sandboxes Documentation",
@@ -5792,10 +5023,7 @@
     "website": "https://vndee.github.io/llm-sandbox",
     "profile": null,
     "category_guess": "Open-source runtimes to self-host",
-    "sources": [
-      "github-topic:llm-sandbox",
-      "github-topic:code-interpreter"
-    ],
+    "sources": ["github-topic:llm-sandbox", "github-topic:code-interpreter"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -5807,21 +5035,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=vndee.github.io&sz=128",
     "display_name": "LLM Sandbox",
-    "discovery": [
-      "GitHub"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Self-hosted runtime"
-    ],
-    "isolation_technologies": [
-      "container"
-    ],
+    "discovery": ["GitHub"],
+    "isolation": ["Container sandbox", "Self-hosted runtime"],
+    "isolation_technologies": ["container"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ]
+    "sandbox_capabilities": ["linux", "container"]
   },
   {
     "slug": "llm-in-sandbox",
@@ -5829,9 +5047,7 @@
     "website": "https://arxiv.org/abs/2601.16206",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "github:agent computer sandbox"
-    ],
+    "sources": ["github:agent computer sandbox"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -5843,16 +5059,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=arxiv.org&sz=128",
     "display_name": "llm-in-sandbox",
-    "discovery": [
-      "GitHub"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["GitHub"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -5861,9 +5070,7 @@
     "website": "https://machine0.io",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -5875,16 +5082,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=machine0.io&sz=128",
     "display_name": "Machine0",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -5922,22 +5122,12 @@
       "GitHub",
       "awesome-arjan"
     ],
-    "isolation": [
-      "Container sandbox",
-      "Self-hosted runtime"
-    ],
-    "isolation_technologies": [
-      "container"
-    ],
-    "funding": [
-      "Product Hunt launch"
-    ],
+    "isolation": ["Container sandbox", "Self-hosted runtime"],
+    "isolation_technologies": ["container"],
+    "funding": ["Product Hunt launch"],
     "offering_type": "oss",
     "availability": "public",
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Microsandbox GitHub repository",
@@ -5967,21 +5157,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=reef.clawbits.ai&sz=128",
     "display_name": "microsandbox-reef",
-    "discovery": [
-      "GitHub"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "discovery": ["GitHub"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ]
+    "sandbox_capabilities": ["microvm"]
   },
   {
     "slug": "minimal",
@@ -6008,22 +5188,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=minimal.dev&sz=128",
     "display_name": "Minimal",
-    "discovery": [
-      "Curated index",
-      "GitHub"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Local isolation"
-    ],
-    "isolation_technologies": [
-      "container"
-    ],
+    "discovery": ["Curated index", "GitHub"],
+    "isolation": ["Container sandbox", "Local isolation"],
+    "isolation_technologies": ["container"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -6069,24 +5238,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=miosa.ai&sz=128",
     "display_name": "Miosa Sandboxes",
-    "discovery": [
-      "InfraForAgents",
-      "GitHub",
-      "npm",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "discovery": ["InfraForAgents", "GitHub", "npm", "boxyard.dev"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ]
+    "sandbox_capabilities": ["microvm"]
   },
   {
     "slug": "mistral-code-interpreter",
@@ -6114,16 +5270,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=docs.mistral.ai&sz=128",
     "display_name": "Mistral code interpreter",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Cloud-managed execution"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Cloud-managed execution"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -6221,12 +5370,7 @@
       "virtual_desktop",
       "managed_runtime"
     ],
-    "funding": [
-      "Tiger Global",
-      "Redpoint",
-      "Amplify",
-      "Lux Capital"
-    ],
+    "funding": ["Tiger Global", "Redpoint", "Amplify", "Lux Capital"],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
@@ -6318,17 +5462,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=cloud.morph.so&sz=128",
     "display_name": "Morph Cloud",
-    "discovery": [
-      "Curated index",
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index", "InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -6359,12 +5495,7 @@
     "website": "https://sandbox.mosaicos.com",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "roost.guide",
-      "roost-map",
-      "InfraForAgents",
-      "boxyard"
-    ],
+    "sources": ["roost.guide", "roost-map", "InfraForAgents", "boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -6376,18 +5507,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=sandbox.mosaicos.com&sz=128",
     "display_name": "Mosaic Sandbox",
-    "discovery": [
-      "roost.guide",
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["roost.guide", "InfraForAgents", "boxyard.dev"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -6396,9 +5518,7 @@
     "website": "https://munito.ai/sandboxes",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
-    "sources": [
-      "firecrawl:roost-providers-munito"
-    ],
+    "sources": ["firecrawl:roost-providers-munito"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -6410,9 +5530,7 @@
     },
     "logo_url": "https://roost.guide/logos/munito.svg",
     "display_name": "Munito AI Sandboxes",
-    "discovery": [
-      "roost-providers-munito"
-    ],
+    "discovery": ["roost-providers-munito"],
     "isolation": [
       "Firecracker microVM",
       "Container sandbox",
@@ -6431,12 +5549,7 @@
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "beta",
-    "sandbox_capabilities": [
-      "linux",
-      "desktop",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "desktop", "microvm", "container"],
     "docs": [
       {
         "description": "Pricing and plans for Munito AI sandboxes",
@@ -6482,28 +5595,16 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=namespace.so&sz=128",
     "display_name": "Namespace",
-    "discovery": [
-      "Curated index",
-      "roost.guide",
-      "boxyard.dev"
-    ],
+    "discovery": ["Curated index", "roost.guide", "boxyard.dev"],
     "isolation": [
       "Firecracker microVM",
       "Container sandbox",
       "KVM hardware VM",
       "MicroVM"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "container",
-      "kvm"
-    ],
+    "isolation_technologies": ["firecracker", "container", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -6545,9 +5646,7 @@
     "website": "https://tokenfactory.nebius.com/sandboxes/about",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "broken",
     "website_check": {
@@ -6559,16 +5658,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=tokenfactory.nebius.com&sz=128",
     "display_name": "Nebius Token Factory Sandboxes",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -6577,9 +5669,7 @@
     "website": "https://kvcache-ai.github.io/AgentENV/latest/concepts/sandboxes.html",
     "profile": null,
     "category_guess": "Discovered",
-    "sources": [
-      "awesome-fhiltscher"
-    ],
+    "sources": ["awesome-fhiltscher"],
     "extra": true,
     "website_status": "broken",
     "website_check": {
@@ -6591,9 +5681,7 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=kvcache-ai.github.io&sz=128",
     "display_name": "networking and persistence",
-    "discovery": [
-      "awesome-list"
-    ],
+    "discovery": ["awesome-list"],
     "isolation": [],
     "funding": []
   },
@@ -6603,11 +5691,7 @@
     "website": "https://nodus-compute.ai",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "roost.guide",
-      "roost-map",
-      "InfraForAgents"
-    ],
+    "sources": ["roost.guide", "roost-map", "InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -6619,17 +5703,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=nodus-compute.ai&sz=128",
     "display_name": "Nodus Compute",
-    "discovery": [
-      "roost.guide",
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["roost.guide", "InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -6660,23 +5736,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=nono.sh&sz=128",
     "display_name": "nono",
-    "discovery": [
-      "Curated index",
-      "GitHub",
-      "LangChain"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Local isolation"
-    ],
-    "isolation_technologies": [
-      "container"
-    ],
+    "discovery": ["Curated index", "GitHub", "LangChain"],
+    "isolation": ["Container sandbox", "Local isolation"],
+    "isolation_technologies": ["container"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -6768,18 +5832,11 @@
       "kata",
       "managed_runtime"
     ],
-    "funding": [
-      "Product Hunt launch"
-    ],
+    "funding": ["Product Hunt launch"],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container",
-      "gpu"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container", "gpu"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -6834,17 +5891,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=notte.cc&sz=128",
     "display_name": "Notte",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
     "funding": [],
     "docs": [
       {
@@ -6936,20 +5985,12 @@
       "InfraForAgents",
       "LangChain"
     ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -7012,17 +6053,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=omnirun.io&sz=128",
     "display_name": "OmniRun",
-    "discovery": [
-      "Awesome list",
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Awesome list", "InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -7053,17 +6086,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=ona.com&sz=128",
     "display_name": "Ona (formerly Gitpod)",
-    "discovery": [
-      "Curated index",
-      "Awesome list"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index", "Awesome list"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -7124,16 +6149,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=onecompiler.com&sz=128",
     "display_name": "OneCompiler Code Execution API",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -7152,10 +6170,7 @@
     "website": "https://openai.com",
     "profile": null,
     "category_guess": "Cloud provider code execution",
-    "sources": [
-      "boxyard",
-      "firecrawl:boxyard"
-    ],
+    "sources": ["boxyard", "firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -7167,10 +6182,7 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/openai-com-241b164caba6998f.png",
     "display_name": "OpenAI Code Interpreter",
-    "discovery": [
-      "boxyard.dev",
-      "boxyard"
-    ],
+    "discovery": ["boxyard.dev", "boxyard"],
     "isolation": [
       "Container sandbox",
       "Docker containers",
@@ -7188,12 +6200,7 @@
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "desktop",
-      "container",
-      "gpu"
-    ],
+    "sandbox_capabilities": ["linux", "desktop", "container", "gpu"],
     "docs": [
       {
         "description": "Blaxel vs OpenAI Code Interpreter",
@@ -7250,24 +6257,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=opencomputer.dev&sz=128",
     "display_name": "OpenComputer",
-    "discovery": [
-      "Curated index",
-      "Awesome list",
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM",
-      "Persistent VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "discovery": ["Curated index", "Awesome list", "InfraForAgents"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM", "Persistent VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -7320,23 +6314,15 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=docs.openhands.dev&sz=128",
     "display_name": "OpenHands Runtime",
-    "discovery": [
-      "Curated index"
-    ],
+    "discovery": ["Curated index"],
     "isolation": [
       "Container sandbox",
       "Docker containers",
       "Self-hosted runtime"
     ],
-    "isolation_technologies": [
-      "container",
-      "docker"
-    ],
+    "isolation_technologies": ["container", "docker"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -7370,12 +6356,7 @@
     "website": "https://openpond.ai",
     "profile": null,
     "category_guess": "Stealth / pre-launch sandbox",
-    "sources": [
-      "hosted",
-      "url-fix",
-      "InfraForAgents",
-      "firecrawl:boxyard"
-    ],
+    "sources": ["hosted", "url-fix", "InfraForAgents", "firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -7393,19 +6374,12 @@
       "KVM hardware VM",
       "Managed sandbox runtime"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
     "funding": [],
     "offering_type": "stealth",
     "availability": "waitlist",
     "launch_stage": "pre-launch",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm"
-    ],
+    "sandbox_capabilities": ["linux", "microvm"],
     "docs": [
       {
         "description": "Official website",
@@ -7444,26 +6418,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=open-sandbox.ai&sz=128",
     "display_name": "OpenSandbox",
-    "discovery": [
-      "GitHub",
-      "InfraForAgents",
-      "LangChain",
-      "Product Hunt"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Self-hosted runtime"
-    ],
-    "isolation_technologies": [
-      "container"
-    ],
-    "funding": [
-      "Product Hunt launch"
-    ],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ]
+    "discovery": ["GitHub", "InfraForAgents", "LangChain", "Product Hunt"],
+    "isolation": ["Container sandbox", "Self-hosted runtime"],
+    "isolation_technologies": ["container"],
+    "funding": ["Product Hunt launch"],
+    "sandbox_capabilities": ["linux", "container"]
   },
   {
     "slug": "orgo",
@@ -7494,19 +6453,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=orgo.ai&sz=128",
     "display_name": "Orgo",
-    "discovery": [
-      "Curated index",
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
+    "discovery": ["Curated index", "InfraForAgents", "boxyard.dev"],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
     "funding": [],
     "docs": [
       {
@@ -7541,9 +6490,7 @@
     "website": "https://orkestr.eu/sandboxes",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -7555,16 +6502,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=orkestr.eu&sz=128",
     "display_name": "Orkestr Sandboxes",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -7592,29 +6532,14 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/pandastack-ai-67e39c39aa686557.png",
     "display_name": "PandaStack Sandbox",
-    "discovery": [
-      "roost.guide",
-      "GitHub",
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "discovery": ["roost.guide", "GitHub", "InfraForAgents", "boxyard.dev"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "gpu"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "gpu"],
     "docs": [
       {
         "description": "Official website",
@@ -7648,17 +6573,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=paperpod.dev&sz=128",
     "display_name": "PaperPod",
-    "discovery": [
-      "Hacker News",
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Hacker News", "InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -7667,9 +6584,7 @@
     "website": "https://www.perplexity.ai",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
-    "sources": [
-      "firecrawl:boxyard"
-    ],
+    "sources": ["firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -7681,9 +6596,7 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/perplexity-ai-11b14628d781673f.png",
     "display_name": "Perplexity Sandbox",
-    "discovery": [
-      "boxyard"
-    ],
+    "discovery": ["boxyard"],
     "isolation": [],
     "funding": [],
     "offering_type": "hosted",
@@ -7702,11 +6615,7 @@
     "website": "https://ppio.com",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "hosted",
-      "url-fix",
-      "InfraForAgents"
-    ],
+    "sources": ["hosted", "url-fix", "InfraForAgents"],
     "extra": true,
     "website_status": "broken",
     "website_check": {
@@ -7718,13 +6627,8 @@
     "logo_url": "https://www.google.com/s2/favicons?domain=ppio.com&sz=128",
     "display_name": "PPIO",
     "discovery": [],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -7754,29 +6658,18 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/primeintellect-ai-bbe0aa5eb8988fc4.png",
     "display_name": "Prime Sandboxes",
-    "discovery": [
-      "Curated index",
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
+    "discovery": ["Curated index", "InfraForAgents", "boxyard.dev"],
     "isolation": [
       "Firecracker microVM",
       "KVM hardware VM",
       "Managed sandbox runtime"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm"
-    ],
+    "sandbox_capabilities": ["linux", "microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -7806,9 +6699,7 @@
     "website": "https://prized.dev/docs/sandboxes-langchain?utm_source=langchain&utm_medium=listing&utm_campaign=lw-sdk",
     "profile": null,
     "category_guess": "Discovered",
-    "sources": [
-      "firecrawl:langchain-docs"
-    ],
+    "sources": ["firecrawl:langchain-docs"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -7820,9 +6711,7 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=prized.dev&sz=128",
     "display_name": "PrizedSandbox",
-    "discovery": [
-      "langchain-docs"
-    ],
+    "discovery": ["langchain-docs"],
     "isolation": [],
     "funding": []
   },
@@ -7850,27 +6739,16 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=pullrun.dev&sz=128",
     "display_name": "Pullrun",
-    "discovery": [
-      "Curated index",
-      "GitHub"
-    ],
+    "discovery": ["Curated index", "GitHub"],
     "isolation": [
       "Firecracker microVM",
       "Container sandbox",
       "KVM hardware VM",
       "Self-hosted runtime"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "container",
-      "kvm"
-    ],
+    "isolation_technologies": ["firecracker", "container", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container"],
     "docs": [
       {
         "description": "GitHub repository",
@@ -7908,22 +6786,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=qbox.sh&sz=128",
     "display_name": "qbox",
-    "discovery": [
-      "Curated index",
-      "Awesome list"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Self-hosted runtime"
-    ],
-    "isolation_technologies": [
-      "container"
-    ],
+    "discovery": ["Curated index", "Awesome list"],
+    "isolation": ["Container sandbox", "Self-hosted runtime"],
+    "isolation_technologies": ["container"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -7953,11 +6820,7 @@
     "website": "https://quave.one",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "roost.guide",
-      "roost",
-      "roost-map"
-    ],
+    "sources": ["roost.guide", "roost", "roost-map"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -7969,16 +6832,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=quave.one&sz=128",
     "display_name": "Quave ONE Agent Sandboxes",
-    "discovery": [
-      "roost.guide"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["roost.guide"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8006,30 +6862,19 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/railway-com-bd079c054f2a6c2d.png",
     "display_name": "Railway Sandboxes",
-    "discovery": [
-      "Curated index",
-      "InfraForAgents"
-    ],
+    "discovery": ["Curated index", "InfraForAgents"],
     "isolation": [
       "Firecracker microVM",
       "Container sandbox",
       "KVM hardware VM",
       "MicroVM"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "container",
-      "kvm"
-    ],
+    "isolation_technologies": ["firecracker", "container", "kvm"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -8073,27 +6918,18 @@
     },
     "logo_url": "https://news.ycombinator.com/y18.svg",
     "display_name": "Render",
-    "discovery": [
-      "roost.guide"
-    ],
+    "discovery": ["roost.guide"],
     "isolation": [
       "Container sandbox",
       "Docker containers",
       "Managed sandbox runtime"
     ],
-    "isolation_technologies": [
-      "container",
-      "docker",
-      "managed_runtime"
-    ],
+    "isolation_technologies": ["container", "docker", "managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Official platform information",
@@ -8111,11 +6947,7 @@
     "website": "https://rivet.dev/agentos",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents",
-      "github:agent sandbox",
-      "github:e2b sandbox"
-    ],
+    "sources": ["InfraForAgents", "github:agent sandbox", "github:e2b sandbox"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8127,17 +6959,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=rivet.dev&sz=128",
     "display_name": "Rivet agentOS",
-    "discovery": [
-      "InfraForAgents",
-      "GitHub"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents", "GitHub"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8166,24 +6990,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=docs.runloop.ai&sz=128",
     "display_name": "Runloop",
-    "discovery": [
-      "LangChain",
-      "GitHub"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
-    "funding": [
-      "Y Combinator"
-    ],
-    "sandbox_capabilities": [
-      "microvm"
-    ]
+    "discovery": ["LangChain", "GitHub"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
+    "funding": ["Y Combinator"],
+    "sandbox_capabilities": ["microvm"]
   },
   {
     "slug": "runpod-sandboxes",
@@ -8191,10 +7002,7 @@
     "website": "https://www.runpod.io",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "producthunt",
-      "hosted"
-    ],
+    "sources": ["producthunt", "hosted"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8206,19 +7014,10 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=runpod.io&sz=128",
     "display_name": "RunPod Sandboxes",
-    "discovery": [
-      "Product Hunt"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
-    "funding": [
-      "Product Hunt launch"
-    ]
+    "discovery": ["Product Hunt"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
+    "funding": ["Product Hunt launch"]
   },
   {
     "slug": "runta-runtimes",
@@ -8226,9 +7025,7 @@
     "website": "https://runta.com",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8240,16 +7037,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=runta.com&sz=128",
     "display_name": "Runta Runtimes",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8293,18 +7083,10 @@
       "boxyard.dev",
       "LangChain"
     ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -8342,10 +7124,7 @@
     "website": "https://www.sailresearch.com/sailboxes",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents",
-      "boxyard"
-    ],
+    "sources": ["InfraForAgents", "boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8357,17 +7136,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=sailresearch.com&sz=128",
     "display_name": "Sailboxes",
-    "discovery": [
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents", "boxyard.dev"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8376,9 +7147,7 @@
     "website": "https://www.salesforce.com/platform/sandboxes-environments/salesforce-sandbox-guide",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "awesome-comparesandboxes"
-    ],
+    "sources": ["awesome-comparesandboxes"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8390,16 +7159,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=salesforce.com&sz=128",
     "display_name": "Salesforce Sandbox",
-    "discovery": [
-      "Awesome list"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Awesome list"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8408,10 +7170,7 @@
     "website": "https://capakit.com",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "hn:show_hn:AI sandbox",
-      "hn:show_hn:mcp sandbox"
-    ],
+    "sources": ["hn:show_hn:AI sandbox", "hn:show_hn:mcp sandbox"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8423,16 +7182,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=capakit.com&sz=128",
     "display_name": "Sandbox AI",
-    "discovery": [
-      "Hacker News"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Hacker News"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8458,19 +7210,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=sandbox-as-a-service.com&sz=128",
     "display_name": "Sandbox as a Service",
-    "discovery": [
-      "Awesome list",
-      "InfraForAgents",
-      "boxyard.dev",
-      "GitHub"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Awesome list", "InfraForAgents", "boxyard.dev", "GitHub"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8479,9 +7221,7 @@
     "website": "https://questom-sandbox-agent.vercel.app",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "github:firecracker agent sandbox"
-    ],
+    "sources": ["github:firecracker agent sandbox"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8493,21 +7233,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=questom-sandbox-agent.vercel.app&sz=128",
     "display_name": "sandbox-agent",
-    "discovery": [
-      "GitHub"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "discovery": ["GitHub"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ]
+    "sandbox_capabilities": ["microvm"]
   },
   {
     "slug": "sandbox0",
@@ -8532,27 +7262,14 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/sandbox0-ai-75816d80638801ad.png",
     "display_name": "Sandbox0",
-    "discovery": [
-      "Awesome list",
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "gVisor",
-      "Managed sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "gvisor",
-      "managed_runtime"
-    ],
+    "discovery": ["Awesome list", "InfraForAgents", "boxyard.dev"],
+    "isolation": ["gVisor", "Managed sandbox runtime"],
+    "isolation_technologies": ["gvisor", "managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "gvisor"
-    ],
+    "sandbox_capabilities": ["linux", "gvisor"],
     "docs": [
       {
         "description": "Homepage for Sandbox0.",
@@ -8570,9 +7287,7 @@
     "website": "https://sandboxed.ai",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "hn:show_hn:code execution sandbox"
-    ],
+    "sources": ["hn:show_hn:code execution sandbox"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8584,16 +7299,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=sandboxed.ai&sz=128",
     "display_name": "Sandboxed AI",
-    "discovery": [
-      "Hacker News"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Hacker News"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8602,9 +7310,7 @@
     "website": "https://sandboxer.com/docs/mcp",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "npm:microvm sandbox agent"
-    ],
+    "sources": ["npm:microvm sandbox agent"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8616,21 +7322,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=sandboxer.com&sz=128",
     "display_name": "sandboxer-mcp",
-    "discovery": [
-      "npm"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "discovery": ["npm"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ]
+    "sandbox_capabilities": ["microvm"]
   },
   {
     "slug": "shardflux",
@@ -8638,11 +7334,7 @@
     "website": "https://shardflux.dev",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "hosted",
-      "url-fix",
-      "InfraForAgents"
-    ],
+    "sources": ["hosted", "url-fix", "InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8655,13 +7347,8 @@
     "logo_url": "https://www.google.com/s2/favicons?domain=shardflux.dev&sz=128",
     "display_name": "ShardFlux",
     "discovery": [],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8670,11 +7357,7 @@
     "website": "https://shellbox.dev",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "awesome-arjan",
-      "InfraForAgents",
-      "boxyard"
-    ],
+    "sources": ["awesome-arjan", "InfraForAgents", "boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8686,18 +7369,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=shellbox.dev&sz=128",
     "display_name": "shellbox.dev",
-    "discovery": [
-      "Awesome list",
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Awesome list", "InfraForAgents", "boxyard.dev"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8723,18 +7397,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=smolmachines.com&sz=128",
     "display_name": "smol machines",
-    "discovery": [
-      "InfraForAgents",
-      "boxyard.dev",
-      "GitHub"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents", "boxyard.dev", "GitHub"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8743,12 +7408,7 @@
     "website": "https://www.getsolari.com/sandboxes",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
-    "sources": [
-      "hosted",
-      "url-fix",
-      "InfraForAgents",
-      "firecrawl:boxyard"
-    ],
+    "sources": ["hosted", "url-fix", "InfraForAgents", "firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8779,11 +7439,7 @@
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "desktop",
-      "microvm"
-    ],
+    "sandbox_capabilities": ["linux", "desktop", "microvm"],
     "docs": [
       {
         "description": "Solari profile",
@@ -8801,9 +7457,7 @@
     "website": "https://spens.refwd.ai",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "hn:show_hn:coding agent sandbox"
-    ],
+    "sources": ["hn:show_hn:coding agent sandbox"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -8815,16 +7469,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=spens.refwd.ai&sz=128",
     "display_name": "Spens sandboxed",
-    "discovery": [
-      "Hacker News"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Hacker News"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -8854,16 +7501,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=sphere-engine.com&sz=128",
     "display_name": "Sphere Engine",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Shared code runner"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Shared code runner"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -8923,16 +7563,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=spinframework.dev&sz=128",
     "display_name": "Spin (Fermyon)",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -9011,19 +7644,12 @@
       "KVM hardware VM",
       "Managed sandbox runtime"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm"
-    ],
+    "sandbox_capabilities": ["linux", "microvm"],
     "docs": [
       {
         "description": "Agent sandbox documentation",
@@ -9117,10 +7743,7 @@
     "website": "https://sandbox.stateset.app",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents",
-      "boxyard"
-    ],
+    "sources": ["InfraForAgents", "boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -9132,17 +7755,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=sandbox.stateset.app&sz=128",
     "display_name": "StateSet Sandboxes",
-    "discovery": [
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents", "boxyard.dev"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -9183,17 +7798,9 @@
       "agentsandboxes.org",
       "Product Hunt"
     ],
-    "isolation": [
-      "Virtual desktop",
-      "Remote browser"
-    ],
-    "isolation_technologies": [
-      "virtual_desktop",
-      "remote_browser"
-    ],
-    "funding": [
-      "Abstract Ventures"
-    ],
+    "isolation": ["Virtual desktop", "Remote browser"],
+    "isolation_technologies": ["virtual_desktop", "remote_browser"],
+    "funding": ["Abstract Ventures"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -9231,9 +7838,7 @@
     "website": "https://docs.stripe.com/sandboxes",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "awesome-comparesandboxes"
-    ],
+    "sources": ["awesome-comparesandboxes"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -9245,16 +7850,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=docs.stripe.com&sz=128",
     "display_name": "Stripe Sandbox",
-    "discovery": [
-      "Awesome list"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Awesome list"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -9306,17 +7904,9 @@
       "Firecracker / microVM",
       "Cloud sandbox API"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
-    "funding": [
-      "Product Hunt launch"
-    ],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
+    "funding": ["Product Hunt launch"],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -9358,9 +7948,7 @@
     "website": "https://docs.superserve.ai/introduction",
     "profile": null,
     "category_guess": "Discovered",
-    "sources": [
-      "firecrawl:langchain-docs"
-    ],
+    "sources": ["firecrawl:langchain-docs"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -9372,9 +7960,7 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=docs.superserve.ai&sz=128",
     "display_name": "SuperserveSandbox",
-    "discovery": [
-      "langchain-docs"
-    ],
+    "discovery": ["langchain-docs"],
     "isolation": [],
     "funding": []
   },
@@ -9558,18 +8144,9 @@
       "KVM hardware VM",
       "Self-hosted runtime"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "container",
-      "docker",
-      "kvm"
-    ],
+    "isolation_technologies": ["firecracker", "container", "docker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container"],
     "docs": [
       {
         "description": "API reference",
@@ -9807,11 +8384,7 @@
     "website": "https://tama.computer",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "hn:show_hn:agent sandbox",
-      "InfraForAgents",
-      "boxyard"
-    ],
+    "sources": ["hn:show_hn:agent sandbox", "InfraForAgents", "boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -9823,18 +8396,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=tama.computer&sz=128",
     "display_name": "Tama",
-    "discovery": [
-      "Hacker News",
-      "InfraForAgents",
-      "boxyard.dev"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Hacker News", "InfraForAgents", "boxyard.dev"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -9843,9 +8407,7 @@
     "website": "https://www.tangle.tools",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -9857,16 +8419,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=tangle.tools&sz=128",
     "display_name": "Tangle Sandboxes",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -9894,22 +8449,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=temps.sh&sz=128",
     "display_name": "Temps",
-    "discovery": [
-      "Curated index",
-      "GitHub"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Self-hosted runtime"
-    ],
-    "isolation_technologies": [
-      "container"
-    ],
+    "discovery": ["Curated index", "GitHub"],
+    "isolation": ["Container sandbox", "Self-hosted runtime"],
+    "isolation_technologies": ["container"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "GitHub repository",
@@ -9931,10 +8475,7 @@
     "website": "https://cloud.tencent.com",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "hosted",
-      "InfraForAgents"
-    ],
+    "sources": ["hosted", "InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -9946,16 +8487,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=cloud.tencent.com&sz=128",
     "display_name": "Tencent Agent Sandbox",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -10009,17 +8543,9 @@
       "Firecracker / microVM",
       "Cloud sandbox API"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
-    "funding": [
-      "Product Hunt launch"
-    ],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
+    "funding": ["Product Hunt launch"],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -10091,20 +8617,12 @@
       "KVM hardware VM",
       "Managed sandbox runtime"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "gpu"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "gpu"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -10154,9 +8672,7 @@
     "website": "https://www.thundercompute.com/products/sandboxes",
     "profile": null,
     "category_guess": "Hosted agent sandbox",
-    "sources": [
-      "firecrawl:boxyard"
-    ],
+    "sources": ["firecrawl:boxyard"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -10168,26 +8684,14 @@
     },
     "logo_url": "https://boxyard.dev/anhur-assets/thundercompute-com-609489713c1fbe43.png",
     "display_name": "Thunder Sandboxes",
-    "discovery": [
-      "boxyard"
-    ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "discovery": ["boxyard"],
+    "isolation": ["Firecracker microVM", "KVM hardware VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "gpu"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "gpu"],
     "docs": [
       {
         "description": "Thunder Sandboxes offers isolated, short-lived sandboxes for agents.",
@@ -10244,19 +8748,12 @@
       "KVM hardware VM",
       "Managed sandbox runtime"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm",
-      "managed_runtime"
-    ],
+    "isolation_technologies": ["firecracker", "kvm", "managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "public",
     "launch_stage": "ga",
-    "sandbox_capabilities": [
-      "linux",
-      "microvm"
-    ],
+    "sandbox_capabilities": ["linux", "microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -10287,8 +8784,8 @@
   {
     "slug": "tuist-sandboxes",
     "name": "Tuist Sandboxes",
-    "website": "https://tuist.dev",
-    "profile": "https://tuist.dev/en/docs/guides/features/sandboxes",
+    "website": "https://tuist.dev/en/docs/guides/features/sandboxes",
+    "profile": null,
     "category_guess": "Hosted agent sandbox",
     "sources": [
       "https://tuist.dev/en/docs/guides/features/sandboxes",
@@ -10298,30 +8795,21 @@
     "extra": true,
     "website_status": "ok",
     "website_check": {
-      "input_url": "https://tuist.dev",
-      "checked_at": "2026-12-04T16:55:00.000Z",
+      "input_url": "https://tuist.dev/en/docs/guides/features/sandboxes",
+      "checked_at": "2026-12-04T17:01:00.000Z",
       "http_status": 200,
-      "final_url": "https://tuist.dev/",
+      "final_url": "https://tuist.dev/en/docs/guides/features/sandboxes",
       "method": "HEAD"
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=tuist.dev&sz=128",
     "display_name": "Tuist Sandboxes",
-    "discovery": [
-      "sandbox.directory"
-    ],
-    "isolation": [
-      "Managed sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["sandbox.directory"],
+    "isolation": ["Managed sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "offering_type": "hosted",
     "availability": "private-beta",
-    "sandbox_capabilities": [
-      "linux",
-      "macos"
-    ],
+    "sandbox_capabilities": ["linux", "macos"],
     "docs": [
       {
         "description": "Sandboxes guide (platforms, CLI, REST API, pricing)",
@@ -10349,9 +8837,7 @@
     "website": "https://astraflow.ucloud.cn",
     "profile": null,
     "category_guess": "Discovered",
-    "sources": [
-      "InfraForAgents"
-    ],
+    "sources": ["InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -10363,9 +8849,7 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=astraflow.ucloud.cn&sz=128",
     "display_name": "UCloud Sandbox",
-    "discovery": [
-      "InfraForAgents"
-    ],
+    "discovery": ["InfraForAgents"],
     "isolation": [],
     "funding": []
   },
@@ -10397,27 +8881,16 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=unikraft.com&sz=128",
     "display_name": "Unikraft Cloud",
-    "discovery": [
-      "Curated index",
-      "InfraForAgents"
-    ],
+    "discovery": ["Curated index", "InfraForAgents"],
     "isolation": [
       "Firecracker microVM",
       "Container sandbox",
       "KVM hardware VM",
       "MicroVM"
     ],
-    "isolation_technologies": [
-      "firecracker",
-      "container",
-      "kvm"
-    ],
+    "isolation_technologies": ["firecracker", "container", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "microvm",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "microvm", "container"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -10487,19 +8960,10 @@
       "boxyard.dev",
       "LangChain"
     ],
-    "isolation": [
-      "Firecracker microVM",
-      "KVM hardware VM",
-      "Persistent VM"
-    ],
-    "isolation_technologies": [
-      "firecracker",
-      "kvm"
-    ],
+    "isolation": ["Firecracker microVM", "KVM hardware VM", "Persistent VM"],
+    "isolation_technologies": ["firecracker", "kvm"],
     "funding": [],
-    "sandbox_capabilities": [
-      "microvm"
-    ],
+    "sandbox_capabilities": ["microvm"],
     "docs": [
       {
         "description": "Documentation hub",
@@ -10558,16 +9022,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=val.town&sz=128",
     "display_name": "Val Town",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": [],
     "docs": [
       {
@@ -10672,9 +9129,7 @@
       "remote_browser",
       "managed_runtime"
     ],
-    "funding": [
-      "Product Hunt launch"
-    ],
+    "funding": ["Product Hunt launch"],
     "offering_type": "oss",
     "availability": "public",
     "launch_stage": "ga",
@@ -10730,10 +9185,7 @@
     "website": "https://veris.ai/sandbox",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "hn:show_hn:agent sandbox",
-      "hn:show_hn:AI sandbox"
-    ],
+    "sources": ["hn:show_hn:agent sandbox", "hn:show_hn:AI sandbox"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -10745,16 +9197,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=veris.ai&sz=128",
     "display_name": "Veris",
-    "discovery": [
-      "Hacker News"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Hacker News"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -10763,9 +9208,7 @@
     "website": "https://vitehub.dev/docs/agents/sandboxes",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "awesome-arjan"
-    ],
+    "sources": ["awesome-arjan"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -10777,16 +9220,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=vitehub.dev&sz=128",
     "display_name": "ViteHub",
-    "discovery": [
-      "Awesome list"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Awesome list"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -10795,10 +9231,7 @@
     "website": "https://www.volcengine.com",
     "profile": null,
     "category_guess": "Other / verify category",
-    "sources": [
-      "cloud",
-      "InfraForAgents"
-    ],
+    "sources": ["cloud", "InfraForAgents"],
     "extra": true,
     "website_status": "ok",
     "website_check": {
@@ -10810,16 +9243,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=volcengine.com&sz=128",
     "display_name": "Volcengine veFaaS",
-    "discovery": [
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   },
   {
@@ -10849,25 +9275,16 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=webcontainers.io&sz=128",
     "display_name": "WebContainers",
-    "discovery": [
-      "Curated index"
-    ],
+    "discovery": ["Curated index"],
     "isolation": [
       "Container sandbox",
       "WebContainers",
       "Remote browser",
       "Dev container"
     ],
-    "isolation_technologies": [
-      "container",
-      "webcontainers",
-      "remote_browser"
-    ],
+    "isolation_technologies": ["container", "webcontainers", "remote_browser"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "API reference",
@@ -10908,21 +9325,11 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=learn.microsoft.com&sz=128",
     "display_name": "Windows Sandbox",
-    "discovery": [
-      "Curated index"
-    ],
-    "isolation": [
-      "Container sandbox",
-      "Local isolation"
-    ],
-    "isolation_technologies": [
-      "container"
-    ],
+    "discovery": ["Curated index"],
+    "isolation": ["Container sandbox", "Local isolation"],
+    "isolation_technologies": ["container"],
     "funding": [],
-    "sandbox_capabilities": [
-      "linux",
-      "container"
-    ],
+    "sandbox_capabilities": ["linux", "container"],
     "docs": [
       {
         "description": "Pricing / billing",
@@ -10961,18 +9368,9 @@
     },
     "logo_url": "https://www.google.com/s2/favicons?domain=yepcode.io&sz=128",
     "display_name": "YepCode Run",
-    "discovery": [
-      "Awesome list",
-      "Hacker News",
-      "InfraForAgents"
-    ],
-    "isolation": [
-      "Managed sandbox runtime",
-      "Sandbox runtime"
-    ],
-    "isolation_technologies": [
-      "managed_runtime"
-    ],
+    "discovery": ["Awesome list", "Hacker News", "InfraForAgents"],
+    "isolation": ["Managed sandbox runtime", "Sandbox runtime"],
+    "isolation_technologies": ["managed_runtime"],
     "funding": []
   }
 ]
