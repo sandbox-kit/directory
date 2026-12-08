@@ -139,18 +139,19 @@ export function FeaturedProjects() {
 
   return (
     <section
-      className="animate-hero-rise mt-4 w-full max-w-xl sm:mt-5"
+      className="animate-hero-rise mt-4 w-full max-w-2xl sm:mt-5"
       style={{ animationDelay: "0.28s" }}
       aria-labelledby="featured-projects-heading"
     >
-      <h2
-        id="featured-projects-heading"
-        className="mb-1.5 text-left text-[0.6875rem] font-[450] tracking-[-0.015em] text-sk-muted-2"
-      >
-        Featured
-      </h2>
-      <div className="overflow-hidden rounded-lg border border-sk-border bg-sk-border shadow-[inset_0_1px_0_0_rgb(245_245_238/0.04)]">
-        <ul className="grid list-none grid-cols-2 items-start gap-px">
+      <div className="mx-auto w-full max-w-xl">
+        <h2
+          id="featured-projects-heading"
+          className="mb-1.5 text-left text-[0.6875rem] font-[450] tracking-[-0.015em] text-sk-muted-2"
+        >
+          Featured
+        </h2>
+        <div className="overflow-hidden rounded-lg border border-sk-border bg-sk-border shadow-[inset_0_1px_0_0_rgb(245_245_238/0.04)]">
+          <ul className="grid list-none grid-cols-2 items-start gap-px">
           <FeaturedProjectSlot
             href={SANDBOX_KIT_DOCS}
             external
@@ -185,7 +186,8 @@ export function FeaturedProjects() {
               logo={<AddYoursLogo />}
             />
           ))}
-        </ul>
+          </ul>
+        </div>
       </div>
     </section>
   );

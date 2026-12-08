@@ -61,7 +61,7 @@ export function HomePage() {
               Search by name or domain
             </span>
           </p>
-          <div className="mx-auto mt-7 flex w-full max-w-2xl flex-col items-stretch sm:mt-8 md:mt-9">
+          <div className="mx-auto mt-7 flex w-full max-w-2xl flex-col items-center sm:mt-8 md:mt-9">
             <SearchBar
               inputId={searchId}
               value={query}
