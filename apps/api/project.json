@@ -1,0 +1,23 @@
+{
+  "name": "api",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/api",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx-go/nx-go:build",
+      "options": {
+        "main": "./cmd/api",
+        "outputPath": "dist/apps/api"
+      }
+    },
+    "serve": {
+      "executor": "@nx-go/nx-go:serve",
+      "continuous": true,
+      "options": {
+        "main": "./cmd/api"
+      }
+    }
+  }
+}
