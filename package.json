@@ -1,0 +1,15 @@
+{
+  "name": "@directory/source",
+  "version": "0.0.0",
+  "license": "MIT",
+  "scripts": {},
+  "private": true,
+  "dependencies": {
+    "@nx-go/nx-go": "24.0.0"
+  },
+  "devDependencies": {
+    "@nx/workspace": "24.1.1",
+    "nx": "24.1.1"
+  },
+  "packageManager": "pnpm@10.20.0"
+}
