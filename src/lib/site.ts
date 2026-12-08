@@ -11,7 +11,7 @@ export const SANDBOX_KIT_NAME = "Sandbox Kit";
 /** Featured grid — one line. */
 export const SANDBOX_KIT_TAGLINE = "SDK for cloud sandboxes";
 
-export const MONID_AFFILIATE_URL = "https://monid.ai/?fpr=nabhag-33ec93";
+export const MONID_AFFILIATE_URL = "https://monid.ai/?fpr=nabhag";
 export const MONID_NAME = "monid.ai";
 export const MONID_TAGLINE = "Single API for every agent tool";
 
