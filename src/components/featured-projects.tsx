@@ -1,16 +1,24 @@
 import type { ReactNode } from "react";
 import { LogoMark } from "@/components/logo-mark";
 import {
+  MONID_AFFILIATE_URL,
+  MONID_NAME,
+  MONID_TAGLINE,
   SANDBOX_KIT_DOCS,
   SANDBOX_KIT_NAME,
   SANDBOX_KIT_TAGLINE,
   SITE_CONTACT_EMAIL,
 } from "@/lib/site";
 
-const FEATURED_OPEN_SLOTS = 1;
+const MONID_LOGO_URL = "https://monid.ai/favicon.ico";
+
+const OPEN_SLOT_DESCRIPTION = "Open slot — email to request.";
 
 function featuredSlotMailto(): string {
-  return `mailto:${SITE_CONTACT_EMAIL}`;
+  const subject = encodeURIComponent(
+    "Featured slot request — sandbox.directory",
+  );
+  return `mailto:${SITE_CONTACT_EMAIL}?subject=${subject}`;
 }
 
 function FeaturedProjectSlot({
@@ -21,6 +29,8 @@ function FeaturedProjectSlot({
   description,
   actionLabel,
   variant = "filled",
+  sponsored,
+  titleMono,
 }: {
   href: string;
   external?: boolean;
@@ -29,18 +39,29 @@ function FeaturedProjectSlot({
   description: string;
   actionLabel: string;
   variant?: "filled" | "dashed";
+  sponsored?: boolean;
+  titleMono?: boolean;
 }) {
   const isDashed = variant === "dashed";
 
+  const titleClass = titleMono
+    ? "font-mono tracking-[-0.03em]"
+    : "tracking-[-0.02em]";
+
   return (
-    <li className="min-w-0 flex-1">
+    <li className="min-w-0">
       <a
         href={href}
         {...(external
-          ? { target: "_blank", rel: "noopener noreferrer" }
+          ? {
+              target: "_blank",
+              rel: sponsored
+                ? "noopener noreferrer sponsored"
+                : "noopener noreferrer",
+            }
           : undefined)}
-        className={`group sk-interactive-focus flex w-full items-center gap-2.5 px-2.5 py-2 transition-[background-color] duration-200 sm:gap-3 sm:px-3.5 sm:py-2.5 ${
-          isDashed ? "hover:bg-sk-elevated/40" : "hover:bg-sk-accent/80"
+        className={`group sk-interactive-focus relative flex w-full items-center gap-2 bg-sk-elevated/80 py-2 pl-2 pr-10 transition-[background-color] duration-200 sm:gap-2.5 sm:py-2 sm:pl-2.5 sm:pr-12 ${
+          isDashed ? "hover:bg-sk-elevated" : "hover:bg-sk-accent/80"
         }`}
         aria-label={
           external
@@ -48,31 +69,44 @@ function FeaturedProjectSlot({
             : `${title} — ${actionLabel}`
         }
       >
-        <span className="flex min-w-0 flex-1 items-center gap-2.5 sm:gap-3">
-          {logo}
-          <span className="flex h-7 min-w-0 flex-col items-start justify-between text-left sm:h-8">
-            <span className="max-w-full truncate text-[0.6875rem] font-[520] leading-none tracking-[-0.02em] text-sk-fg sm:text-[0.75rem]">
-              {title}
-            </span>
-            <span className="max-w-full truncate text-[0.625rem] font-[450] leading-none tracking-[-0.012em] text-sk-muted sm:text-[0.6875rem]">
-              {description}
-            </span>
+        <span className="shrink-0">{logo}</span>
+
+        <span className="flex min-w-0 flex-1 flex-col items-start gap-px">
+          <span
+            className={`max-w-full truncate text-left text-[0.75rem] font-[520] leading-tight text-sk-fg sm:text-[0.8125rem] ${titleClass}`}
+          >
+            {title}
           </span>
+          <p className="max-w-full truncate whitespace-nowrap text-left text-[0.625rem] font-[450] leading-tight tracking-[-0.01em] text-sk-muted sm:text-[0.6875rem]">
+            {description}
+          </p>
         </span>
+
         <span
-          className="ml-2 shrink-0 font-mono text-[0.6875rem] leading-none text-sk-muted-2 transition-colors group-hover:text-sk-muted sm:ml-3 sm:text-[0.625rem]"
+          className="absolute top-2 right-2 font-mono text-[0.625rem] leading-none text-sk-muted-2 transition-colors group-hover:text-sk-muted sm:top-2 sm:right-2.5"
           aria-hidden
         >
           <span className="sm:hidden">{external ? "↗" : "✉"}</span>
           <span className="hidden items-center gap-0.5 sm:inline-flex">
             <span>{actionLabel}</span>
-            <span className="text-[0.6875rem] leading-none">
-              {external ? "↗" : "✉"}
-            </span>
+            <span>{external ? "↗" : "✉"}</span>
           </span>
         </span>
       </a>
     </li>
+  );
+}
+
+function MonidLogo() {
+  return (
+    <img
+      src={MONID_LOGO_URL}
+      alt=""
+      width={28}
+      height={28}
+      decoding="async"
+      className="size-7 shrink-0 rounded-[5px] border border-sk-border bg-[#f5f5ee] object-contain p-0.5 sm:size-8"
+    />
   );
 }
 
@@ -83,8 +117,8 @@ function AddYoursLogo() {
       aria-hidden
     >
       <svg
-        width="13"
-        height="13"
+        width="12"
+        height="12"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
@@ -98,25 +132,25 @@ function AddYoursLogo() {
 }
 
 /**
- * One wide rectangle, two slots — below search.
+ * 2×2 grid — slots 1–2: Sandbox Kit & Monid; 3–4: open email slots.
  */
 export function FeaturedProjects() {
   const mailto = featuredSlotMailto();
 
   return (
     <section
-      className="animate-hero-rise mt-4 w-full max-w-2xl sm:mt-5"
+      className="animate-hero-rise mt-4 w-full max-w-xl sm:mt-5"
       style={{ animationDelay: "0.28s" }}
       aria-labelledby="featured-projects-heading"
     >
       <h2
         id="featured-projects-heading"
-        className="mb-1.5 text-left text-[0.6875rem] font-[450] tracking-[-0.015em] text-sk-muted-2 sm:text-[0.6875rem]"
+        className="mb-1.5 text-left text-[0.6875rem] font-[450] tracking-[-0.015em] text-sk-muted-2"
       >
         Featured
       </h2>
-      <div className="overflow-hidden rounded-xl border border-sk-border bg-sk-elevated/80 shadow-[inset_0_1px_0_0_rgb(245_245_238/0.04)]">
-        <ul className="flex list-none divide-x divide-sk-border">
+      <div className="overflow-hidden rounded-lg border border-sk-border bg-sk-border shadow-[inset_0_1px_0_0_rgb(245_245_238/0.04)]">
+        <ul className="grid list-none grid-cols-2 items-start gap-px">
           <FeaturedProjectSlot
             href={SANDBOX_KIT_DOCS}
             external
@@ -130,13 +164,23 @@ export function FeaturedProjects() {
               />
             }
           />
-          {Array.from({ length: FEATURED_OPEN_SLOTS }, (_, i) => (
+          <FeaturedProjectSlot
+            href={MONID_AFFILIATE_URL}
+            external
+            sponsored
+            titleMono
+            title={MONID_NAME}
+            description={MONID_TAGLINE}
+            actionLabel="Visit"
+            logo={<MonidLogo />}
+          />
+          {[1, 2].map((slot) => (
             <FeaturedProjectSlot
-              key={`featured-open-${i + 1}`}
+              key={`featured-open-${slot}`}
               href={mailto}
               variant="dashed"
               title="Add yours"
-              description="Request slot"
+              description={OPEN_SLOT_DESCRIPTION}
               actionLabel="Email"
               logo={<AddYoursLogo />}
             />
