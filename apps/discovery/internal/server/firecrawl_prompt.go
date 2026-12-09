@@ -14,6 +14,12 @@ NEVER INCLUDE (hard exclude—even if they mention sandboxes, MCP, or CI):
 
 If unsure whether an entity is operator vs directory, omit it.
 
+RECENCY (all fields must reflect current reality):
+- Use only up-to-date information from official sites (current docs, pricing, product pages, changelogs, status pages). Do not rely on old blog posts, stale roundups, cached summaries, or third-party articles when newer official sources exist.
+- Prefer the vendor's live pages over archives; when sources conflict, trust the most recent official material and say so briefly in activity_notes or isolation_summary if needed.
+- Do not present deprecated products, retired plans, or shut-down offerings as active. If a product was discontinued, mark is_active false and explain in activity_notes.
+- Pricing, plans, and usage_rates must match what the pricing page shows now—not historical or announced-but-unreleased tiers unless clearly labeled as upcoming in activity_notes.
+
 For each included company, gather from official sources when possible:
 - Company name, short description, logo URL, website URL, and documentation URL
 - Which offerings they provide: AI agent sandboxes, CI runners, or both
