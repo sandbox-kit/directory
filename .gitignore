@@ -4,6 +4,7 @@
 dist
 tmp
 out-tsc
+apps/discovery/output
 
 # dependencies
 node_modules

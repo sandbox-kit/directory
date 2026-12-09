@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "tags": [
+    {
+      "id": "firecracker_kvm_microvm",
+      "name": "Firecracker",
+      "summary": "KVM hardware microVM with minimal virtio device model; guest Linux kernel.",
+      "boundary_types": ["hardware_vm"],
+      "layers": ["compute", "kernel"],
+      "guest_kernel": true,
+      "hardware_enforced": true
+    },
+    {
+      "id": "qemu_kvm_microvm",
+      "name": "QEMU",
+      "summary": "QEMU/KVM virtual machine boundary with a full or minimal guest kernel.",
+      "boundary_types": ["hardware_vm"],
+      "layers": ["compute", "kernel"],
+      "guest_kernel": true,
+      "hardware_enforced": true
+    },
+    {
+      "id": "cloud_hypervisor_kvm_microvm",
+      "name": "Cloud Hypervisor",
+      "summary": "Rust VMM on KVM similar to Firecracker; hardware-isolated guest kernel.",
+      "boundary_types": ["hardware_vm"],
+      "layers": ["compute", "kernel"],
+      "guest_kernel": true,
+      "hardware_enforced": true
+    },
+    {
+      "id": "kata_containers_oci",
+      "name": "Kata Containers",
+      "summary": "OCI/CRI runtime that runs containers inside a hardware VM with guest kernel.",
+      "boundary_types": ["vm_wrapped_oci", "hardware_vm"],
+      "layers": ["compute", "kernel", "runtime"],
+      "guest_kernel": true,
+      "hardware_enforced": true
+    },
+    {
+      "id": "gvisor_sentry_userspace_kernel",
+      "name": "gVisor",
+      "summary": "User-space Sentry intercepts syscalls; not a hardware VM even if KVM platform is used.",
+      "boundary_types": ["userspace_kernel"],
+      "layers": ["kernel", "process"],
+      "guest_kernel": false,
+      "hardware_enforced": false
+    },
+    {
+      "id": "gvisor_platform_kvm",
+      "name": "gVisor KVM platform",
+      "summary": "gVisor with KVM-backed address space switching; still not a guest-kernel VM.",
+      "boundary_types": ["userspace_kernel"],
+      "layers": ["kernel", "process", "compute"],
+      "guest_kernel": false,
+      "hardware_enforced": true
+    },
+    {
+      "id": "runc_linux_namespaces_cgroups",
+      "name": "runc",
+      "summary": "Default OCI runtime using Linux namespaces, cgroups, and seccomp on shared host kernel.",
+      "boundary_types": ["namespace_container"],
+      "layers": ["process", "kernel"],
+      "guest_kernel": false,
+      "hardware_enforced": false
+    },
+    {
+      "id": "containerd_linux_namespaces_cgroups",
+      "name": "containerd",
+      "summary": "Container runtime delegating to runc-style namespace isolation on host kernel.",
+      "boundary_types": ["namespace_container"],
+      "layers": ["process", "kernel", "runtime"],
+      "guest_kernel": false,
+      "hardware_enforced": false
+    },
+    {
+      "id": "wasmtime_wasi_capability",
+      "name": "Wasmtime / WASI",
+      "summary": "WebAssembly capability model; no raw host syscalls without explicit imports.",
+      "boundary_types": ["wasm_capability"],
+      "layers": ["runtime"],
+      "guest_kernel": false,
+      "hardware_enforced": false
+    },
+    {
+      "id": "v8_isolate_in_process",
+      "name": "V8 isolate",
+      "summary": "In-process isolate with memory boundary; shared OS process threat model.",
+      "boundary_types": ["runtime_isolate"],
+      "layers": ["runtime", "process"],
+      "guest_kernel": false,
+      "hardware_enforced": false
+    },
+    {
+      "id": "chromium_site_per_process",
+      "name": "Chromium site isolation",
+      "summary": "Per-site renderer processes with locked security principals.",
+      "boundary_types": ["browser_process"],
+      "layers": ["browser", "process"],
+      "guest_kernel": false,
+      "hardware_enforced": false
+    },
+    {
+      "id": "chromium_os_renderer_sandbox",
+      "name": "Chromium OS sandbox",
+      "summary": "OS-level sandbox restricting renderer access to filesystem, network, and devices.",
+      "boundary_types": ["browser_process"],
+      "layers": ["browser", "process", "kernel"],
+      "guest_kernel": false,
+      "hardware_enforced": false
+    },
+    {
+      "id": "aws_nitro_enclave",
+      "name": "AWS Nitro Enclave",
+      "summary": "Isolated Nitro Enclave VM with no interactive access or external networking by default.",
+      "boundary_types": ["confidential_compute", "hardware_vm"],
+      "layers": ["compute", "kernel"],
+      "guest_kernel": true,
+      "hardware_enforced": true
+    },
+    {
+      "id": "intel_tdx_guest",
+      "name": "Intel TDX",
+      "summary": "Trust Domain Extensions confidential guest VM boundary.",
+      "boundary_types": ["confidential_compute", "hardware_vm"],
+      "layers": ["compute", "kernel"],
+      "guest_kernel": true,
+      "hardware_enforced": true
+    },
+    {
+      "id": "amd_sev_snp_guest",
+      "name": "AMD SEV-SNP",
+      "summary": "Encrypted confidential VM guest with memory integrity protections.",
+      "boundary_types": ["confidential_compute", "hardware_vm"],
+      "layers": ["compute", "kernel"],
+      "guest_kernel": true,
+      "hardware_enforced": true
+    },
+    {
+      "id": "network_egress_allowlist",
+      "name": "Network egress allowlist",
+      "summary": "Outbound network restricted to explicit destinations or policies.",
+      "boundary_types": ["network_policy"],
+      "layers": ["network"],
+      "guest_kernel": false,
+      "hardware_enforced": false
+    },
+    {
+      "id": "dedicated_network_namespace",
+      "name": "Dedicated network namespace",
+      "summary": "Separate network stack or VPC-style networking per sandbox.",
+      "boundary_types": ["network_policy"],
+      "layers": ["network"],
+      "guest_kernel": false,
+      "hardware_enforced": false
+    },
+    {
+      "id": "ephemeral_disk_only",
+      "name": "Ephemeral disk only",
+      "summary": "No persistent writable disk; state discarded on teardown.",
+      "boundary_types": ["storage_policy"],
+      "layers": ["storage"],
+      "guest_kernel": false,
+      "hardware_enforced": false
+    },
+    {
+      "id": "unclassified_isolation",
+      "name": "Unclassified",
+      "summary": "Documented isolation that does not map to another catalog tag yet.",
+      "boundary_types": ["proprietary"],
+      "layers": ["compute"],
+      "guest_kernel": false,
+      "hardware_enforced": false
+    }
+  ]
+}
