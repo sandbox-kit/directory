@@ -23,6 +23,11 @@ func (b *Builder) String(name, description string) *Builder {
 	return b.Field(name, String(Desc(description)))
 }
 
+// StringNonEmpty adds a required non-empty string property (use minLength in item schemas).
+func (b *Builder) StringNonEmpty(name, description string) *Builder {
+	return b.Field(name, String(Desc(description), MinLength(1)))
+}
+
 // Bool adds a boolean property.
 func (b *Builder) Bool(name, description string) *Builder {
 	return b.Field(name, Bool(Desc(description)))

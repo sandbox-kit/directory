@@ -42,6 +42,13 @@ func UniqueItems() Opt {
 	}
 }
 
+// MinLength sets minLength on string schemas.
+func MinLength(min int) Opt {
+	return func(n Node) {
+		n["minLength"] = min
+	}
+}
+
 func applyOpts(n Node, opts ...Opt) Node {
 	for _, opt := range opts {
 		opt(n)
