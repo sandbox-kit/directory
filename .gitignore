@@ -4,7 +4,9 @@
 dist
 tmp
 out-tsc
-apps/discovery/output
+# Ignore new agent runs; committed firecrawl-*.json samples are tracked
+apps/discovery/output/*
+!apps/discovery/output/*.json
 
 # dependencies
 node_modules
