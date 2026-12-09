@@ -1,7 +1,6 @@
 package server
 
 import (
-	"log"
 	"net/http"
 
 	"apps/discovery/internal/schema"
@@ -9,7 +8,7 @@ import (
 	firecrawl "github.com/firecrawl/firecrawl/apps/go-sdk"
 )
 
-// firecrawlPlay runs a Firecrawl agent job using the sandbox discovery prompt and schema.
+// firecrawlPlay starts a Firecrawl agent job using the sandbox discovery prompt and schema.
 func (h *Handler) firecrawlPlay(w http.ResponseWriter, r *http.Request) {
 	if h.Firecrawl == nil {
 		writeJSON(w, http.StatusServiceUnavailable, errorResponse{Error: "firecrawl client not configured"})
@@ -18,7 +17,7 @@ func (h *Handler) firecrawlPlay(w http.ResponseWriter, r *http.Request) {
 
 	maxCredits := 1000
 
-	status, err := h.Firecrawl.Agent(r.Context(), &firecrawl.AgentOptions{
+	resp, err := h.Firecrawl.StartAgent(r.Context(), &firecrawl.AgentOptions{
 		Prompt:     sandboxDiscoveryPrompt,
 		Schema:     schema.SandboxDiscovery(),
 		MaxCredits: &maxCredits,
@@ -28,11 +27,5 @@ func (h *Handler) firecrawlPlay(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	if path, err := saveFirecrawlResult(status); err != nil {
-		log.Printf("firecrawl result not saved: %v", err)
-	} else {
-		log.Printf("firecrawl result saved: %s", path)
-	}
-
-	writeJSON(w, http.StatusOK, status)
+	writeJSON(w, http.StatusOK, resp)
 }
