@@ -2,6 +2,7 @@ package documentdb
 
 import (
 	"context"
+	"errors"
 	"log"
 	"time"
 
@@ -9,6 +10,7 @@ import (
 
 	"go.mongodb.org/mongo-driver/mongo"
 	"go.mongodb.org/mongo-driver/mongo/options"
+	"go.mongodb.org/mongo-driver/mongo/readpref"
 )
 
 // Client is the shared DocumentDB client for api, worker, and other apps.
@@ -62,6 +64,16 @@ func NewClient(ctx context.Context) (*Client, error) {
 	}
 
 	return &Client{mongo: mongoClient, cfg: cfg}, nil
+}
+
+// Ping checks that the server is reachable.
+func (c *Client) Ping(ctx context.Context) error {
+	if c == nil || c.mongo == nil {
+		return errors.New("documentdb: client is not connected")
+	}
+	ctx, cancel := context.WithTimeout(ctx, 5*time.Second)
+	defer cancel()
+	return c.mongo.Ping(ctx, readpref.Primary())
 }
 
 // Disconnect closes the driver connection pool.

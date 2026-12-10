@@ -1,14 +1,15 @@
 package main
 
 import (
+	"context"
 	"log"
-	"net/http"
+	"os"
+	"os/signal"
+	"syscall"
+	"time"
 
 	"apps/discovery/internal/config"
-	"apps/discovery/internal/server"
-
-	firecrawl "github.com/firecrawl/firecrawl/apps/go-sdk"
-	"github.com/firecrawl/firecrawl/apps/go-sdk/option"
+	"apps/discovery/internal/discovery"
 )
 
 func main() {
@@ -16,21 +17,15 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
-
-	var opts []option.RequestOption
-	if cfg.FirecrawlAPIKey != nil {
-		opts = append(opts, option.WithAPIKey(*cfg.FirecrawlAPIKey))
+	if !cfg.HasFirecrawlAPIKey() {
+		log.Println("FIRECRAWL_API_KEY not set")
 	}
 
-	fc, err := firecrawl.NewClient(opts...)
-	if err != nil {
-		log.Printf("firecrawl client not configured: %v", err)
-	}
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
+	defer stop()
 
-	addr := cfg.HTTPListenAddr()
-	log.Printf("discovery listening on %s", addr)
-
-	if err := http.ListenAndServe(addr, server.NewMux(server.NewHandler(fc))); err != nil {
+	d := discovery.New(30 * time.Second)
+	if err := d.Run(ctx); err != nil && err != context.Canceled {
 		log.Fatal(err)
 	}
 }

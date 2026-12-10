@@ -7,6 +7,18 @@
   "targets": {
     "build": {
       "executor": "@nx-go/nx-go:build",
+      "inputs": [
+        "{projectRoot}/go.mod",
+        "{projectRoot}/go.sum",
+        "{projectRoot}/**/*.go",
+        "{workspaceRoot}/go.mod",
+        "{workspaceRoot}/go.sum",
+        "{workspaceRoot}/go.work",
+        "{workspaceRoot}/go.work.sum",
+        "{workspaceRoot}/libs/documentdb/go.mod",
+        "{workspaceRoot}/libs/documentdb/go.sum",
+        "{workspaceRoot}/libs/documentdb/**/*.go"
+      ],
       "options": {
         "main": "./cmd/api",
         "outputPath": "dist/apps/api"
