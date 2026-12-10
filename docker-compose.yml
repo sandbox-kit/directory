@@ -1,0 +1,14 @@
+# Local DocumentDB stand-in (mongo:8). Bootstrap vars only; MONGODB_* in .env are for api/worker on the host.
+services:
+  mongodb:
+    build:
+      context: ./libs/documentdb
+      dockerfile: Dockerfile
+    ports:
+      - '27017:27017'
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD}
+      MONGO_APP_USERNAME: ${MONGO_APP_USERNAME}
+      MONGO_APP_PASSWORD: ${MONGO_APP_PASSWORD}
+      MONGO_APP_DATABASE: ${MONGO_APP_DATABASE}

@@ -4,4 +4,6 @@ use (
 	./apps/api
 	./apps/discovery
 	./apps/webhook
+	./apps/worker
+	./libs/documentdb
 )

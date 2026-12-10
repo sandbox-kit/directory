@@ -1,0 +1,7 @@
+{
+  "name": "documentdb",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/documentdb",
+  "tags": ["type:lib", "scope:shared"]
+}
