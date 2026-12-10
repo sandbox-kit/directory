@@ -1,7 +1,6 @@
 package server
 
 import (
-	"encoding/json"
 	"net/http"
 
 	firecrawl "github.com/firecrawl/firecrawl/apps/go-sdk"
@@ -21,6 +20,7 @@ func NewHandler(fc *firecrawl.Client) *Handler {
 func NewMux(h *Handler) *http.ServeMux {
 	mux := http.NewServeMux()
 	mux.HandleFunc("GET /health", h.health)
+	mux.HandleFunc("GET /firecrawl/play", h.firecrawlPlay)
 	return mux
 }
 
@@ -31,9 +31,7 @@ type healthResponse struct {
 }
 
 func (h *Handler) health(w http.ResponseWriter, _ *http.Request) {
-	w.Header().Set("Content-Type", "application/json")
-	w.WriteHeader(http.StatusOK)
-	_ = json.NewEncoder(w).Encode(healthResponse{
+	writeJSON(w, http.StatusOK, healthResponse{
 		Status:         "ok",
 		Service:        "discovery",
 		FirecrawlReady: h.Firecrawl != nil,
