@@ -3,6 +3,7 @@ package catalog
 import (
 	_ "embed"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"sort"
 	"strings"
@@ -69,7 +70,7 @@ func load() {
 	loadOnce.Do(func() {
 		var iso isolationTagsFile
 		if err := json.Unmarshal(isolationTagsJSON, &iso); err != nil {
-			loadErr = fmt.Errorf("isolation_tags.json: %w", err)
+			loadErr = errors.Join(errors.New("isolation_tags.json"), err)
 			return
 		}
 		isolationTags = append([]IsolationTag(nil), iso.Tags...)
@@ -81,7 +82,7 @@ func load() {
 
 		var pricing pricingModelTagsFile
 		if err := json.Unmarshal(pricingModelTagsJSON, &pricing); err != nil {
-			loadErr = fmt.Errorf("pricing_model_tags.json: %w", err)
+			loadErr = errors.Join(errors.New("pricing_model_tags.json"), err)
 			return
 		}
 		pricingModelTags = append([]pricingTag(nil), pricing.Tags...)
@@ -93,7 +94,7 @@ func load() {
 
 		var billing billingDimensionsFile
 		if err := json.Unmarshal(billingDimensionsJSON, &billing); err != nil {
-			loadErr = fmt.Errorf("billing_dimensions.json: %w", err)
+			loadErr = errors.Join(errors.New("billing_dimensions.json"), err)
 			return
 		}
 		billingDimensions = append([]billingDimension(nil), billing.Dimensions...)
