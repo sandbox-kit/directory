@@ -24,7 +24,7 @@ func main() {
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
 
-	d := discovery.New(30 * time.Second)
+	d := discovery.New(24 * time.Hour)
 	if err := d.Run(ctx); err != nil && err != context.Canceled {
 		log.Fatal(err)
 	}
