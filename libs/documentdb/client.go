@@ -7,6 +7,7 @@ import (
 	"time"
 
 	"libs/documentdb/config"
+	"libs/documentdb/store"
 
 	"go.mongodb.org/mongo-driver/mongo"
 	"go.mongodb.org/mongo-driver/mongo/options"
@@ -106,4 +107,13 @@ func (c *Client) DB() *mongo.Database {
 		return nil
 	}
 	return c.mongo.Database(*c.cfg.Database)
+}
+
+// Store returns typed collection accessors for the configured database.
+func (c *Client) Store() (*store.Store, error) {
+	db := c.DB()
+	if db == nil {
+		return nil, errors.New("documentdb: database not configured")
+	}
+	return store.New(db), nil
 }

@@ -2,12 +2,19 @@ module libs/documentdb
 
 go 1.27
 
-require go.mongodb.org/mongo-driver v1.17.10
+require (
+	github.com/golang-migrate/migrate/v4 v4.20.1
+	github.com/spf13/cobra v1.10.2
+	go.mongodb.org/mongo-driver v1.17.10
+)
 
 require (
+	github.com/cenkalti/backoff/v4 v4.1.2 // indirect
 	github.com/golang/snappy v0.0.4 // indirect
+	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/klauspost/compress v1.16.7 // indirect
 	github.com/montanaflynn/stats v0.7.1 // indirect
+	github.com/spf13/pflag v1.0.9 // indirect
 	github.com/xdg-go/pbkdf2 v1.0.0 // indirect
 	github.com/xdg-go/scram v1.1.2 // indirect
 	github.com/xdg-go/stringprep v1.0.4 // indirect

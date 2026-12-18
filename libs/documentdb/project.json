@@ -3,5 +3,36 @@
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
   "projectType": "library",
   "sourceRoot": "libs/documentdb",
-  "tags": ["type:lib", "scope:shared"]
+  "tags": ["type:lib", "scope:shared"],
+  "targets": {
+    "migrate-up": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "libs/documentdb",
+        "command": "go run ./cmd/migrate up"
+      }
+    },
+    "migrate-down": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "libs/documentdb",
+        "command": "go run ./cmd/migrate down"
+      }
+    },
+    "migrate-version": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "libs/documentdb",
+        "command": "go run ./cmd/migrate version"
+      }
+    },
+    "migrate-create": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "libs/documentdb",
+        "command": "go run github.com/golang-migrate/migrate/v4/cmd/migrate create -ext json -dir migrations -seq",
+        "forwardAllArgs": true
+      }
+    }
+  }
 }
