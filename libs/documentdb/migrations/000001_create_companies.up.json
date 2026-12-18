@@ -1,0 +1,21 @@
+[
+    {
+      "create": "companies",
+      "validator": {
+        "$jsonSchema": {
+          "bsonType": "object",
+          "required": ["name", "created_at", "updated_at"],
+          "properties": {
+            "_id": { "bsonType": "objectId" },
+            "name": { "bsonType": "string", "minLength": 1 },
+            "created_at": { "bsonType": "date" },
+            "updated_at": { "bsonType": "date" }
+          },
+          "additionalProperties": false
+        }
+      },
+      "validationLevel": "strict",
+      "validationAction": "error"
+    }
+  ]
+  
