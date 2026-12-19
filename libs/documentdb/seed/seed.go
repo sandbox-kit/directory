@@ -14,15 +14,17 @@ type Options struct {
 	DryRun bool
 }
 
-var seededCollections = []string{
-	"meter_prices",
-	"price_tiers",
-	"service_price_sheets",
-	"services",
-	"companies",
-	"isolations",
-	"billing_meters",
-	"billing_models",
+func seedCollectionNames() []string {
+	return []string{
+		"meter_prices",
+		"price_tiers",
+		"service_price_sheets",
+		"services",
+		"companies",
+		"isolations",
+		"billing_meters",
+		"billing_models",
+	}
 }
 
 // Up inserts the full catalog and all provider fixtures on empty collections (run after migrate-up).
@@ -71,12 +73,13 @@ func Up(ctx context.Context, db *mongo.Database, opts Options) error {
 
 // Down removes all data written by Up.
 func Down(ctx context.Context, db *mongo.Database) error {
-	for _, name := range seededCollections {
+	names := seedCollectionNames()
+	for _, name := range names {
 		if _, err := db.Collection(name).DeleteMany(ctx, bson.M{}); err != nil {
 			return fmt.Errorf("seed down: clear %s: %w", name, err)
 		}
 	}
-	log.Printf("seed down: cleared %d collection(s)", len(seededCollections))
+	log.Printf("seed down: cleared %d collection(s)", len(names))
 	return nil
 }
 
@@ -98,7 +101,7 @@ func Validate() error {
 }
 
 func ensureCollectionsEmpty(ctx context.Context, db *mongo.Database) error {
-	for _, name := range seededCollections {
+	for _, name := range seedCollectionNames() {
 		n, err := db.Collection(name).CountDocuments(ctx, bson.M{})
 		if err != nil {
 			return fmt.Errorf("seed: count %s: %w", name, err)
