@@ -40,5 +40,10 @@
     "vite": "^8.0.0",
     "vitest": "~5.0.1"
   },
-  "packageManager": "pnpm@10.20.0"
+  "packageManager": "pnpm@10.20.0",
+  "pnpm": {
+    "overrides": {
+      "minimatch": ">=11.0.10"
+    }
+  }
 }
