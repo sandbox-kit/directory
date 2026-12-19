@@ -4,10 +4,70 @@
       "validator": {
         "$jsonSchema": {
           "bsonType": "object",
-          "required": ["name", "created_at", "updated_at"],
+          "required": [
+            "name",
+            "description",
+            "logo_url",
+            "website_url",
+            "docs_url",
+            "status",
+            "funding",
+            "created_at",
+            "updated_at"
+          ],
           "properties": {
             "_id": { "bsonType": "objectId" },
             "name": { "bsonType": "string", "minLength": 1 },
+            "description": { "bsonType": "string", "minLength": 1 },
+            "logo_url": {
+              "bsonType": "string",
+              "pattern": "^https?://[^\\s]+$"
+            },
+            "website_url": {
+              "bsonType": "string",
+              "pattern": "^https?://[^\\s]+$"
+            },
+            "docs_url": {
+              "bsonType": "string",
+              "pattern": "^https?://[^\\s]+$"
+            },
+            "status": {
+              "bsonType": "string",
+              "enum": ["active", "inactive", "pivot"]
+            },
+            "funding": {
+              "bsonType": "object",
+              "required": ["is_bootstrapped", "round"],
+              "properties": {
+                "is_bootstrapped": { "bsonType": "bool" },
+                "funding_notes": { "bsonType": "string" },
+                "round": {
+                  "bsonType": "string",
+                  "enum": [
+                    "PRE_SEED",
+                    "SEED",
+                    "SERIES_A",
+                    "SERIES_B",
+                    "SERIES_C",
+                    "SERIES_D",
+                    "SERIES_E",
+                    "SERIES_F",
+                    "SERIES_G",
+                    "SERIES_H",
+                    "SERIES_I",
+                    "SERIES_J",
+                    "SERIES_K",
+                    "SERIES_L",
+                    "GROWTH",
+                    "PUBLIC",
+                    "ACQUIRED",
+                    "BOOTSTRAPPED",
+                    "UNKNOWN"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            },
             "created_at": { "bsonType": "date" },
             "updated_at": { "bsonType": "date" }
           },
