@@ -4,7 +4,13 @@
     "validator": {
       "$jsonSchema": {
         "bsonType": "object",
-        "required": ["slug", "summary", "catalog_version", "updated_at"],
+        "required": [
+          "slug",
+          "summary",
+          "catalog_version",
+          "created_at",
+          "updated_at"
+        ],
         "properties": {
           "_id": { "bsonType": "objectId" },
           "slug": {
@@ -33,6 +39,7 @@
           },
           "summary": { "bsonType": "string", "minLength": 1 },
           "catalog_version": { "bsonType": "int", "minimum": 1 },
+          "created_at": { "bsonType": "date" },
           "updated_at": { "bsonType": "date" }
         },
         "additionalProperties": false

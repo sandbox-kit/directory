@@ -76,6 +76,7 @@ func insertMeters(ctx context.Context, db *mongo.Database, meters []catalog.Mete
 			"summary":         m.Summary,
 			"default_unit":    m.DefaultUnit,
 			"catalog_version": catVer,
+			"created_at":      now,
 			"updated_at":      now,
 		}
 		if m.Label != "" {
@@ -100,6 +101,7 @@ func insertModels(ctx context.Context, db *mongo.Database, models []catalog.Mode
 			"slug":            m.Slug,
 			"summary":         m.Summary,
 			"catalog_version": catVer,
+			"created_at":      now,
 			"updated_at":      now,
 		}
 		if _, err := col.InsertOne(ctx, doc); err != nil {
@@ -125,6 +127,7 @@ func insertIsolations(ctx context.Context, db *mongo.Database, tags []catalog.Is
 			"layers":            append([]string(nil), t.Layers...),
 			"guest_kernel":      t.GuestKernel,
 			"hardware_enforced": t.HardwareEnforced,
+			"created_at":        now,
 			"updated_at":        now,
 		}
 		if _, err := col.InsertOne(ctx, doc); err != nil {

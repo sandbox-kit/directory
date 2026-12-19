@@ -57,6 +57,7 @@ type Isolation struct {
 	Layers           []Layer            `bson:"layers" json:"layers"`
 	GuestKernel      bool               `bson:"guest_kernel" json:"guest_kernel"`
 	HardwareEnforced bool               `bson:"hardware_enforced" json:"hardware_enforced"`
+	CreatedAt        time.Time          `bson:"created_at" json:"created_at"`
 	UpdatedAt        time.Time          `bson:"updated_at" json:"updated_at"`
 }
 

@@ -12,6 +12,7 @@
           "layers",
           "guest_kernel",
           "hardware_enforced",
+          "created_at",
           "updated_at"
         ],
         "properties": {
@@ -86,6 +87,7 @@
           },
           "guest_kernel": { "bsonType": "bool" },
           "hardware_enforced": { "bsonType": "bool" },
+          "created_at": { "bsonType": "date" },
           "updated_at": { "bsonType": "date" }
         },
         "additionalProperties": false

@@ -27,7 +27,7 @@ const (
 
 // BillingMeter is a row in billing_meters. Relations use _id; slug is stable for seed/ingest.
 //
-// Required: Slug, Summary, DefaultUnit, CatalogVersion, UpdatedAt. Optional: Label.
+// Required: Slug, Summary, DefaultUnit, CatalogVersion, CreatedAt, UpdatedAt. Optional: Label.
 type BillingMeter struct {
 	ID             primitive.ObjectID `bson:"_id,omitempty" json:"id"`
 	Slug           string             `bson:"slug" json:"slug"`
@@ -35,6 +35,7 @@ type BillingMeter struct {
 	Summary        string             `bson:"summary" json:"summary"`
 	DefaultUnit    DefaultUnit        `bson:"default_unit" json:"default_unit"`
 	CatalogVersion int                `bson:"catalog_version" json:"catalog_version"`
+	CreatedAt      time.Time          `bson:"created_at" json:"created_at"`
 	UpdatedAt      time.Time          `bson:"updated_at" json:"updated_at"`
 }
 

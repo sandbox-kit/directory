@@ -9,6 +9,7 @@
           "summary",
           "default_unit",
           "catalog_version",
+          "created_at",
           "updated_at"
         ],
         "properties": {
@@ -55,6 +56,7 @@
             ]
           },
           "catalog_version": { "bsonType": "int", "minimum": 1 },
+          "created_at": { "bsonType": "date" },
           "updated_at": { "bsonType": "date" }
         },
         "additionalProperties": false

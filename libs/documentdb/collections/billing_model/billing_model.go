@@ -12,12 +12,13 @@ const CollectionName = "billing_models"
 
 // BillingModel is a row in billing_models. Relations use _id; slug is stable for seed/ingest.
 //
-// Required: Slug, Summary, CatalogVersion, UpdatedAt.
+// Required: Slug, Summary, CatalogVersion, CreatedAt, UpdatedAt.
 type BillingModel struct {
 	ID             primitive.ObjectID `bson:"_id,omitempty" json:"id"`
 	Slug           string             `bson:"slug" json:"slug"`
 	Summary        string             `bson:"summary" json:"summary"`
 	CatalogVersion int                `bson:"catalog_version" json:"catalog_version"`
+	CreatedAt      time.Time          `bson:"created_at" json:"created_at"`
 	UpdatedAt      time.Time          `bson:"updated_at" json:"updated_at"`
 }
 
