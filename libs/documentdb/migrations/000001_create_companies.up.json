@@ -6,6 +6,7 @@
           "bsonType": "object",
           "required": [
             "name",
+            "slug",
             "description",
             "logo_url",
             "website_url",
@@ -18,6 +19,7 @@
           "properties": {
             "_id": { "bsonType": "objectId" },
             "name": { "bsonType": "string", "minLength": 1 },
+            "slug": { "bsonType": "string", "minLength": 1 },
             "description": { "bsonType": "string", "minLength": 1 },
             "logo_url": {
               "bsonType": "string",
@@ -76,6 +78,16 @@
       },
       "validationLevel": "strict",
       "validationAction": "error"
+    },
+    {
+      "createIndexes": "companies",
+      "indexes": [
+        {
+          "key": { "slug": 1 },
+          "name": "idx_companies_slug_unique",
+          "unique": true
+        }
+      ]
     }
   ]
   
