@@ -56,6 +56,7 @@ type Funding struct {
 type Company struct {
 	ID          primitive.ObjectID `bson:"_id,omitempty" json:"id"`
 	Name        string             `bson:"name" json:"name"`
+	Slug        string             `bson:"slug" json:"slug"`
 	Description string             `bson:"description" json:"description"`
 	LogoURL     string             `bson:"logo_url" json:"logo_url"`
 	WebsiteURL  string             `bson:"website_url" json:"website_url"`

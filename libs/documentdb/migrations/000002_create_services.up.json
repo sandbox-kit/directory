@@ -1,0 +1,79 @@
+[
+  {
+    "create": "services",
+    "validator": {
+      "$jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "company_id",
+          "name",
+          "slug",
+          "description",
+          "categories",
+          "docs_url",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "_id": { "bsonType": "objectId" },
+          "company_id": { "bsonType": "objectId" },
+          "name": { "bsonType": "string", "minLength": 1 },
+          "slug": { "bsonType": "string", "minLength": 1 },
+          "description": { "bsonType": "string", "minLength": 1 },
+          "categories": {
+            "bsonType": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "bsonType": "string",
+              "enum": [
+                "coding_agent",
+                "code_interpreter",
+                "ci_runner",
+                "dev_environment",
+                "browser",
+                "computer_use",
+                "rl_environment",
+                "gpu",
+                "app_preview",
+                "mobile",
+                "linux",
+                "macos",
+                "windows",
+                "wasm",
+                "custom"
+              ]
+            }
+          },
+          "docs_url": {
+            "bsonType": "string",
+            "pattern": "^https?://[^\\s]+$"
+          },
+          "created_at": { "bsonType": "date" },
+          "updated_at": { "bsonType": "date" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "validationLevel": "strict",
+    "validationAction": "error"
+  },
+  {
+    "createIndexes": "services",
+    "indexes": [
+      {
+        "key": { "company_id": 1, "slug": 1 },
+        "name": "idx_services_company_slug_unique",
+        "unique": true
+      },
+      {
+        "key": { "company_id": 1 },
+        "name": "idx_services_company_id"
+      },
+      {
+        "key": { "categories": 1 },
+        "name": "idx_services_categories"
+      }
+    ]
+  }
+]
