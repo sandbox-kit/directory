@@ -33,6 +33,27 @@
         "command": "go run github.com/golang-migrate/migrate/v4/cmd/migrate create -ext json -dir migrations -seq",
         "forwardAllArgs": true
       }
+    },
+    "seed-validate": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "libs/documentdb",
+        "command": "go run ./cmd/seed validate"
+      }
+    },
+    "seed-up": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "libs/documentdb",
+        "command": "go run ./cmd/seed up"
+      }
+    },
+    "seed-down": {
+      "executor": "nx:run-commands",
+      "options": {
+        "cwd": "libs/documentdb",
+        "command": "go run ./cmd/seed down"
+      }
     }
   }
 }

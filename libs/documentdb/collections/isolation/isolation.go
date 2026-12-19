@@ -44,11 +44,12 @@ const (
 	LayerFilesystem Layer = "filesystem"
 )
 
-// Isolation describes an isolation mechanism offered by a service.
+// Isolation is a fixed catalog row for an isolation mechanism (isolations.slug = isolation_tags.id).
+// Services reference one isolation via services.isolation_id; use separate services when a vendor
+// ships multiple isolation products (e.g. Firecracker vs gVisor).
 // Collection validator and indexes are applied by libs/documentdb/migrations.
 type Isolation struct {
 	ID               primitive.ObjectID `bson:"_id,omitempty" json:"id"`
-	ServiceID        primitive.ObjectID `bson:"service_id" json:"service_id"`
 	Name             string             `bson:"name" json:"name"`
 	Slug             string             `bson:"slug" json:"slug"`
 	Summary          string             `bson:"summary" json:"summary"`
@@ -56,8 +57,6 @@ type Isolation struct {
 	Layers           []Layer            `bson:"layers" json:"layers"`
 	GuestKernel      bool               `bson:"guest_kernel" json:"guest_kernel"`
 	HardwareEnforced bool               `bson:"hardware_enforced" json:"hardware_enforced"`
-	DocsURL          string             `bson:"docs_url,omitempty" json:"docs_url,omitempty"`
-	CreatedAt        time.Time          `bson:"created_at" json:"created_at"`
 	UpdatedAt        time.Time          `bson:"updated_at" json:"updated_at"`
 }
 

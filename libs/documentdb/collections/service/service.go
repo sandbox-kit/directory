@@ -36,6 +36,7 @@ const (
 type Service struct {
 	ID          primitive.ObjectID `bson:"_id,omitempty" json:"id"`
 	CompanyID   primitive.ObjectID `bson:"company_id" json:"company_id"`
+	IsolationID primitive.ObjectID `bson:"isolation_id" json:"isolation_id"`
 	Name        string             `bson:"name" json:"name"`
 	Slug        string             `bson:"slug" json:"slug"`
 	Description string             `bson:"description" json:"description"`

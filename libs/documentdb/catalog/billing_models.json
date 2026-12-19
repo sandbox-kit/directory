@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "per_second_runtime",
+      "summary": "Metered per second while sandbox or job runs"
+    },
+    { "id": "per_hour_runtime", "summary": "Metered per hour of runtime" },
+    {
+      "id": "subscription_plus_usage",
+      "summary": "Flat subscription plus metered usage"
+    },
+    { "id": "usage_only", "summary": "Pay for measured usage only" },
+    {
+      "id": "included_credits",
+      "summary": "Free credits included then paid usage"
+    },
+    {
+      "id": "reserved_capacity",
+      "summary": "Billed for reserved CPU/memory shape"
+    },
+    {
+      "id": "burst_max_request_actual",
+      "summary": "Billed on max(requested, actual) resources per interval (also set charge_basis)"
+    },
+    {
+      "id": "actual_usage_only",
+      "summary": "Billed only for actively consumed resources"
+    },
+    {
+      "id": "concurrency_addon",
+      "summary": "Extra fee for higher concurrent limits"
+    },
+    { "id": "gpu_surcharge", "summary": "Separate GPU rates" },
+    {
+      "id": "os_license_surcharge",
+      "summary": "Windows or macOS license surcharges"
+    },
+    {
+      "id": "persistent_storage_meter",
+      "summary": "Disk, volume, or snapshot storage meters"
+    },
+    {
+      "id": "egress_meter",
+      "summary": "Network egress priced per GB or similar"
+    },
+    {
+      "id": "api_call_meter",
+      "summary": "Per API invocation or job submission"
+    },
+    {
+      "id": "idle_keep_warm_billing",
+      "summary": "Charges continue while idle or warm (prefer lifecycle.compute_while_idle)"
+    },
+    {
+      "id": "paused_no_compute",
+      "summary": "Compute billing stops when paused (prefer lifecycle.compute_while_paused)"
+    },
+    { "id": "enterprise_commit", "summary": "Minimum spend or annual commit" },
+    { "id": "seat_based", "summary": "Primary pricing tied to seats or users" },
+    {
+      "id": "unclassified_pricing",
+      "summary": "Pricing pattern not covered by other catalog ids"
+    }
+  ]
+}

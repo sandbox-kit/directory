@@ -1,0 +1,84 @@
+{
+  "company_slug": "blaxel",
+  "company": {
+    "name": "Blaxel",
+    "slug": "blaxel",
+    "description": "European cloud sandboxes and agent infrastructure.",
+    "logo_url": "https://blaxel.ai/favicon.ico",
+    "website_url": "https://blaxel.ai/",
+    "docs_url": "https://docs.blaxel.ai/",
+    "status": "active",
+    "funding": {
+      "is_bootstrapped": true,
+      "round": "BOOTSTRAPPED"
+    }
+  },
+  "service": {
+    "name": "Blaxel Agent Sandbox",
+    "slug": "agent-sandbox",
+    "description": "EU-hosted sandboxes with concurrency packs for agents.",
+    "categories": [
+      "coding_agent",
+      "custom"
+    ],
+    "docs_url": "https://docs.blaxel.ai/"
+  },
+  "price_sheet": {
+    "currency": "EUR",
+    "summary": "EUR pricing with burst billing and concurrency add-ons.",
+    "billing_model_slugs": [
+      "burst_max_request_actual",
+      "concurrency_addon",
+      "usage_only"
+    ],
+    "charge_basis": "max_requested_and_actual",
+    "billing_cycle": "monthly_in_advance",
+    "lifecycle": {
+      "session_style": "per_session",
+      "compute_while_idle": "no",
+      "compute_while_paused": "unknown"
+    },
+    "addons": [
+      {
+        "name": "Concurrency pack",
+        "price_display": "\u20ac50",
+        "period": "month",
+        "currency": "EUR"
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "tier_slug": "standard",
+      "name": "Standard",
+      "sort_order": 0,
+      "fee_display": "\u20ac29",
+      "fee_period": "month",
+      "is_contact_sales": false,
+      "currency": "EUR",
+      "allowances": [
+        {
+          "billing_meter_slug": "concurrent_sandbox",
+          "kind": "concurrency",
+          "quantity_display": "25 concurrent agents",
+          "resets": "monthly"
+        }
+      ]
+    }
+  ],
+  "meter_prices": [
+    {
+      "billing_meter_slug": "vcpu_second",
+      "price_display": "\u20ac0.000018",
+      "unit": "per_vcpu_second",
+      "currency": "EUR"
+    },
+    {
+      "billing_meter_slug": "sandbox_session",
+      "price_display": "\u20ac0.02",
+      "unit": "per_session",
+      "currency": "EUR"
+    }
+  ],
+  "isolation_tag_id": "unclassified_isolation"
+}

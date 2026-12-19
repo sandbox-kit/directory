@@ -1,0 +1,66 @@
+[
+  {
+    "create": "billing_meters",
+    "validator": {
+      "$jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "slug",
+          "summary",
+          "default_unit",
+          "catalog_version",
+          "updated_at"
+        ],
+        "properties": {
+          "_id": { "bsonType": "objectId" },
+          "slug": {
+            "bsonType": "string",
+            "enum": [
+              "vcpu_second",
+              "core_second",
+              "gib_second",
+              "gib_hour",
+              "gpu_second",
+              "gpu_hour",
+              "sandbox_session",
+              "browser_hour",
+              "build_minute",
+              "concurrent_sandbox",
+              "concurrent_gpu",
+              "api_call",
+              "egress_gb",
+              "ingress_gb",
+              "persistent_disk_gib_hour",
+              "snapshot_gib_hour",
+              "volume_gib_month",
+              "seat_month",
+              "subscription_month",
+              "unclassified_meter"
+            ]
+          },
+          "label": { "bsonType": "string", "minLength": 1 },
+          "summary": { "bsonType": "string", "minLength": 1 },
+          "default_unit": {
+            "bsonType": "string",
+            "enum": [
+              "second",
+              "minute",
+              "hour",
+              "gib",
+              "gb",
+              "slot",
+              "session",
+              "month",
+              "unitless"
+            ]
+          },
+          "catalog_version": { "bsonType": "int", "minimum": 1 },
+          "updated_at": { "bsonType": "date" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "validationLevel": "strict",
+    "validationAction": "error"
+  }
+]

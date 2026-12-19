@@ -1,0 +1,84 @@
+[
+  {
+    "create": "meter_prices",
+    "validator": {
+      "$jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "price_sheet_id",
+          "service_id",
+          "billing_meter_id",
+          "price_display",
+          "unit",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "_id": { "bsonType": "objectId" },
+          "price_sheet_id": { "bsonType": "objectId" },
+          "price_tier_id": { "bsonType": "objectId" },
+          "service_id": { "bsonType": "objectId" },
+          "billing_meter_id": { "bsonType": "objectId" },
+          "variant": { "bsonType": "string", "minLength": 1 },
+          "price_display": { "bsonType": "string", "minLength": 1 },
+          "unit": {
+            "bsonType": "string",
+            "enum": [
+              "per_second",
+              "per_hour",
+              "per_minute",
+              "per_month",
+              "per_gib_month",
+              "per_gib_hour",
+              "per_gb",
+              "per_browser_hour",
+              "per_gpu_hour",
+              "per_build_minute",
+              "per_session",
+              "per_1000_calls",
+              "per_1000_minutes",
+              "per_slot_month",
+              "per_core_second",
+              "per_vcpu_second",
+              "per_gib_second",
+              "per_gpu_second",
+              "custom"
+            ]
+          },
+          "currency": {
+            "bsonType": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "amount_minor": { "bsonType": "long", "minimum": 0 },
+          "notes": { "bsonType": "string" },
+          "created_at": { "bsonType": "date" },
+          "updated_at": { "bsonType": "date" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "validationLevel": "strict",
+    "validationAction": "error"
+  },
+  {
+    "createIndexes": "meter_prices",
+    "indexes": [
+      {
+        "key": { "price_sheet_id": 1 },
+        "name": "idx_meter_prices_price_sheet_id"
+      },
+      {
+        "key": { "service_id": 1 },
+        "name": "idx_meter_prices_service_id"
+      },
+      {
+        "key": { "billing_meter_id": 1 },
+        "name": "idx_meter_prices_billing_meter_id"
+      },
+      {
+        "key": { "price_sheet_id": 1, "billing_meter_id": 1, "variant": 1 },
+        "name": "idx_meter_prices_sheet_meter_variant"
+      }
+    ]
+  }
+]

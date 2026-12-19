@@ -1,0 +1,88 @@
+{
+  "company_slug": "northflank",
+  "company": {
+    "name": "Northflank",
+    "slug": "northflank",
+    "description": "Platform for building and running cloud-native apps with sandbox workloads.",
+    "logo_url": "https://northflank.com/favicon.ico",
+    "website_url": "https://northflank.com/",
+    "docs_url": "https://northflank.com/docs",
+    "status": "active",
+    "funding": {
+      "is_bootstrapped": false,
+      "round": "SEED"
+    }
+  },
+  "service": {
+    "name": "Northflank Sandboxes",
+    "slug": "sandboxes",
+    "description": "Isolated build and runtime environments on Kubernetes.",
+    "categories": [
+      "ci_runner",
+      "dev_environment"
+    ],
+    "docs_url": "https://northflank.com/docs"
+  },
+  "price_sheet": {
+    "currency": "USD",
+    "summary": "Reserved CPU/memory shapes plus build concurrency limits.",
+    "billing_model_slugs": [
+      "reserved_capacity",
+      "subscription_plus_usage"
+    ],
+    "charge_basis": "reserved_size",
+    "billing_cycle": "monthly_in_arrears",
+    "lifecycle": {
+      "session_style": "long_lived",
+      "compute_while_idle": "yes",
+      "compute_while_paused": "no",
+      "notes": "Services may bill while deployed"
+    }
+  },
+  "tiers": [
+    {
+      "tier_slug": "team",
+      "name": "Team",
+      "sort_order": 0,
+      "fee_display": "$20",
+      "fee_period": "month",
+      "is_contact_sales": false,
+      "allowances": [
+        {
+          "kind": "build_concurrency",
+          "quantity_display": "Parallel builds included",
+          "resets": "monthly"
+        }
+      ]
+    },
+    {
+      "tier_slug": "business",
+      "name": "Business",
+      "sort_order": 1,
+      "fee_display": "$100",
+      "fee_period": "month",
+      "is_contact_sales": false,
+      "allowances": [
+        {
+          "kind": "build_concurrency",
+          "quantity_display": "Higher parallel builds",
+          "resets": "monthly"
+        }
+      ]
+    }
+  ],
+  "meter_prices": [
+    {
+      "billing_meter_slug": "build_minute",
+      "price_display": "$0.008",
+      "unit": "per_build_minute"
+    },
+    {
+      "billing_meter_slug": "gib_hour",
+      "price_display": "$0.10",
+      "unit": "per_gib_hour",
+      "notes": "Memory/storage illustrative"
+    }
+  ],
+  "isolation_tag_id": "firecracker_kvm_microvm"
+}

@@ -1,0 +1,121 @@
+{
+  "company_slug": "e2b",
+  "company": {
+    "name": "E2B",
+    "slug": "e2b",
+    "description": "Open-source Firecracker microVM sandboxes for AI code execution and agents.",
+    "logo_url": "https://e2b.dev/favicon.ico",
+    "website_url": "https://e2b.dev/",
+    "docs_url": "https://docs.e2b.dev/",
+    "status": "active",
+    "funding": {
+      "is_bootstrapped": false,
+      "funding_notes": "Series A led by Insight Partners.",
+      "round": "SERIES_A"
+    }
+  },
+  "service": {
+    "name": "E2B Sandboxes",
+    "slug": "sandboxes",
+    "description": "Isolated microVM sandboxes for AI-generated code, tools, and data analysis.",
+    "categories": [
+      "coding_agent",
+      "code_interpreter"
+    ],
+    "docs_url": "https://docs.e2b.dev/"
+  },
+  "price_sheet": {
+    "currency": "USD",
+    "summary": "Hobby with one-time credits, Pro subscription, Enterprise custom; hosted usage included per plan.",
+    "billing_model_slugs": [
+      "subscription_plus_usage",
+      "included_credits",
+      "concurrency_addon"
+    ],
+    "charge_basis": "actual_use",
+    "billing_cycle": "monthly_in_advance",
+    "lifecycle": {
+      "session_style": "long_lived",
+      "compute_while_idle": "unknown",
+      "compute_while_paused": "unknown",
+      "notes": "Docs describe pause/resume and snapshots; idle billing not clearly published."
+    },
+    "credits": {
+      "amount_display": "$100 one-time on Hobby",
+      "resets": "never",
+      "when_empty": "payg"
+    },
+    "addons": [
+      {
+        "name": "Extra concurrent sandboxes",
+        "price_display": "Contact sales",
+        "period": "custom",
+        "notes": "Beyond plan concurrency limits"
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "tier_slug": "hobby",
+      "name": "Hobby",
+      "sort_order": 0,
+      "fee_display": "$0",
+      "fee_period": "month",
+      "is_contact_sales": false,
+      "allowances": [
+        {
+          "billing_meter_slug": "concurrent_sandbox",
+          "kind": "concurrency",
+          "quantity_display": "10 concurrent sandboxes",
+          "is_hard_limit": true
+        },
+        {
+          "kind": "included_credit",
+          "quantity_display": "$100 one-time credits",
+          "resets": "never"
+        },
+        {
+          "kind": "session_duration",
+          "quantity_display": "1 hour continuous runtime per session"
+        }
+      ]
+    },
+    {
+      "tier_slug": "pro",
+      "name": "Pro",
+      "sort_order": 1,
+      "fee_display": "$150",
+      "fee_period": "month",
+      "is_contact_sales": false,
+      "allowances": [
+        {
+          "billing_meter_slug": "concurrent_sandbox",
+          "kind": "concurrency",
+          "quantity_display": "100\u20131,100 concurrent sandboxes",
+          "is_hard_limit": false
+        },
+        {
+          "kind": "session_duration",
+          "quantity_display": "24 hour continuous runtime"
+        }
+      ]
+    },
+    {
+      "tier_slug": "enterprise",
+      "name": "Enterprise",
+      "sort_order": 2,
+      "fee_display": "Custom",
+      "fee_period": "custom",
+      "is_contact_sales": true,
+      "allowances": [
+        {
+          "billing_meter_slug": "concurrent_sandbox",
+          "kind": "concurrency",
+          "quantity_display": "1,100+ concurrent sandboxes"
+        }
+      ]
+    }
+  ],
+  "meter_prices": [],
+  "isolation_tag_id": "firecracker_kvm_microvm"
+}
