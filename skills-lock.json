@@ -1,0 +1,418 @@
+{
+  "skills": {
+    "accessibility": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "computedHash": "c668809f5df57feb87cc06f1bc37fb340d1d92e26bacb6edbeab9258d22e76a5",
+      "skillPath": "skills/accessibility/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github"
+    },
+    "algorithmic-color-palette": {
+      "commit": "28a409aedbcc02eb0aed4931d4bee0004fd3560d",
+      "computedHash": "75d9a463efa431eef348dd22f0b9d8290c4d62353c654975afdd2e37d6516792",
+      "skillPath": "skills/algorithmic-color-palette/SKILL.md",
+      "source": "dembrandt/dembrandt-skills",
+      "sourceType": "github"
+    },
+    "anti-over-engineering": {
+      "commit": "25c984b64f602d5fb84fb66f1616cd7da4ac6327",
+      "computedHash": "48c6519a5c3f60b1dc0a83edb2e60984ef58e55720f4ccbf095fb62b21df147d",
+      "skillPath": "skills/development/anti-over-engineering/SKILL.md",
+      "source": "JPeetz/agent-skills",
+      "sourceType": "github"
+    },
+    "anti-ui-slop": {
+      "computedHash": "51f31dfd689c76dcd4521ed6f781b747fac3a9ca3e31f62e434d43d956bbbb5e",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:fd61178fd49d5b266e5b7fb2ebe758f23a908cfe4cc48e4d44fbbecfae5acc86"
+    },
+    "base-ui": {
+      "commit": "509c4e00400e83eced7a4313cd34de87698e63c2",
+      "computedHash": "14303d3238397ee15cde588b3658541ad5a62a2a7097ac98e8359919d8d1e5c6",
+      "skillPath": "skills/base-ui/SKILL.md",
+      "source": "itechmeat/llm-code",
+      "sourceType": "github"
+    },
+    "better-accessibility": {
+      "commit": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+      "computedHash": "c2abc1bad387f7ba4a051b7fa0c7afb5fedda8a87e75c30388747b5713eb1ea5",
+      "skillPath": "skills/better-accessibility/SKILL.md",
+      "source": "jakubkrehel/skills",
+      "sourceType": "github"
+    },
+    "brand-guidelines": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "10067cdd9be9cd5d97c741fc6e25830135afa0e11cc71e567b75763e26d08799",
+      "skillPath": "skills/brand-guidelines/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "building-components": {
+      "commit": "0861fbcfe4f78c50eaafc202f5fb7661d641ddff",
+      "computedHash": "16fd7cdf98f3d4d85ccb987407d9963a054ea4f65c4ae45bd38fa6e567820f5e",
+      "skillPath": "skills/building-components/SKILL.md",
+      "source": "vercel/components.build",
+      "sourceType": "github"
+    },
+    "cc-best-practices": {
+      "commit": "8e70510bb8873c0e1babaf7413146e626409741f",
+      "computedHash": "edb66e694f036dfaafd97cbe570afba18b406fe80384afd12204d3c1d9c97a3c",
+      "skillPath": ".agents/skills/cc-best-practices/SKILL.md",
+      "source": "dboeckli/ai-agent-skills",
+      "sourceType": "github"
+    },
+    "clean-code-guard": {
+      "commit": "95a54f2e366aafa0c2fd5fb7ee7e9c18e6779bee",
+      "computedHash": "58f8108455d339ae171e9417bb0fa35c567598392ed91c2e4d4a3cbadbffc181",
+      "skillPath": "skills/clean-code-guard/SKILL.md",
+      "source": "amElnagdy/guard-skills",
+      "sourceType": "github"
+    },
+    "code-antipatterns": {
+      "commit": "7e8d260b0438db7cceabdc087b7024ea268a2095",
+      "computedHash": "f96606ef99e788f0e4e1d2daa66e85ac74b1b1d0475e04b2a003bac97a8f2d99",
+      "skillPath": "code-quality-plugin/skills/code-antipatterns/SKILL.md",
+      "source": "laurigates/claude-plugins",
+      "sourceType": "github"
+    },
+    "create-readme": {
+      "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+      "computedHash": "59e7a20cc6e183f31c0161a619b66f96d05656378c1cef886522b6845d33c953",
+      "skillPath": "skills/create-readme/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
+    "dembrandt": {
+      "commit": "28a409aedbcc02eb0aed4931d4bee0004fd3560d",
+      "computedHash": "c382d93526646e7e2c50906df56cd664830cef3342200ca532c60de60d82e13e",
+      "skillPath": "skills/dembrandt/SKILL.md",
+      "source": "dembrandt/dembrandt-skills",
+      "sourceType": "github"
+    },
+    "design-taste-frontend": {
+      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "computedHash": "885144af31d84c86a175239f5afed5a1873440fb5238efd2c8ea100b48f9d445",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "doc-coauthoring": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "d32facc16a25b47a21a90e79c1e6c072d342a9e41b595b58b86f869ff33ccc26",
+      "skillPath": "skills/doc-coauthoring/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "docs-guard": {
+      "commit": "95a54f2e366aafa0c2fd5fb7ee7e9c18e6779bee",
+      "computedHash": "39b92673da02b7250947e002f8d00af4cf7a82cb88d0a1ad6fa159442ed88dbf",
+      "skillPath": "skills/docs-guard/SKILL.md",
+      "source": "amElnagdy/guard-skills",
+      "sourceType": "github"
+    },
+    "find-skills": {
+      "commit": "97dc068369c333513f644050f39315cb745d73d4",
+      "computedHash": "eef1286b68248a1e06278bc21833a44f61d0bc9bea17a3191cc2a254b15313c7",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "folder-structure-blueprint-generator": {
+      "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+      "computedHash": "1004b01db9ee541ccc9240374bc14f336b4be2012e468cd107e573634557b0da",
+      "skillPath": "skills/folder-structure-blueprint-generator/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "frontend-ui-engineering": {
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "computedHash": "90c4d59a0688d95873431aa6ed2c4b428578ee5923e4c8061a4afa11c80e2ee6",
+      "skillPath": "skills/frontend-ui-engineering/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "commit": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f",
+      "computedHash": "b8aa2b17eacffd2d44122e1fe104c456d1998e3a8272a8ad33329980e9b2113a",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    },
+    "markdown": {
+      "commit": "a448c3f3fe09245ec34371a2aa9947bb41d4b58f",
+      "computedHash": "ba8c48830bc52d494ef89df92bd751b1bf1311c500d4ffd9a264a3d772488fd0",
+      "skillPath": "assistant-ui/skills/markdown/SKILL.md",
+      "source": "assistant-ui/skills",
+      "sourceType": "github"
+    },
+    "nielsen-usability-heuristics": {
+      "commit": "28a409aedbcc02eb0aed4931d4bee0004fd3560d",
+      "computedHash": "e6f8af65a99f335beaf6ea63f6162211a5733d982c05b2acf0263dee2014e9a3",
+      "skillPath": "skills/nielsen-usability-heuristics/SKILL.md",
+      "source": "dembrandt/dembrandt-skills",
+      "sourceType": "github"
+    },
+    "no-ai-design-slop": {
+      "commit": "96c5cffd9a4daf7940543c4c06e3382640e451bc",
+      "computedHash": "9c83a9f3855b69dab04224cec2bfc821107d3f0d1da2f5584bdfc550807446b3",
+      "skillPath": "agent-skills/ui/no-ai-design-slop/SKILL.md",
+      "source": "MengTo/Skills",
+      "sourceType": "github"
+    },
+    "no-ai-slop": {
+      "commit": "000650b156983f5159695b441477f4e63b25dc85",
+      "computedHash": "325408c3843e4a9d148a439fa665a0722d1248e23da8ef84646c9647ff4b3f88",
+      "skillPath": "skills/no-ai-slop/SKILL.md",
+      "source": "petergyang/no-ai-slop",
+      "sourceType": "github"
+    },
+    "readme-optimization": {
+      "commit": "2b1c9c90204bf3feafff44060962861984aa8a9a",
+      "computedHash": "ec3e32814dc730884e1888d471dd663dbe35791963f16b04390530fd4f6e30db",
+      "skillPath": "skills/readme-optimization/SKILL.md",
+      "source": "samber/developer-relations-skills",
+      "sourceType": "github"
+    },
+    "responsive-design": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "3ff2c1acd7067b5fbd30dc370364054f7d470d26e288cf3d454fed457478cdc0",
+      "skillPath": "plugins/ui-design/skills/responsive-design/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "responsive-paradigms": {
+      "commit": "28a409aedbcc02eb0aed4931d4bee0004fd3560d",
+      "computedHash": "60fba79be8cca8368343604cc59fd4accc88609c15dcc6649bf13c5c2e41a9a1",
+      "skillPath": "skills/responsive-paradigms/SKILL.md",
+      "source": "dembrandt/dembrandt-skills",
+      "sourceType": "github"
+    },
+    "shadcn": {
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "computedHash": "837ecde5b9364a0fd9b8c422c00476e7b3e962d94d6380d6a203d5b6913463ed",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "source": "shadcn-ui/ui",
+      "sourceType": "github"
+    },
+    "shadcn-combobox-search": {
+      "computedHash": "f2dfe64554fd270667e94566d5fcfd28ef24bbd05f9e4a749428c8121b08e4ff",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:930ed1089562a6f5bf39a157018566ca2b7a93eef53082d337319da353bb489b"
+    },
+    "shadcn-command-palette": {
+      "computedHash": "65660c6eb9ce989911844af8dd19b211ba348d7c3ef640ee01e10d0685ca9e5f",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:042102e271cf05fdf0a37b6d6d1fc2b73d3fdd4b71b8b35a7d6c849d7cc14074"
+    },
+    "shadcn-components": {
+      "computedHash": "8c71548c11ea9659b52795179e7771ed9a0602e4bba7c65fbe980f8a97c4c941",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:da0d51ac704f4f3e229dc51287464bbae8f080ae88c7e16d00cf364b6184e651"
+    },
+    "shadcn-dark-mode": {
+      "computedHash": "939d9975cc3e8cd4048e9506f6d0038ed7b3b7c38a5aa514b23d9b8208c5abe4",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:c41a9ebfbe14aa146de7d3c7b34ec5c3e8a5ac80ae6606eaf164ea259f30dccf"
+    },
+    "shadcn-data-table": {
+      "computedHash": "df6545dd97118331f2a0dd285d52ceb8909d76dc9c03a40b602c3245ba52b18b",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:e9ee7c8c007741ed722553008bf24a2bcf3da1193e1ab01e8565062075e7188f"
+    },
+    "shadcn-date-picker": {
+      "computedHash": "9b16c9107700a14dc32997e177863a7eb4ca5cf25c326e92f41726486b69b382",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:fb23131330b7e64ce75ef2d4e989e8fd83d6b4deefd13ca456013b9f935dbb3b"
+    },
+    "shadcn-design-tokens": {
+      "computedHash": "ac865fa60174f1abe30cf829d0c8047e2e1a32e51c06d9b68553d4a11c21d205",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:e11ab067df0cb9dfcc70bb95c10ed5f253c4089ff1bce5fc1e6269a0def8b2f8"
+    },
+    "shadcn-dialog-modal": {
+      "computedHash": "2a7e0e0c428aea2e6b0b71074383e13af46222da32fc812abe9565b13cfcabd2",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:ad2b4aeb7fd21c0f84c071f97f47bb15760f2ca2d8b5fc1e2b96bfc8da64b8db"
+    },
+    "shadcn-form-validation": {
+      "computedHash": "37efde5a5200806af907b1a82a4716508e83e5a80e537540880f66e64ec326d0",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:95d542736e4532b7fd59ba1422031dd07d225cfb0e2d6ffdbf24ea9d5f0867ed"
+    },
+    "shadcn-sheet-drawer": {
+      "computedHash": "f2d3ec1d935e9ebe36c0d4faab75644416a7b9b2fd2fea9ff532604dac425787",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:6cbdb71279db54be8a7f624becb2718dae870837f75d1679b1e968b85c731e2b"
+    },
+    "shadcn-sidebar-navigation": {
+      "computedHash": "42660d985b5bd3b77bd4ccf1188b4e19345a6f13f0aa53a97a49ff80748da576",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:ea6bbec3b28695b7366b778b80c5d1d3e485b9f414291419ffa1b208516a17b4"
+    },
+    "shadcn-toast-sonner": {
+      "computedHash": "4de651c255a03f6eee215d95a4d6dd9096f84302fed2661ed562a8be3c238971",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:60ba9624785e6802ad79cf22786daf611291c0df7c9783afda725e317b76656b"
+    },
+    "shadcn-ui": {
+      "computedHash": "4fe240dcaf42984801b7760dac59f1e0ca6a62ba5eb492d04d6794c1df771026",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:b0751765199926a7bcc29cdcfad024d273ff73ba86015a4563b09dd355e8dac9"
+    },
+    "skill-best-practices": {
+      "commit": "8e70510bb8873c0e1babaf7413146e626409741f",
+      "computedHash": "96a2cceec88853d7ad6ffb29fecd4c38e287c30452f28e1b17422b2deabb49d8",
+      "skillPath": ".agents/skills/skill-best-practices/SKILL.md",
+      "source": "dboeckli/ai-agent-skills",
+      "sourceType": "github"
+    },
+    "tailwind-css": {
+      "computedHash": "736912ef61b4161757fe7fc0f8b9b046816b7e4e008364a4ec0f199e997f72a2",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:460764f08883cf2b038d8d40b44f0721a99de5ca7f2cb9cbb78c40832235043d"
+    },
+    "tailwind-design-system": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "c807f0c9619e8c389879f55846c2e395956f1073ab6d01a93fbb30b340015ab1",
+      "skillPath": "plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "tailwind-shadcn-design-system": {
+      "computedHash": "b2475baa1c7613f2588dc843db2d1fe7d18cd74b0cadb986bb12f2ea2510bc9e",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:b718a85573b169b5a1ad805f7105d98e4fd83a5230311d8ab66942dac626ca1a"
+    },
+    "tailwind-v4-theme": {
+      "computedHash": "c79b1561e3d9fd0f219f71fd1f84d7381ff11784493f3b8e020f4ba888c65337",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:d1cd3bab1f0afcc470dbbb429a746960dcfe7c892ffaef165786304b68a9ec73"
+    },
+    "technical-writing": {
+      "commit": "6e5454d3122958dd6a90e7299668a37cf2440ec3",
+      "computedHash": "4a8b50628c064dc9cd1c6e7d4e7325c21ffd3572f52775d3a0381fd8a69259f7",
+      "skillPath": "harness/pstack/claude-code/skills/technical-writing/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github"
+    },
+    "typescript-advanced-types": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "4ec5abb7c8d48abd6dfea0c4acd9816b5e114ac4c8da9be0fdac68bed92e9abf",
+      "skillPath": "plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "ui-taste": {
+      "computedHash": "b5f9f93305c5b5f63b4261f7f3af2a30dc63ffa4dcf5e904e8d358e3e5810db5",
+      "source": "shadcn-tokens-ui.surge.sh",
+      "sourceType": "well-known",
+      "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
+      "wellKnownDigest": "sha256:c3b402961eb08a240e3b903189601d238f6dc3673eda43eeb3439fef4a61cb06"
+    },
+    "ui-ux-pro-max": {
+      "commit": "8509e35047841af7ea840330e6b583047bdbb724",
+      "computedHash": "ce5be8f67d4be2a977c880b20817f18adbb2fbcf362fac7428764c9cd95fd7dc",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
+    },
+    "ux-antipatterns": {
+      "commit": "462d2f2ba9d6d9b00c9a640f0897360dc03c7d7d",
+      "computedHash": "1963acb7712c50787afc94546472655c61fb05aa5f73f3a0298ade40855c0c3d",
+      "skillPath": "SKILL.md",
+      "source": "cassiozen/UX-antipatterns",
+      "sourceType": "github"
+    },
+    "vercel-composition-patterns": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "b65525acaa709f7565aefd21d5def822cb4169cb1e78cd0e4fef630f084ff088",
+      "skillPath": "skills/composition-patterns/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "vercel-react-best-practices": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5b2570ca07db182833ba721f0f2c4482370a91a2d4b494050c3388fb8efe6a05",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "vercel-react-view-transitions": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "9fd42b262389ec3bf42be149437823e98263c308323e44cebf33a2fe28c4eeb4",
+      "skillPath": "skills/react-view-transitions/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "web-component-design": {
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "computedHash": "94391577833fb07e17f03dc4438645a0e3bc056c883083467e8f723cd04cb260",
+      "skillPath": "plugins/ui-design/skills/web-component-design/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "writing-clearly-and-concisely": {
+      "commit": "05fc4f0d2b97b7c042dd9949ad658568e4a1324e",
+      "computedHash": "435b361e25a4709cd61c14a820577e4533c1c7411224162771cbdf671670cf4a",
+      "skillPath": "skills/writing-clearly-and-concisely/SKILL.md",
+      "source": "obra/the-elements-of-style",
+      "sourceType": "github"
+    },
+    "writing-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "fe1390adbe2f7ba68d5fb85d3b14a1d55e71ce04cff5c175245c550d1c3a6f7e",
+      "skillPath": "skills/writing-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
