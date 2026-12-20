@@ -2,12 +2,8 @@
   "compilerOptions": {
     "jsx": "react-jsx",
     "allowJs": false,
-    "allowSyntheticDefaultImports": true,
     "strict": true,
-    "types": [
-      "vite/client",
-      "vitest"
-    ]
+    "types": ["vite/client"]
   },
   "files": [],
   "include": [],
