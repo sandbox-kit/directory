@@ -1,0 +1,78 @@
+{
+  "company_slug": "daytona",
+  "company": {
+    "name": "Daytona",
+    "slug": "daytona",
+    "description": "Development environments and sandboxes for AI coding agents.",
+    "logo_url": "https://www.daytona.io/favicon.ico",
+    "website_url": "https://www.daytona.io/",
+    "docs_url": "https://www.daytona.io/docs",
+    "status": "active",
+    "funding": {
+      "is_bootstrapped": false,
+      "round": "SEED"
+    }
+  },
+  "services": [
+    {
+      "service": {
+        "name": "Daytona Sandboxes",
+        "slug": "sandboxes",
+        "description": "Fast, secure dev environments for agents and teams.",
+        "categories": [
+          "dev_environment",
+          "coding_agent"
+        ],
+        "docs_url": "https://www.daytona.io/docs"
+      },
+      "price_sheet": {
+        "currency": "USD",
+        "summary": "Free tier with included usage; sparse public unit rates; Enterprise contact.",
+        "billing_model_slugs": [
+          "included_credits",
+          "unclassified_pricing"
+        ],
+        "charge_basis": "unknown",
+        "billing_cycle": "unknown",
+        "lifecycle": {
+          "session_style": "long_lived",
+          "compute_while_idle": "unknown",
+          "compute_while_paused": "unknown"
+        },
+        "credits": {
+          "amount_display": "Free tier usage allowance",
+          "resets": "monthly",
+          "when_empty": "block"
+        }
+      },
+      "tiers": [
+        {
+          "tier_slug": "free",
+          "name": "Free",
+          "sort_order": 0,
+          "fee_display": "$0",
+          "fee_period": "month",
+          "is_contact_sales": false,
+          "allowances": [
+            {
+              "kind": "included_credit",
+              "quantity_display": "Included compute credits",
+              "resets": "monthly"
+            }
+          ]
+        },
+        {
+          "tier_slug": "enterprise",
+          "name": "Enterprise",
+          "sort_order": 1,
+          "fee_display": "Contact sales",
+          "fee_period": "custom",
+          "is_contact_sales": true,
+          "allowances": []
+        }
+      ],
+      "meter_prices": [],
+      "isolation_tag_id": "unclassified_isolation"
+    }
+  ]
+}

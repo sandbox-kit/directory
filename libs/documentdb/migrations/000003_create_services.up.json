@@ -6,6 +6,7 @@
         "bsonType": "object",
         "required": [
           "company_id",
+          "isolation_id",
           "name",
           "slug",
           "description",
@@ -17,6 +18,7 @@
         "properties": {
           "_id": { "bsonType": "objectId" },
           "company_id": { "bsonType": "objectId" },
+          "isolation_id": { "bsonType": "objectId" },
           "name": { "bsonType": "string", "minLength": 1 },
           "slug": { "bsonType": "string", "minLength": 1 },
           "description": { "bsonType": "string", "minLength": 1 },
@@ -69,6 +71,10 @@
       {
         "key": { "company_id": 1 },
         "name": "idx_services_company_id"
+      },
+      {
+        "key": { "isolation_id": 1 },
+        "name": "idx_services_isolation_id"
       },
       {
         "key": { "categories": 1 },

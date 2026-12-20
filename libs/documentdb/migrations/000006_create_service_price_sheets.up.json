@@ -1,0 +1,154 @@
+[
+  {
+    "create": "service_price_sheets",
+    "validator": {
+      "$jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "service_id",
+          "status",
+          "currency",
+          "summary",
+          "billing_model_ids",
+          "charge_basis",
+          "lifecycle",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "_id": { "bsonType": "objectId" },
+          "service_id": { "bsonType": "objectId" },
+          "status": {
+            "bsonType": "string",
+            "enum": ["active", "archived"]
+          },
+          "currency": {
+            "bsonType": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "summary": { "bsonType": "string", "minLength": 1 },
+          "billing_model_ids": {
+            "bsonType": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "bsonType": "objectId" }
+          },
+          "charge_basis": {
+            "bsonType": "string",
+            "enum": [
+              "actual_use",
+              "max_requested_and_actual",
+              "reserved_size",
+              "unknown"
+            ]
+          },
+          "billing_cycle": {
+            "bsonType": "string",
+            "enum": [
+              "monthly_in_arrears",
+              "monthly_in_advance",
+              "annual_in_advance",
+              "prepaid",
+              "invoice",
+              "unknown"
+            ]
+          },
+          "lifecycle": {
+            "bsonType": "object",
+            "required": [
+              "session_style",
+              "compute_while_idle",
+              "compute_while_paused"
+            ],
+            "properties": {
+              "session_style": {
+                "bsonType": "string",
+                "enum": [
+                  "long_lived",
+                  "per_session",
+                  "scale_to_zero",
+                  "unknown"
+                ]
+              },
+              "compute_while_idle": {
+                "bsonType": "string",
+                "enum": ["yes", "no", "unknown"]
+              },
+              "compute_while_paused": {
+                "bsonType": "string",
+                "enum": ["yes", "no", "unknown"]
+              },
+              "notes": { "bsonType": "string" }
+            },
+            "additionalProperties": false
+          },
+          "credits": {
+            "bsonType": "object",
+            "required": ["amount_display", "resets", "when_empty"],
+            "properties": {
+              "amount_display": { "bsonType": "string", "minLength": 1 },
+              "resets": {
+                "bsonType": "string",
+                "enum": ["never", "monthly", "yearly", "unknown"]
+              },
+              "when_empty": {
+                "bsonType": "string",
+                "enum": ["block", "payg", "invoice_only", "unknown"]
+              }
+            },
+            "additionalProperties": false
+          },
+          "addons": {
+            "bsonType": "array",
+            "items": {
+              "bsonType": "object",
+              "required": ["name", "price_display", "period"],
+              "properties": {
+                "name": { "bsonType": "string", "minLength": 1 },
+                "price_display": { "bsonType": "string", "minLength": 1 },
+                "period": {
+                  "bsonType": "string",
+                  "enum": ["month", "year", "one_time", "custom"]
+                },
+                "currency": {
+                  "bsonType": "string",
+                  "pattern": "^[A-Z]{3}$"
+                },
+                "notes": { "bsonType": "string" }
+              },
+              "additionalProperties": false
+            }
+          },
+          "created_at": { "bsonType": "date" },
+          "updated_at": { "bsonType": "date" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "validationLevel": "strict",
+    "validationAction": "error"
+  },
+  {
+    "createIndexes": "service_price_sheets",
+    "indexes": [
+      {
+        "key": { "service_id": 1 },
+        "name": "idx_service_price_sheets_service_active_unique",
+        "unique": true,
+        "partialFilterExpression": { "status": "active" }
+      },
+      {
+        "key": { "service_id": 1, "status": 1 },
+        "name": "idx_service_price_sheets_service_status"
+      },
+      {
+        "key": { "currency": 1 },
+        "name": "idx_service_price_sheets_currency"
+      },
+      {
+        "key": { "billing_model_ids": 1 },
+        "name": "idx_service_price_sheets_billing_model_ids"
+      }
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "create": "billing_models",
+    "validator": {
+      "$jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "slug",
+          "summary",
+          "catalog_version",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "_id": { "bsonType": "objectId" },
+          "slug": {
+            "bsonType": "string",
+            "enum": [
+              "per_second_runtime",
+              "per_hour_runtime",
+              "subscription_plus_usage",
+              "usage_only",
+              "included_credits",
+              "reserved_capacity",
+              "burst_max_request_actual",
+              "actual_usage_only",
+              "concurrency_addon",
+              "gpu_surcharge",
+              "os_license_surcharge",
+              "persistent_storage_meter",
+              "egress_meter",
+              "api_call_meter",
+              "idle_keep_warm_billing",
+              "paused_no_compute",
+              "enterprise_commit",
+              "seat_based",
+              "unclassified_pricing"
+            ]
+          },
+          "summary": { "bsonType": "string", "minLength": 1 },
+          "catalog_version": { "bsonType": "int", "minimum": 1 },
+          "created_at": { "bsonType": "date" },
+          "updated_at": { "bsonType": "date" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "validationLevel": "strict",
+    "validationAction": "error"
+  }
+]

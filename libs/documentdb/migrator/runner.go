@@ -9,9 +9,20 @@ import (
 	"libs/documentdb"
 
 	"github.com/golang-migrate/migrate/v4"
+	"github.com/golang-migrate/migrate/v4/database"
 	mongodb "github.com/golang-migrate/migrate/v4/database/mongodb"
 	_ "github.com/golang-migrate/migrate/v4/source/file"
 )
+
+// sharedClientDriver wraps a migrate database driver but does not disconnect the
+// underlying mongo.Client on Close (the documentdb.Client owns the connection).
+type sharedClientDriver struct {
+	database.Driver
+}
+
+func (sharedClientDriver) Close() error {
+	return nil
+}
 
 // ApplyPending runs every migration above the stored revision.
 func ApplyPending(ctx context.Context, db *documentdb.Client) error {
@@ -76,7 +87,7 @@ func openMigrator(db *documentdb.Client) (*migrate.Migrate, error) {
 	}
 	sourceURL := "file://" + filepath.ToSlash(migrationsPath)
 
-	m, err := migrate.NewWithDatabaseInstance(sourceURL, "mongodb", dbDriver)
+	m, err := migrate.NewWithDatabaseInstance(sourceURL, "mongodb", sharedClientDriver{Driver: dbDriver})
 	if err != nil {
 		return nil, fmt.Errorf("migrator: open: %w", err)
 	}

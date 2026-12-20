@@ -1,0 +1,146 @@
+{
+  "company_slug": "modal",
+  "company": {
+    "name": "Modal",
+    "slug": "modal",
+    "description": "Serverless compute for AI/ML with gVisor-isolated Sandboxes.",
+    "logo_url": "https://modal.com/favicon.ico",
+    "website_url": "https://modal.com/",
+    "docs_url": "https://modal.com/docs/guide/sandboxes",
+    "status": "active",
+    "funding": {
+      "is_bootstrapped": false,
+      "round": "SERIES_D"
+    }
+  },
+  "services": [
+    {
+      "service": {
+        "name": "Modal Sandboxes",
+        "slug": "sandboxes",
+        "description": "Default gVisor-isolated sandboxes for untrusted and AI-generated code.",
+        "categories": ["coding_agent", "gpu"],
+        "docs_url": "https://modal.com/docs/guide/sandboxes"
+      },
+      "price_sheet": {
+        "currency": "USD",
+        "summary": "Pay for active CPU, memory, and GPU; scale-to-zero with no idle compute charges.",
+        "billing_model_slugs": [
+          "usage_only",
+          "actual_usage_only",
+          "per_second_runtime",
+          "gpu_surcharge",
+          "burst_max_request_actual"
+        ],
+        "charge_basis": "max_requested_and_actual",
+        "billing_cycle": "monthly_in_arrears",
+        "lifecycle": {
+          "session_style": "scale_to_zero",
+          "compute_while_idle": "no",
+          "compute_while_paused": "no"
+        }
+      },
+      "tiers": [
+        {
+          "tier_slug": "payg",
+          "name": "Pay as you go",
+          "sort_order": 0,
+          "fee_display": "$0",
+          "fee_period": "none",
+          "is_contact_sales": false,
+          "allowances": []
+        }
+      ],
+      "meter_prices": [
+        {
+          "billing_meter_slug": "core_second",
+          "price_display": "$0.0000131",
+          "unit": "per_second",
+          "notes": "Representative CPU rate from public pricing page"
+        },
+        {
+          "billing_meter_slug": "gib_second",
+          "price_display": "$0.00000222",
+          "unit": "per_gib_second"
+        },
+        {
+          "billing_meter_slug": "gpu_second",
+          "variant": "a10g",
+          "price_display": "$0.000306",
+          "unit": "per_gpu_second"
+        },
+        {
+          "billing_meter_slug": "gpu_second",
+          "variant": "a100-80gb",
+          "price_display": "$0.001736",
+          "unit": "per_gpu_second"
+        }
+      ],
+      "isolation_tag_id": "gvisor_sentry_userspace_kernel"
+    },
+    {
+      "service": {
+        "name": "Modal Sandboxes (VM runtime)",
+        "slug": "sandboxes-vm",
+        "description": "Hardware microVM runtime option for stronger isolation than default gVisor sandboxes.",
+        "categories": ["coding_agent", "gpu"],
+        "docs_url": "https://modal.com/docs/guide/sandbox-security-and-isolation"
+      },
+      "price_sheet": {
+        "currency": "USD",
+        "summary": "Same pay-for-use CPU, memory, and GPU rates as default Modal sandboxes.",
+        "billing_model_slugs": [
+          "usage_only",
+          "actual_usage_only",
+          "per_second_runtime",
+          "gpu_surcharge",
+          "burst_max_request_actual"
+        ],
+        "charge_basis": "max_requested_and_actual",
+        "billing_cycle": "monthly_in_arrears",
+        "lifecycle": {
+          "session_style": "scale_to_zero",
+          "compute_while_idle": "no",
+          "compute_while_paused": "no"
+        }
+      },
+      "tiers": [
+        {
+          "tier_slug": "payg",
+          "name": "Pay as you go",
+          "sort_order": 0,
+          "fee_display": "$0",
+          "fee_period": "none",
+          "is_contact_sales": false,
+          "allowances": []
+        }
+      ],
+      "meter_prices": [
+        {
+          "billing_meter_slug": "core_second",
+          "price_display": "$0.0000131",
+          "unit": "per_second",
+          "notes": "Representative CPU rate from public pricing page"
+        },
+        {
+          "billing_meter_slug": "gib_second",
+          "price_display": "$0.00000222",
+          "unit": "per_gib_second"
+        },
+        {
+          "billing_meter_slug": "gpu_second",
+          "variant": "a10g",
+          "price_display": "$0.000306",
+          "unit": "per_gpu_second"
+        },
+        {
+          "billing_meter_slug": "gpu_second",
+          "variant": "a100-80gb",
+          "price_display": "$0.001736",
+          "unit": "per_gpu_second"
+        }
+      ],
+      "isolation_tag_id": "firecracker_kvm_microvm"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "create": "price_tiers",
+    "validator": {
+      "$jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "price_sheet_id",
+          "service_id",
+          "name",
+          "sort_order",
+          "fee_display",
+          "fee_period",
+          "is_contact_sales",
+          "allowances",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "_id": { "bsonType": "objectId" },
+          "price_sheet_id": { "bsonType": "objectId" },
+          "service_id": { "bsonType": "objectId" },
+          "name": { "bsonType": "string", "minLength": 1 },
+          "sort_order": { "bsonType": "int", "minimum": 0 },
+          "fee_display": { "bsonType": "string", "minLength": 1 },
+          "fee_period": {
+            "bsonType": "string",
+            "enum": ["month", "year", "one_time", "none", "custom"]
+          },
+          "is_contact_sales": { "bsonType": "bool" },
+          "currency": {
+            "bsonType": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "allowances": {
+            "bsonType": "array",
+            "items": {
+              "bsonType": "object",
+              "required": ["kind", "quantity_display"],
+              "properties": {
+                "billing_meter_id": { "bsonType": "objectId" },
+                "kind": {
+                  "bsonType": "string",
+                  "enum": [
+                    "concurrency",
+                    "session_duration",
+                    "included_credit",
+                    "resource_cap",
+                    "api_rate",
+                    "storage_included",
+                    "build_concurrency",
+                    "gpu_concurrency",
+                    "other"
+                  ]
+                },
+                "quantity_display": { "bsonType": "string", "minLength": 1 },
+                "resets": {
+                  "bsonType": "string",
+                  "enum": ["never", "monthly", "yearly", "unknown"]
+                },
+                "is_hard_limit": { "bsonType": "bool" },
+                "notes": { "bsonType": "string" }
+              },
+              "additionalProperties": false
+            }
+          },
+          "notes": { "bsonType": "string" },
+          "created_at": { "bsonType": "date" },
+          "updated_at": { "bsonType": "date" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "validationLevel": "strict",
+    "validationAction": "error"
+  },
+  {
+    "createIndexes": "price_tiers",
+    "indexes": [
+      {
+        "key": { "price_sheet_id": 1, "sort_order": 1 },
+        "name": "idx_price_tiers_sheet_sort"
+      },
+      {
+        "key": { "service_id": 1 },
+        "name": "idx_price_tiers_service_id"
+      }
+    ]
+  }
+]

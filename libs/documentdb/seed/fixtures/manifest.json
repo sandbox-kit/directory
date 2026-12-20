@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "provider_files": [
+    "fixtures/providers/beam.json",
+    "fixtures/providers/blaxel.json",
+    "fixtures/providers/browserbase.json",
+    "fixtures/providers/codesandbox.json",
+    "fixtures/providers/daytona.json",
+    "fixtures/providers/e2b.json",
+    "fixtures/providers/fly.json",
+    "fixtures/providers/modal.json",
+    "fixtures/providers/northflank.json",
+    "fixtures/providers/railway.json"
+  ]
+}

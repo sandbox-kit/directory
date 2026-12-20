@@ -5,9 +5,8 @@
       "$jsonSchema": {
         "bsonType": "object",
         "required": [
-          "service_id",
-          "name",
           "slug",
+          "name",
           "summary",
           "boundary_types",
           "layers",
@@ -18,9 +17,31 @@
         ],
         "properties": {
           "_id": { "bsonType": "objectId" },
-          "service_id": { "bsonType": "objectId" },
+          "slug": {
+            "bsonType": "string",
+            "enum": [
+              "amd_sev_snp_guest",
+              "aws_nitro_enclave",
+              "chromium_os_renderer_sandbox",
+              "chromium_site_per_process",
+              "cloud_hypervisor_kvm_microvm",
+              "containerd_linux_namespaces_cgroups",
+              "dedicated_network_namespace",
+              "ephemeral_disk_only",
+              "firecracker_kvm_microvm",
+              "gvisor_platform_kvm",
+              "gvisor_sentry_userspace_kernel",
+              "intel_tdx_guest",
+              "kata_containers_oci",
+              "network_egress_allowlist",
+              "qemu_kvm_microvm",
+              "runc_linux_namespaces_cgroups",
+              "unclassified_isolation",
+              "v8_isolate_in_process",
+              "wasmtime_wasi_capability"
+            ]
+          },
           "name": { "bsonType": "string", "minLength": 1 },
-          "slug": { "bsonType": "string", "minLength": 1 },
           "summary": { "bsonType": "string", "minLength": 1 },
           "boundary_types": {
             "bsonType": "array",
@@ -66,10 +87,6 @@
           },
           "guest_kernel": { "bsonType": "bool" },
           "hardware_enforced": { "bsonType": "bool" },
-          "docs_url": {
-            "bsonType": "string",
-            "pattern": "^https?://[^\\s]+$"
-          },
           "created_at": { "bsonType": "date" },
           "updated_at": { "bsonType": "date" }
         },
@@ -83,13 +100,9 @@
     "createIndexes": "isolations",
     "indexes": [
       {
-        "key": { "service_id": 1, "slug": 1 },
-        "name": "idx_isolations_service_slug_unique",
+        "key": { "slug": 1 },
+        "name": "idx_isolations_slug_unique",
         "unique": true
-      },
-      {
-        "key": { "service_id": 1 },
-        "name": "idx_isolations_service_id"
       },
       {
         "key": { "boundary_types": 1 },
