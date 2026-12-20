@@ -1,6 +1,6 @@
 # worker
 
-Go **background worker** — interval-based processing loop (placeholder ticks today). Intended for async catalog maintenance, ingestion follow-ups, or queue consumers as Directory matures.
+Go **background worker** — interval-based processing loop (placeholder ticks today). Intended for async catalog maintenance, ingestion follow-ups, or queue consumers as Sandbox Directory matures.
 
 ## Run
 

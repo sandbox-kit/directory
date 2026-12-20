@@ -1,6 +1,6 @@
 # api
 
-Go HTTP service (Echo) that exposes the Directory API and connects to DocumentDB through `libs/documentdb`.
+Go HTTP service (Echo) that exposes the Sandbox Directory API and connects to DocumentDB through `libs/documentdb`.
 
 ## Run
 

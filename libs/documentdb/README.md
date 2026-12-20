@@ -1,6 +1,6 @@
 # documentdb
 
-Shared **MongoDB / Amazon DocumentDB** client, JSON schema migrations, billing catalog definitions, and greenfield seed tooling for the Directory monorepo.
+Shared **MongoDB / Amazon DocumentDB** client, JSON schema migrations, billing catalog definitions, and greenfield seed tooling for **Sandbox Directory**.
 
 Consumed by Go apps (`api`, `worker`, and others) through `go.work`.
 
@@ -39,4 +39,4 @@ Docker Compose at the repo root builds the image in this package (`Dockerfile`) 
 
 - [Migrations](migrations/README.md) — billing catalog enums, isolations, services, pricing collections
 - [Seed](seed/README.md) — greenfield flow and package layout
-- [Provider fixtures](seed/fixtures/providers/README.md) — sandbox.directory-derived JSON graphs
+- [Provider fixtures](seed/fixtures/providers/README.md) — per-vendor JSON graphs for seed and schema checks

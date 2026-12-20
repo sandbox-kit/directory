@@ -1,6 +1,8 @@
 # web
 
-React 19 front-end (Vite, Nx-inferred targets) for the Directory product. Uses React Router for navigation.
+React 19 front end (Vite, Nx-inferred targets) for **Sandbox Directory**. React Router handles navigation.
+
+The app will surface the comparison experience: browsing sandboxes, opening provider and service detail (isolation, charging model, subscription vs usage, plans), and multi-select comparisons fed by the `api` service.
 
 ## Run
 
@@ -39,4 +41,4 @@ NPM name: `@directory/web` (`apps/web/package.json`). Dependencies are hoisted v
 - `src/app/app.tsx` — root component and routes
 - `vite.config.mts` — Vite + Nx project graph
 
-The UI is a starter shell today; it will consume the `api` service as catalog endpoints grow.
+The UI is still a starter shell; catalog endpoints on `api` will drive the browse and compare views as they land.
