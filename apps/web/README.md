@@ -1,8 +1,6 @@
 # web
 
-React 19 front end (Vite, Nx-inferred targets) for **Sandbox Directory**. React Router handles navigation.
-
-The app will surface the comparison experience: browsing sandboxes, opening provider and service detail (isolation, charging model, subscription vs usage, plans), and multi-select comparisons fed by the `api` service.
+Minimal React 19 front end (Vite, Nx-inferred targets).
 
 ## Run
 
@@ -12,33 +10,61 @@ From the repository root:
 pnpm nx run web:dev
 ```
 
-Nx targets (verified via `pnpm nx show project web`):
+Common targets:
 
 ```bash
 pnpm nx run web:build
-pnpm nx run web:serve          # vite serve
 pnpm nx run web:dev
-pnpm nx run web:preview
-pnpm nx run web:test
-pnpm nx run web:test-ci
-pnpm nx run web:lint
 pnpm nx run web:typecheck
+pnpm nx run web:lint
 ```
 
-Install workspace dependencies for this app if needed:
+Install app workspace dependencies if needed:
 
 ```bash
 pnpm nx run web:install
 ```
 
-## Package
-
-NPM name: `@directory/web` (`apps/web/package.json`). Dependencies are hoisted via the root `pnpm` workspace.
-
 ## Source layout
 
-- `src/main.tsx` — bootstrap
-- `src/app/app.tsx` — root component and routes
-- `vite.config.mts` — Vite + Nx project graph
+Product code lives under **modules** (feature/entity folders), not a flat `src/components/`.
 
-The UI is still a starter shell; catalog endpoints on `api` will drive the browse and compare views as they land.
+```
+src/
+  app/              # Thin root composition and bootstrap wiring
+  main.tsx          # Vite entry
+  modules/
+    <feature>/      # e.g. theme, shell
+      components/
+      context/
+      hooks/
+      lib/          # Pure helpers and constants
+      types/
+      index.ts      # Public module API (optional barrel)
+  shared/
+    lib/            # Cross-cutting utilities (e.g. cn for shadcn)
+    ui/             # shadcn/ui primitives (CLI targets this via components.json)
+  styles/           # Global CSS and theme tokens
+```
+
+- Add new features as new folders under `modules/`, scoped by concern inside each module.
+- Keep React state/effects minimal: derive during render and handle side effects in event handlers where possible (see repo skills on effects).
+
+## Import path aliases and barrels
+
+Single alias in `tsconfig.app.json` and `vite.config.mts`: **`@/*`** → `src/*`.
+
+Examples: `@/app`, `@/modules/theme`, `@/modules/theme/hooks`, `@/modules/shell`, `@/shared/lib`, `@/styles.css`.
+
+Each feature folder has an `index.ts` barrel for its public API; subfolders (`components/`, `hooks/`, `lib/`, `context/`, `types/`) export through their own `index.ts` when they hold multiple files.
+
+- **Across modules:** `@/modules/theme`, `@/modules/shell` (barrel exports).
+- **Inside a module:** `@/modules/<feature>/...` or same-folder relatives; avoid importing the module root barrel from files that barrel re-exports (cycles).
+- **`ThemeContext`** is internal — import `@/modules/theme/context/theme-context`, not the public barrel.
+
+shadcn/ui CLI paths in `components.json` use `@/shared/ui` and `@/shared/lib`.
+
+## Tooling
+
+- `vite.config.mts` — Vite + Nx project graph
+- `components.json` — shadcn/ui configuration (add components with the CLI)

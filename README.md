@@ -93,3 +93,19 @@ Copy [`.env.example`](.env.example) to `.env`. Apps and `documentdb` tools read 
 ## Agent skills
 
 Cursor agent skills for this repo live under [`.agents/skills/`](.agents/skills/). They describe Nx workflows, UI patterns, and contribution conventions — not runtime dependencies of the apps.
+
+**Repo-local skills** (authored in this workspace, not synced via `skills-lock.json`):
+
+| Skill | When to load |
+|-------|----------------|
+| [`typography`](.agents/skills/typography/SKILL.md) | Headlines, hierarchy, and catalog copy in `apps/web` |
+| [`fonts`](.agents/skills/fonts/SKILL.md) | Fontsource imports and DM Sans / Instrument Serif tokens |
+| [`layouts`](.agents/skills/layouts/SKILL.md) | Shell, browse grid, detail page layout patterns |
+| [`install-agent`](.agents/skills/install-agent/SKILL.md) | Picking or adding shadcn / Base UI components for `apps/web` |
+| [`nx-workspace`](.agents/skills/nx-workspace/SKILL.md) | Exploring Nx projects, targets, and dependencies |
+| [`link-workspace-packages`](.agents/skills/link-workspace-packages/SKILL.md) | Wiring monorepo package dependencies |
+| [`react-without-unnecessary-effects`](.agents/skills/react-without-unnecessary-effects/SKILL.md) | Derive state and handlers instead of redundant `useEffect` in `apps/web` |
+| [`typescript-react-types`](.agents/skills/typescript-react-types/SKILL.md) | Generics, utility types, readonly props/context patterns in `apps/web` |
+| [`search-react-docs`](.agents/skills/search-react-docs/SKILL.md) | WebFetch react.dev for hooks/state patterns before guessing |
+
+External skills installed with the `skills` CLI are recorded in [`skills-lock.json`](skills-lock.json).
