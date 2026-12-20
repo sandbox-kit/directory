@@ -1,0 +1,16 @@
+---
+description: Keep README files accurate when repo structure or documented behavior changes
+alwaysApply: true
+---
+
+# README upkeep
+
+When a change can make documentation wrong, load and follow [`.agents/skills/readme-upkeep/SKILL.md`](.agents/skills/readme-upkeep/SKILL.md) in the same task.
+
+**Trigger examples:** new/removed Nx app or lib; path alias or `apps/web` module layout change; `.env.example` change; agent skill added/removed; PR that touches project shape.
+
+**Minimum:** Update affected `README.md` files (root, `apps/*`, `libs/*`), grep for old symbols, then run **`docs-guard`** on touched markdown.
+
+**Companion skills (read `SKILL.md` before large README edits):** [`docs-guard`](.agents/skills/docs-guard/SKILL.md) (accuracy), [`technical-writing`](.agents/skills/technical-writing/SKILL.md) / [`writing-clearly-and-concisely`](.agents/skills/writing-clearly-and-concisely/SKILL.md) / [`writing-guidelines`](.agents/skills/writing-guidelines/SKILL.md) (tone), [`markdown`](.agents/skills/markdown/SKILL.md) (GFM structure, tables, links, fences—especially assistant-ui renderer docs), [`readme-optimization`](.agents/skills/readme-optimization/SKILL.md) (launch audit), [`create-readme`](.agents/skills/create-readme/SKILL.md) (greenfield).
+
+Do not rewrite READMEs for style-only code changes. Do not remove unrelated skills or docs.
