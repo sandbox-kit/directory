@@ -1,0 +1,2 @@
+# Agent skill vendored assets are not Nx projects (@nx/eslint scans **/package.json).
+.agents/**
