@@ -1,6 +1,6 @@
 # DocumentDB seed
 
-Greenfield load on an **empty database**: **`seed up`** runs **validate** → **migrate up** → billing **catalog** + **13** service graphs from **10** provider JSON files (`beam`, `modal`, and `northflank` use `services[]` for two runtimes each).
+Part of [`libs/documentdb`](../README.md). Greenfield load on an **empty database**: **`seed up`** runs **validate** → **migrate up** → billing **catalog** + **13** service graphs from **10** provider JSON files (`beam`, `modal`, and `northflank` use `services[]` for two runtimes each).
 
 ## Commands
 

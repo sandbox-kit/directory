@@ -1,95 +1,85 @@
 # Directory
 
-<a alt="Nx logo" href="https://nx.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.png" width="45"></a>
+**Compare and catalog developer sandboxes and compute platforms** — pricing models, isolation tiers, and provider metadata stored in MongoDB-compatible DocumentDB, with services for ingestion, APIs, and a web UI.
 
-✨ Your new, shiny [Nx workspace](https://nx.dev) is ready ✨.
+> **Status:** Early development. Schema, seeds, and service shells are in place; product surfaces are still evolving.
 
-Run `npx nx graph` to visually explore what got created. Now, let's get you up to speed!
+## What this is
 
-## Run tasks
+Directory is an [Nx](https://nx.dev) monorepo aimed at [sandbox.directory](https://sandbox.directory)-style coverage: companies, services, billing catalogs, and price sheets in a single queryable store. It is **not** a hosted comparison site yet — run it locally, seed sandbox provider fixtures, and extend the apps from here.
 
-To run tasks with Nx use:
+**Use something else when** you only need a static list or docs without a structured database — this repo optimizes for **typed catalog data**, migrations, and long-running workers.
 
-```sh
-npx nx <target> <project-name>
+## Prerequisites
+
+| Tool                             | Version                                            |
+| -------------------------------- | -------------------------------------------------- |
+| [pnpm](https://pnpm.io)          | `10.20.0` (see `packageManager` in `package.json`) |
+| [Go](https://go.dev)             | `1.27` (see `go.work`)                             |
+| [Docker](https://www.docker.com) | For local MongoDB (`docker compose`)               |
+
+## Quick start
+
+From the repository root:
+
+```bash
+cp .env.example .env
+pnpm install
+docker compose up -d
+pnpm nx run documentdb:migrate-up
+pnpm nx run documentdb:seed-validate
+pnpm nx run documentdb:seed-up
 ```
 
-For example:
+Start the HTTP API (Echo on `API_PORT`, default `:8080`):
 
-```sh
-npx nx build myproject
+```bash
+pnpm nx run api:serve
 ```
 
-These targets are either [inferred automatically](https://nx.dev/concepts/inferred-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) or defined in the `project.json` or `package.json` files.
+Check health and database connectivity:
 
-[More about running tasks in the docs &raquo;](https://nx.dev/features/run-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-## Add new projects
-
-While you could add new projects to your workspace manually, you might want to leverage [Nx plugins](https://nx.dev/concepts/nx-plugins?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) and their [code generation](https://nx.dev/features/generate-code?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) feature.
-
-To install a new plugin you can use the `nx add` command. Here's an example of adding the React plugin:
-```sh
-npx nx add @nx/react
+```bash
+curl -s http://localhost:8080/health
+curl -s http://localhost:8080/ping
 ```
 
-Use the plugin's generator to create new projects. For example, to create a new React app or library:
+Run the React web app (Vite dev server):
 
-```sh
-# Generate an app
-npx nx g @nx/react:app demo
-
-# Generate a library
-npx nx g @nx/react:lib some-lib
+```bash
+pnpm nx run web:dev
 ```
 
-You can use `npx nx list` to get a list of installed plugins. Then, run `npx nx list <plugin-name>` to learn about more specific capabilities of a particular plugin. Alternatively, [install Nx Console](https://nx.dev/getting-started/editor-setup?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) to browse plugins and generators in your IDE.
+## Workspace layout
 
-[Learn more about Nx plugins &raquo;](https://nx.dev/concepts/nx-plugins?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) | [Browse the plugin registry &raquo;](https://nx.dev/plugin-registry?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
+| Project                                   | Type         | Description                                               |
+| ----------------------------------------- | ------------ | --------------------------------------------------------- |
+| [`web`](apps/web/README.md)               | React (Vite) | Front-end for browsing catalog data                       |
+| [`api`](apps/api/README.md)               | Go           | Public HTTP API over DocumentDB                           |
+| [`discovery`](apps/discovery/README.md)   | Go           | Provider discovery jobs and Firecrawl-assisted extraction |
+| [`worker`](apps/worker/README.md)         | Go           | Background processing (interval worker)                   |
+| [`webhook`](apps/webhook/README.md)       | Go           | Inbound webhook HTTP service                              |
+| [`documentdb`](libs/documentdb/README.md) | Go library   | MongoDB client, JSON migrations, catalog seed             |
 
-## Set up CI!
+Database details: [migrations](libs/documentdb/migrations/README.md) · [seed](libs/documentdb/seed/README.md) · [provider fixtures](libs/documentdb/seed/fixtures/providers/README.md)
 
-### Step 1
+## Common Nx tasks
 
-To connect to Nx Cloud, run the following command:
+Use `pnpm nx` so the workspace package manager resolves the CLI (see `AGENTS.md`).
 
-```sh
-npx nx connect
+```bash
+pnpm nx show projects              # list projects
+pnpm nx graph                      # dependency graph
+pnpm nx run <project>:<target>     # e.g. api:build, web:test
+pnpm nx run-many -t build          # build all configured targets
 ```
 
-Connecting to Nx Cloud ensures a [fast and scalable CI](https://nx.dev/ci/intro/why-nx-cloud?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) pipeline. It includes features such as:
+Go apps share modules via `go.work` (`api`, `discovery`, `webhook`, `worker`, `libs/documentdb`).
 
-- [Remote caching](https://nx.dev/ci/features/remote-cache?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-- [Task distribution across multiple machines](https://nx.dev/ci/features/distribute-task-execution?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-- [Automated e2e test splitting](https://nx.dev/ci/features/split-e2e-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-- [Task flakiness detection and rerunning](https://nx.dev/ci/features/flaky-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
+## Environment
 
-### Step 2
+Copy [`.env.example`](.env.example) to `.env`. Apps and `documentdb` tools read `MONGODB_*` from the environment (and optionally `.env` in the repo root). `FIRECRAWL_API_KEY` is required only for Firecrawl-based discovery flows.
 
-Use the following command to configure a CI workflow for your workspace:
+## Agent skills
 
-```sh
-npx nx g ci-workflow
-```
-
-[Learn more about Nx on CI](https://nx.dev/ci/intro/ci-with-nx#ready-get-started-with-your-provider?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-## Install Nx Console
-
-Nx Console is an editor extension that enriches your developer experience. It lets you run tasks, generate code, and improves code autocompletion in your IDE. It is available for VSCode and IntelliJ.
-
-[Install Nx Console &raquo;](https://nx.dev/getting-started/editor-setup?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-## Useful links
-
-Learn more:
-
-- [Learn about Nx on CI](https://nx.dev/ci/intro/ci-with-nx?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-- [Releasing Packages with Nx release](https://nx.dev/features/manage-releases?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-- [What are Nx plugins?](https://nx.dev/concepts/nx-plugins?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-And join the Nx community:
-- [Discord](https://go.nx.dev/community)
-- [Follow us on X](https://twitter.com/nxdevtools) or [LinkedIn](https://www.linkedin.com/company/nrwl)
-- [Our Youtube channel](https://www.youtube.com/@nxdevtools)
-- [Our blog](https://nx.dev/blog?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
+Cursor agent skills for this repo live under [`.agents/skills/`](.agents/skills/). They document Nx workflows, UI patterns, and contribution conventions — not runtime dependencies of the apps.

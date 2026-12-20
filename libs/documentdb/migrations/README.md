@@ -1,6 +1,6 @@
 # Migrations
 
-[golang-migrate](https://github.com/golang-migrate/migrate) JSON files (`{version}_{name}.up.json` / `.down.json`). Applied version is stored in `schema_migrations`.
+Part of [`libs/documentdb`](../README.md). [golang-migrate](https://github.com/golang-migrate/migrate) JSON files (`{version}_{name}.up.json` / `.down.json`). Applied version is stored in `schema_migrations`.
 
 Load `MONGODB_*` from `.env` (same as apps), then from the repo root:
 
