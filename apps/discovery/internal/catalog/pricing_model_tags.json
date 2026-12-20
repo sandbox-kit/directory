@@ -67,6 +67,10 @@
       "summary": "Annual or monthly minimum spend commitment"
     },
     {
+      "id": "seat_based",
+      "summary": "Primary pricing tied to seats or users"
+    },
+    {
       "id": "unclassified_pricing",
       "summary": "Pricing model not covered by other catalog tags"
     }

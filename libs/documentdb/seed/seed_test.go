@@ -18,8 +18,8 @@ func TestValidateProviderFixtures(t *testing.T) {
 	if err := seed.ValidateProviders(providers, cat); err != nil {
 		t.Fatal(err)
 	}
-	if len(providers) != 10 {
-		t.Fatalf("expected 10 sandbox provider fixtures, got %d", len(providers))
+	if len(providers) != 13 {
+		t.Fatalf("expected 13 service graphs from 10 provider fixture files, got %d", len(providers))
 	}
 }
 

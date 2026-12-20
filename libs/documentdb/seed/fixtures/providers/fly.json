@@ -13,60 +13,64 @@
       "round": "SERIES_C"
     }
   },
-  "service": {
-    "name": "Fly Machines",
-    "slug": "machines",
-    "description": "Firecracker microVMs billed by resource use and egress.",
-    "categories": [
-      "linux",
-      "custom"
-    ],
-    "docs_url": "https://fly.io/docs/machines/"
-  },
-  "price_sheet": {
-    "currency": "USD",
-    "summary": "Usage-based Machines with egress priced per GB.",
-    "billing_model_slugs": [
-      "usage_only",
-      "egress_meter",
-      "per_second_runtime"
-    ],
-    "charge_basis": "reserved_size",
-    "billing_cycle": "monthly_in_arrears",
-    "lifecycle": {
-      "session_style": "scale_to_zero",
-      "compute_while_idle": "no",
-      "compute_while_paused": "no"
+  "services": [
+    {
+      "service": {
+        "name": "Fly Machines",
+        "slug": "machines",
+        "description": "Firecracker microVMs billed by resource use and egress.",
+        "categories": [
+          "linux",
+          "custom"
+        ],
+        "docs_url": "https://fly.io/docs/machines/"
+      },
+      "price_sheet": {
+        "currency": "USD",
+        "summary": "Usage-based Machines with egress priced per GB.",
+        "billing_model_slugs": [
+          "usage_only",
+          "egress_meter",
+          "per_second_runtime"
+        ],
+        "charge_basis": "reserved_size",
+        "billing_cycle": "monthly_in_arrears",
+        "lifecycle": {
+          "session_style": "scale_to_zero",
+          "compute_while_idle": "no",
+          "compute_while_paused": "no"
+        }
+      },
+      "tiers": [
+        {
+          "tier_slug": "payg",
+          "name": "Pay as you go",
+          "sort_order": 0,
+          "fee_display": "$0",
+          "fee_period": "none",
+          "is_contact_sales": false,
+          "allowances": []
+        }
+      ],
+      "meter_prices": [
+        {
+          "billing_meter_slug": "vcpu_second",
+          "price_display": "$0.00000075",
+          "unit": "per_vcpu_second"
+        },
+        {
+          "billing_meter_slug": "gib_second",
+          "price_display": "$0.00000015",
+          "unit": "per_gib_second"
+        },
+        {
+          "billing_meter_slug": "egress_gb",
+          "price_display": "$0.02",
+          "unit": "per_gb",
+          "notes": "North America egress illustrative"
+        }
+      ],
+      "isolation_tag_id": "firecracker_kvm_microvm"
     }
-  },
-  "tiers": [
-    {
-      "tier_slug": "payg",
-      "name": "Pay as you go",
-      "sort_order": 0,
-      "fee_display": "$0",
-      "fee_period": "none",
-      "is_contact_sales": false,
-      "allowances": []
-    }
-  ],
-  "meter_prices": [
-    {
-      "billing_meter_slug": "vcpu_second",
-      "price_display": "$0.00000075",
-      "unit": "per_vcpu_second"
-    },
-    {
-      "billing_meter_slug": "gib_second",
-      "price_display": "$0.00000015",
-      "unit": "per_gib_second"
-    },
-    {
-      "billing_meter_slug": "egress_gb",
-      "price_display": "$0.02",
-      "unit": "per_gb",
-      "notes": "North America egress illustrative"
-    }
-  ],
-  "isolation_tag_id": "firecracker_kvm_microvm"
+  ]
 }

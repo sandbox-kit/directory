@@ -13,91 +13,95 @@
       "round": "SEED"
     }
   },
-  "service": {
-    "name": "Browserbase Sessions",
-    "slug": "browser-sessions",
-    "description": "Managed browser sessions with stealth, proxies, and observability.",
-    "categories": [
-      "browser",
-      "computer_use"
-    ],
-    "docs_url": "https://docs.browserbase.com/"
-  },
-  "price_sheet": {
-    "currency": "USD",
-    "summary": "Subscription tiers plus metered browser hours and API usage.",
-    "billing_model_slugs": [
-      "subscription_plus_usage",
-      "api_call_meter"
-    ],
-    "charge_basis": "actual_use",
-    "billing_cycle": "monthly_in_advance",
-    "lifecycle": {
-      "session_style": "per_session",
-      "compute_while_idle": "no",
-      "compute_while_paused": "yes"
-    }
-  },
-  "tiers": [
+  "services": [
     {
-      "tier_slug": "developer",
-      "name": "Developer",
-      "sort_order": 0,
-      "fee_display": "$0",
-      "fee_period": "month",
-      "is_contact_sales": false,
-      "allowances": [
-        {
-          "kind": "api_rate",
-          "quantity_display": "Limited free tier",
-          "resets": "monthly"
+      "service": {
+        "name": "Browserbase Sessions",
+        "slug": "browser-sessions",
+        "description": "Managed browser sessions with stealth, proxies, and observability.",
+        "categories": [
+          "browser",
+          "computer_use"
+        ],
+        "docs_url": "https://docs.browserbase.com/"
+      },
+      "price_sheet": {
+        "currency": "USD",
+        "summary": "Subscription tiers plus metered browser hours and API usage.",
+        "billing_model_slugs": [
+          "subscription_plus_usage",
+          "api_call_meter"
+        ],
+        "charge_basis": "actual_use",
+        "billing_cycle": "monthly_in_advance",
+        "lifecycle": {
+          "session_style": "per_session",
+          "compute_while_idle": "no",
+          "compute_while_paused": "yes"
         }
-      ]
-    },
-    {
-      "tier_slug": "startup",
-      "name": "Startup",
-      "sort_order": 1,
-      "fee_display": "$99",
-      "fee_period": "month",
-      "is_contact_sales": false,
-      "allowances": [
+      },
+      "tiers": [
         {
-          "billing_meter_slug": "browser_hour",
-          "kind": "resource_cap",
-          "quantity_display": "Included browser hours (plan-dependent)",
-          "resets": "monthly"
+          "tier_slug": "developer",
+          "name": "Developer",
+          "sort_order": 0,
+          "fee_display": "$0",
+          "fee_period": "month",
+          "is_contact_sales": false,
+          "allowances": [
+            {
+              "kind": "api_rate",
+              "quantity_display": "Limited free tier",
+              "resets": "monthly"
+            }
+          ]
         },
         {
-          "billing_meter_slug": "concurrent_sandbox",
-          "kind": "concurrency",
-          "quantity_display": "Higher concurrent sessions",
-          "resets": "monthly"
+          "tier_slug": "startup",
+          "name": "Startup",
+          "sort_order": 1,
+          "fee_display": "$99",
+          "fee_period": "month",
+          "is_contact_sales": false,
+          "allowances": [
+            {
+              "billing_meter_slug": "browser_hour",
+              "kind": "resource_cap",
+              "quantity_display": "Included browser hours (plan-dependent)",
+              "resets": "monthly"
+            },
+            {
+              "billing_meter_slug": "concurrent_sandbox",
+              "kind": "concurrency",
+              "quantity_display": "Higher concurrent sessions",
+              "resets": "monthly"
+            }
+          ]
+        },
+        {
+          "tier_slug": "enterprise",
+          "name": "Enterprise",
+          "sort_order": 2,
+          "fee_display": "Custom",
+          "fee_period": "custom",
+          "is_contact_sales": true,
+          "allowances": []
         }
-      ]
-    },
-    {
-      "tier_slug": "enterprise",
-      "name": "Enterprise",
-      "sort_order": 2,
-      "fee_display": "Custom",
-      "fee_period": "custom",
-      "is_contact_sales": true,
-      "allowances": []
+      ],
+      "meter_prices": [
+        {
+          "billing_meter_slug": "browser_hour",
+          "price_display": "$0.12",
+          "unit": "per_browser_hour",
+          "notes": "Illustrative overage rate"
+        },
+        {
+          "billing_meter_slug": "api_call",
+          "price_display": "$0.002",
+          "unit": "per_1000_calls"
+        }
+      ],
+      "isolation_tag_id": "firecracker_kvm_microvm"
     }
-  ],
-  "meter_prices": [
-    {
-      "billing_meter_slug": "browser_hour",
-      "price_display": "$0.12",
-      "unit": "per_browser_hour",
-      "notes": "Illustrative overage rate"
-    },
-    {
-      "billing_meter_slug": "api_call",
-      "price_display": "$0.002",
-      "unit": "per_1000_calls"
-    }
-  ],
-  "isolation_tag_id": "firecracker_kvm_microvm"
+  ]
 }

@@ -2,8 +2,12 @@ package seed
 
 import (
 	"context"
+	"errors"
 	"fmt"
 	"log"
+
+	"libs/documentdb"
+	"libs/documentdb/migrator"
 
 	"go.mongodb.org/mongo-driver/bson"
 	"go.mongodb.org/mongo-driver/mongo"
@@ -27,30 +31,47 @@ func seedCollectionNames() []string {
 	}
 }
 
-// Up inserts the full catalog and all provider fixtures on empty collections (run after migrate-up).
-func Up(ctx context.Context, db *mongo.Database, opts Options) error {
+func loadValidatedFixtures() (CatalogSeeds, []Provider, error) {
 	cat, err := LoadCatalogSeeds()
 	if err != nil {
-		return err
+		return CatalogSeeds{}, nil, err
 	}
 	providers, err := LoadProviders()
 	if err != nil {
-		return err
+		return CatalogSeeds{}, nil, err
 	}
 	if err := ValidateProviders(providers, cat); err != nil {
+		return CatalogSeeds{}, nil, err
+	}
+	return cat, providers, nil
+}
+
+// Up validates fixtures, applies pending migrations, then inserts catalog and providers.
+func Up(ctx context.Context, client *documentdb.Client, opts Options) error {
+	cat, providers, err := loadValidatedFixtures()
+	if err != nil {
 		return err
 	}
 
 	if opts.DryRun {
 		log.Printf(
-			"seed dry-run: would insert catalog (%d isolations, %d meters, %d models) and %d sandbox provider(s)",
+			"seed dry-run: would migrate up, then insert catalog (%d isolations, %d meters, %d models) and %d service graph(s)",
 			len(cat.Isolations), len(cat.Meters), len(cat.Models), len(providers),
 		)
 		return nil
 	}
 
-	if err := ensureCollectionsEmpty(ctx, db); err != nil {
-		return err
+	if client == nil {
+		return errors.New("seed: client is nil")
+	}
+	db := client.DB()
+	if db == nil {
+		return errors.New("documentdb: database not configured (set MONGODB_DATABASE)")
+	}
+
+	log.Printf("seed up: applying pending migrations")
+	if err := migrator.ApplyPending(ctx, client); err != nil {
+		return fmt.Errorf("seed up: migrate: %w", err)
 	}
 
 	catIDs, err := insertCatalog(ctx, db, cat)
@@ -58,14 +79,12 @@ func Up(ctx context.Context, db *mongo.Database, opts Options) error {
 		return err
 	}
 
-	for _, p := range providers {
-		if err := insertProvider(ctx, db, p, catIDs); err != nil {
-			return fmt.Errorf("provider %s: %w", p.companySlug(), err)
-		}
+	if err := insertProviders(ctx, db, providers, catIDs); err != nil {
+		return err
 	}
 
 	log.Printf(
-		"seed up: catalog (%d isolations, %d meters, %d models) + %d provider(s)",
+		"seed up: catalog (%d isolations, %d meters, %d models) + %d service graph(s)",
 		len(cat.Isolations), len(cat.Meters), len(cat.Models), len(providers),
 	)
 	return nil
@@ -85,30 +104,10 @@ func Down(ctx context.Context, db *mongo.Database) error {
 
 // Validate loads fixtures and checks catalog references (no database).
 func Validate() error {
-	cat, err := LoadCatalogSeeds()
+	cat, providers, err := loadValidatedFixtures()
 	if err != nil {
-		return err
-	}
-	providers, err := LoadProviders()
-	if err != nil {
-		return err
-	}
-	if err := ValidateProviders(providers, cat); err != nil {
 		return err
 	}
 	log.Printf("seed validate ok: %d provider fixture(s), billing catalog v%d", len(providers), cat.Version)
-	return nil
-}
-
-func ensureCollectionsEmpty(ctx context.Context, db *mongo.Database) error {
-	for _, name := range seedCollectionNames() {
-		n, err := db.Collection(name).CountDocuments(ctx, bson.M{})
-		if err != nil {
-			return fmt.Errorf("seed: count %s: %w", name, err)
-		}
-		if n > 0 {
-			return fmt.Errorf("seed: %s already has %d document(s); run seed down first", name, n)
-		}
-	}
 	return nil
 }

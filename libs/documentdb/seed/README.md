@@ -1,28 +1,25 @@
 # DocumentDB seed
 
-Greenfield load after **`migrate-up`**: assert seeded collections are empty, insert the full billing **catalog**, then **10** sandbox provider graphs from embedded JSON.
+Greenfield load on an **empty database**: **`seed up`** runs **validate** → **migrate up** → billing **catalog** + **13** service graphs from **10** provider JSON files (`beam`, `modal`, and `northflank` use `services[]` for two runtimes each).
 
-## Flow
+## Commands
 
-| Step | Command |
-|------|---------|
-| Check fixtures | `pnpm nx run documentdb:seed-validate` |
-| Migrations | `pnpm nx run documentdb:migrate-up` |
-| Seed | `pnpm nx run documentdb:seed-up` |
-| Reset seed data | `pnpm nx run documentdb:seed-down` |
+| Step            | Command                                |
+| --------------- | -------------------------------------- |
+| Check fixtures  | `pnpm nx run documentdb:seed-validate` |
+| Migrate only    | `pnpm nx run documentdb:migrate-up`    |
+| Greenfield seed | `pnpm nx run documentdb:seed-up`       |
+| Clear seed data | `pnpm nx run documentdb:seed-down`     |
 
-Dry run (no DB writes): `go run ./cmd/seed up --dry-run`
+Dry run (no writes): `go run ./cmd/seed up --dry-run`
 
-## What `up` writes
+## Provider fixtures
 
-1. **Catalog** — all `isolations`, `billing_meters`, and `billing_models` from `../catalog`
-2. **Providers** — per `fixtures/providers/*.json` (see `fixtures/manifest.json`): company, service (`isolation_id`), price sheet, tiers, meter prices
-
-Each provider fixture must set `isolation_tag_id` (matches `isolations.slug`).
+One file per company in `fixtures/providers/` (see `fixtures/manifest.json`): `company` plus `services[]` (each entry is one service + pricing graph + `isolation_tag_id`).
 
 ## Package layout
 
-- `seed.go` — `Up`, `Down`, `Validate`
+- `seed.go` — `Up` (migrate + seed), `Down`, `Validate`
 - `catalog.go` — load and insert catalog rows
 - `fixtures.go` — embed manifest + provider JSON
 - `provider.go` — insert provider graph

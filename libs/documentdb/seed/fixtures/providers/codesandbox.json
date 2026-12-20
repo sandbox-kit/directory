@@ -13,73 +13,77 @@
       "round": "SERIES_B"
     }
   },
-  "service": {
-    "name": "CodeSandbox SDK",
-    "slug": "sdk",
-    "description": "Programmatic sandboxes for previews, agents, and CI.",
-    "categories": [
-      "dev_environment",
-      "app_preview"
-    ],
-    "docs_url": "https://codesandbox.io/docs/sdk"
-  },
-  "price_sheet": {
-    "currency": "USD",
-    "summary": "Seat and subscription model with per-session sandbox metering.",
-    "billing_model_slugs": [
-      "subscription_plus_usage",
-      "seat_based",
-      "api_call_meter"
-    ],
-    "charge_basis": "actual_use",
-    "billing_cycle": "monthly_in_advance",
-    "lifecycle": {
-      "session_style": "per_session",
-      "compute_while_idle": "no",
-      "compute_while_paused": "no"
-    }
-  },
-  "tiers": [
+  "services": [
     {
-      "tier_slug": "free",
-      "name": "Free",
-      "sort_order": 0,
-      "fee_display": "$0",
-      "fee_period": "month",
-      "is_contact_sales": false,
-      "allowances": [
+      "service": {
+        "name": "CodeSandbox SDK",
+        "slug": "sdk",
+        "description": "Programmatic sandboxes for previews, agents, and CI.",
+        "categories": [
+          "dev_environment",
+          "app_preview"
+        ],
+        "docs_url": "https://codesandbox.io/docs/sdk"
+      },
+      "price_sheet": {
+        "currency": "USD",
+        "summary": "Seat and subscription model with per-session sandbox metering.",
+        "billing_model_slugs": [
+          "subscription_plus_usage",
+          "seat_based",
+          "api_call_meter"
+        ],
+        "charge_basis": "actual_use",
+        "billing_cycle": "monthly_in_advance",
+        "lifecycle": {
+          "session_style": "per_session",
+          "compute_while_idle": "no",
+          "compute_while_paused": "no"
+        }
+      },
+      "tiers": [
+        {
+          "tier_slug": "free",
+          "name": "Free",
+          "sort_order": 0,
+          "fee_display": "$0",
+          "fee_period": "month",
+          "is_contact_sales": false,
+          "allowances": [
+            {
+              "billing_meter_slug": "sandbox_session",
+              "kind": "resource_cap",
+              "quantity_display": "Limited sandbox sessions",
+              "resets": "monthly"
+            }
+          ]
+        },
+        {
+          "tier_slug": "pro",
+          "name": "Pro",
+          "sort_order": 1,
+          "fee_display": "$15",
+          "fee_period": "month",
+          "is_contact_sales": false,
+          "allowances": [
+            {
+              "billing_meter_slug": "seat_month",
+              "kind": "other",
+              "quantity_display": "Per developer seat",
+              "resets": "monthly"
+            }
+          ]
+        }
+      ],
+      "meter_prices": [
         {
           "billing_meter_slug": "sandbox_session",
-          "kind": "resource_cap",
-          "quantity_display": "Limited sandbox sessions",
-          "resets": "monthly"
+          "price_display": "$0.05",
+          "unit": "per_session",
+          "notes": "Illustrative SDK session overage"
         }
-      ]
-    },
-    {
-      "tier_slug": "pro",
-      "name": "Pro",
-      "sort_order": 1,
-      "fee_display": "$15",
-      "fee_period": "month",
-      "is_contact_sales": false,
-      "allowances": [
-        {
-          "billing_meter_slug": "seat_month",
-          "kind": "other",
-          "quantity_display": "Per developer seat",
-          "resets": "monthly"
-        }
-      ]
+      ],
+      "isolation_tag_id": "firecracker_kvm_microvm"
     }
-  ],
-  "meter_prices": [
-    {
-      "billing_meter_slug": "sandbox_session",
-      "price_display": "$0.05",
-      "unit": "per_session",
-      "notes": "Illustrative SDK session overage"
-    }
-  ],
-  "isolation_tag_id": "firecracker_kvm_microvm"
+  ]
 }

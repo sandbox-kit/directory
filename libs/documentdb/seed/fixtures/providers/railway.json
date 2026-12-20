@@ -13,80 +13,84 @@
       "round": "SERIES_A"
     }
   },
-  "service": {
-    "name": "Railway Sandboxes",
-    "slug": "sandboxes",
-    "description": "Ephemeral environments and templates for agents and previews.",
-    "categories": [
-      "app_preview",
-      "dev_environment"
-    ],
-    "docs_url": "https://docs.railway.com/"
-  },
-  "price_sheet": {
-    "currency": "USD",
-    "summary": "Subscription includes monthly usage credits; overage on CPU/memory seconds.",
-    "billing_model_slugs": [
-      "subscription_plus_usage",
-      "included_credits"
-    ],
-    "charge_basis": "actual_use",
-    "billing_cycle": "monthly_in_advance",
-    "lifecycle": {
-      "session_style": "per_session",
-      "compute_while_idle": "no",
-      "compute_while_paused": "unknown"
-    },
-    "credits": {
-      "amount_display": "Monthly usage credit on paid plans",
-      "resets": "monthly",
-      "when_empty": "payg"
-    }
-  },
-  "tiers": [
+  "services": [
     {
-      "tier_slug": "hobby",
-      "name": "Hobby",
-      "sort_order": 0,
-      "fee_display": "$5",
-      "fee_period": "month",
-      "is_contact_sales": false,
-      "allowances": [
-        {
-          "kind": "included_credit",
-          "quantity_display": "$5 usage credit",
-          "resets": "monthly"
+      "service": {
+        "name": "Railway Sandboxes",
+        "slug": "sandboxes",
+        "description": "Ephemeral environments and templates for agents and previews.",
+        "categories": [
+          "app_preview",
+          "dev_environment"
+        ],
+        "docs_url": "https://docs.railway.com/"
+      },
+      "price_sheet": {
+        "currency": "USD",
+        "summary": "Subscription includes monthly usage credits; overage on CPU/memory seconds.",
+        "billing_model_slugs": [
+          "subscription_plus_usage",
+          "included_credits"
+        ],
+        "charge_basis": "actual_use",
+        "billing_cycle": "monthly_in_advance",
+        "lifecycle": {
+          "session_style": "per_session",
+          "compute_while_idle": "no",
+          "compute_while_paused": "unknown"
+        },
+        "credits": {
+          "amount_display": "Monthly usage credit on paid plans",
+          "resets": "monthly",
+          "when_empty": "payg"
         }
-      ]
-    },
-    {
-      "tier_slug": "pro",
-      "name": "Pro",
-      "sort_order": 1,
-      "fee_display": "$20",
-      "fee_period": "month",
-      "is_contact_sales": false,
-      "allowances": [
+      },
+      "tiers": [
         {
-          "kind": "included_credit",
-          "quantity_display": "$20 usage credit",
-          "resets": "monthly"
+          "tier_slug": "hobby",
+          "name": "Hobby",
+          "sort_order": 0,
+          "fee_display": "$5",
+          "fee_period": "month",
+          "is_contact_sales": false,
+          "allowances": [
+            {
+              "kind": "included_credit",
+              "quantity_display": "$5 usage credit",
+              "resets": "monthly"
+            }
+          ]
+        },
+        {
+          "tier_slug": "pro",
+          "name": "Pro",
+          "sort_order": 1,
+          "fee_display": "$20",
+          "fee_period": "month",
+          "is_contact_sales": false,
+          "allowances": [
+            {
+              "kind": "included_credit",
+              "quantity_display": "$20 usage credit",
+              "resets": "monthly"
+            }
+          ]
         }
-      ]
+      ],
+      "meter_prices": [
+        {
+          "billing_meter_slug": "vcpu_second",
+          "price_display": "Billed per vCPU-second",
+          "unit": "per_vcpu_second",
+          "notes": "Exact rate varies; display-only for schema verification"
+        },
+        {
+          "billing_meter_slug": "gib_second",
+          "price_display": "Billed per GiB-second",
+          "unit": "per_gib_second"
+        }
+      ],
+      "isolation_tag_id": "runc_linux_namespaces_cgroups"
     }
-  ],
-  "meter_prices": [
-    {
-      "billing_meter_slug": "vcpu_second",
-      "price_display": "Billed per vCPU-second",
-      "unit": "per_vcpu_second",
-      "notes": "Exact rate varies; display-only for schema verification"
-    },
-    {
-      "billing_meter_slug": "gib_second",
-      "price_display": "Billed per GiB-second",
-      "unit": "per_gib_second"
-    }
-  ],
-  "isolation_tag_id": "runc_linux_namespaces_cgroups"
+  ]
 }

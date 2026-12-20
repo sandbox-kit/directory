@@ -10,12 +10,26 @@ import (
 	"go.mongodb.org/mongo-driver/mongo"
 )
 
-func insertProvider(
-	ctx context.Context,
-	db *mongo.Database,
-	p Provider,
-	catIDs catalogIDs,
-) error {
+func insertProviders(ctx context.Context, db *mongo.Database, providers []Provider, catIDs catalogIDs) error {
+	seenCompany := make(map[string]struct{})
+	for _, p := range providers {
+		slug := p.companySlug()
+		if _, ok := seenCompany[slug]; !ok {
+			now := time.Now().UTC()
+			companyID := objectIDFromKey("company", slug)
+			if _, err := db.Collection("companies").InsertOne(ctx, companyDoc(p, companyID, now)); err != nil {
+				return fmt.Errorf("provider %s: insert company: %w", slug, err)
+			}
+			seenCompany[slug] = struct{}{}
+		}
+		if err := insertProvider(ctx, db, p, catIDs); err != nil {
+			return fmt.Errorf("provider %s service %s: %w", slug, p.Service.Slug, err)
+		}
+	}
+	return nil
+}
+
+func insertProvider(ctx context.Context, db *mongo.Database, p Provider, catIDs catalogIDs) error {
 	meterIDs := catIDs.meters
 	modelIDs := catIDs.models
 	isolationIDs := catIDs.isolations
@@ -24,11 +38,6 @@ func insertProvider(
 	companyID := objectIDFromKey("company", companySlug)
 	serviceID := objectIDFromKey("service", companySlug, p.Service.Slug)
 	sheetID := objectIDFromKey("price_sheet", companySlug, p.Service.Slug)
-
-	companies := db.Collection("companies")
-	if _, err := companies.InsertOne(ctx, companyDoc(p, companyID, now)); err != nil {
-		return fmt.Errorf("insert company: %w", err)
-	}
 
 	isoID, ok := isolationIDs[p.IsolationTagID]
 	if !ok {

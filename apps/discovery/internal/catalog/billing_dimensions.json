@@ -1,19 +1,79 @@
 {
   "version": 1,
   "dimensions": [
-    { "id": "vcpu_second", "summary": "vCPU-seconds while running" },
-    { "id": "core_second", "summary": "Physical or vendor core-seconds" },
-    { "id": "gib_second", "summary": "GiB-seconds of memory" },
-    { "id": "gib_hour", "summary": "GiB-hours of memory or storage" },
+    {
+      "id": "vcpu_second",
+      "summary": "vCPU-seconds while running"
+    },
+    {
+      "id": "core_second",
+      "summary": "Physical or vendor core-seconds"
+    },
+    {
+      "id": "gib_second",
+      "summary": "GiB-seconds of memory"
+    },
+    {
+      "id": "gib_hour",
+      "summary": "GiB-hours of memory or storage"
+    },
     { "id": "gpu_second", "summary": "GPU-seconds" },
     { "id": "gpu_hour", "summary": "GPU-hours" },
-    { "id": "sandbox_session", "summary": "Per sandbox session or invocation" },
-    { "id": "concurrent_sandbox", "summary": "Priced by concurrent sandbox slots" },
-    { "id": "api_call", "summary": "Per HTTP or RPC call" },
-    { "id": "egress_gb", "summary": "Outbound data transfer in GB" },
-    { "id": "persistent_disk_gib_hour", "summary": "Persistent disk stored per GiB-hour" },
-    { "id": "snapshot_gib_hour", "summary": "Snapshots stored per GiB-hour" },
-    { "id": "subscription_month", "summary": "Flat monthly plan fee" },
-    { "id": "unclassified_meter", "summary": "Vendor-specific meter not in catalog" }
+    {
+      "id": "sandbox_session",
+      "summary": "Per sandbox session or invocation"
+    },
+    {
+      "id": "browser_hour",
+      "summary": "Browser or browser-session hours"
+    },
+    {
+      "id": "build_minute",
+      "summary": "CI or image build minutes"
+    },
+    {
+      "id": "concurrent_sandbox",
+      "summary": "Concurrent sandbox slots"
+    },
+    {
+      "id": "concurrent_gpu",
+      "summary": "Concurrent GPU slots or concurrency limit"
+    },
+    {
+      "id": "api_call",
+      "summary": "Per HTTP or RPC call"
+    },
+    {
+      "id": "egress_gb",
+      "summary": "Outbound data transfer in GB"
+    },
+    {
+      "id": "ingress_gb",
+      "summary": "Inbound data transfer in GB"
+    },
+    {
+      "id": "persistent_disk_gib_hour",
+      "summary": "Persistent disk stored per GiB-hour"
+    },
+    {
+      "id": "snapshot_gib_hour",
+      "summary": "Snapshots stored per GiB-hour"
+    },
+    {
+      "id": "volume_gib_month",
+      "summary": "Volume storage per GiB-month"
+    },
+    {
+      "id": "seat_month",
+      "summary": "Per-seat monthly fee"
+    },
+    {
+      "id": "subscription_month",
+      "summary": "Flat monthly plan fee"
+    },
+    {
+      "id": "unclassified_meter",
+      "summary": "Vendor-specific meter not in catalog"
+    }
   ]
 }

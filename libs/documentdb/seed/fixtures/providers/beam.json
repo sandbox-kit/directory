@@ -13,67 +13,122 @@
       "round": "SEED"
     }
   },
-  "service": {
-    "name": "Beam Sandboxes",
-    "slug": "sandboxes",
-    "description": "GPU-backed sandboxes and serverless functions.",
-    "categories": [
-      "gpu",
-      "coding_agent"
-    ],
-    "docs_url": "https://docs.beam.cloud/"
-  },
-  "price_sheet": {
-    "currency": "USD",
-    "summary": "GPU-second metering with free starter credits.",
-    "billing_model_slugs": [
-      "usage_only",
-      "gpu_surcharge",
-      "included_credits"
-    ],
-    "charge_basis": "actual_use",
-    "billing_cycle": "monthly_in_arrears",
-    "lifecycle": {
-      "session_style": "scale_to_zero",
-      "compute_while_idle": "no",
-      "compute_while_paused": "no"
-    },
-    "credits": {
-      "amount_display": "Starter GPU credits",
-      "resets": "monthly",
-      "when_empty": "block"
-    }
-  },
-  "tiers": [
+  "services": [
     {
-      "tier_slug": "starter",
-      "name": "Starter",
-      "sort_order": 0,
-      "fee_display": "$0",
-      "fee_period": "none",
-      "is_contact_sales": false,
-      "allowances": [
-        {
-          "billing_meter_slug": "concurrent_gpu",
-          "kind": "gpu_concurrency",
-          "quantity_display": "Limited concurrent GPUs",
-          "is_hard_limit": true
+      "service": {
+        "name": "Beam Sandboxes",
+        "slug": "sandboxes",
+        "description": "Default gVisor/runc sandboxes and serverless functions.",
+        "categories": ["gpu", "coding_agent"],
+        "docs_url": "https://docs.beam.cloud/"
+      },
+      "price_sheet": {
+        "currency": "USD",
+        "summary": "GPU-second metering with free starter credits.",
+        "billing_model_slugs": ["usage_only", "gpu_surcharge", "included_credits"],
+        "charge_basis": "actual_use",
+        "billing_cycle": "monthly_in_arrears",
+        "lifecycle": {
+          "session_style": "scale_to_zero",
+          "compute_while_idle": "no",
+          "compute_while_paused": "no"
+        },
+        "credits": {
+          "amount_display": "Starter GPU credits",
+          "resets": "monthly",
+          "when_empty": "block"
         }
-      ]
-    }
-  ],
-  "meter_prices": [
-    {
-      "billing_meter_slug": "gpu_second",
-      "variant": "a10g",
-      "price_display": "$0.00028",
-      "unit": "per_gpu_second"
+      },
+      "tiers": [
+        {
+          "tier_slug": "starter",
+          "name": "Starter",
+          "sort_order": 0,
+          "fee_display": "$0",
+          "fee_period": "none",
+          "is_contact_sales": false,
+          "allowances": [
+            {
+              "billing_meter_slug": "concurrent_gpu",
+              "kind": "gpu_concurrency",
+              "quantity_display": "Limited concurrent GPUs",
+              "is_hard_limit": true
+            }
+          ]
+        }
+      ],
+      "meter_prices": [
+        {
+          "billing_meter_slug": "gpu_second",
+          "variant": "a10g",
+          "price_display": "$0.00028",
+          "unit": "per_gpu_second"
+        },
+        {
+          "billing_meter_slug": "vcpu_second",
+          "price_display": "$0.00001",
+          "unit": "per_vcpu_second"
+        }
+      ],
+      "isolation_tag_id": "gvisor_sentry_userspace_kernel"
     },
     {
-      "billing_meter_slug": "vcpu_second",
-      "price_display": "$0.00001",
-      "unit": "per_vcpu_second"
+      "service": {
+        "name": "Beam Sandboxes (VM mode)",
+        "slug": "sandboxes-microvm",
+        "description": "Optional Firecracker microVM isolation when use_vm is enabled.",
+        "categories": ["gpu", "coding_agent"],
+        "docs_url": "https://docs.beam.cloud/"
+      },
+      "price_sheet": {
+        "currency": "USD",
+        "summary": "Same GPU and vCPU metering as default sandboxes; stronger VM isolation opt-in.",
+        "billing_model_slugs": ["usage_only", "gpu_surcharge", "included_credits"],
+        "charge_basis": "actual_use",
+        "billing_cycle": "monthly_in_arrears",
+        "lifecycle": {
+          "session_style": "scale_to_zero",
+          "compute_while_idle": "no",
+          "compute_while_paused": "no"
+        },
+        "credits": {
+          "amount_display": "Starter GPU credits",
+          "resets": "monthly",
+          "when_empty": "block"
+        }
+      },
+      "tiers": [
+        {
+          "tier_slug": "starter",
+          "name": "Starter",
+          "sort_order": 0,
+          "fee_display": "$0",
+          "fee_period": "none",
+          "is_contact_sales": false,
+          "allowances": [
+            {
+              "billing_meter_slug": "concurrent_gpu",
+              "kind": "gpu_concurrency",
+              "quantity_display": "Limited concurrent GPUs",
+              "is_hard_limit": true
+            }
+          ]
+        }
+      ],
+      "meter_prices": [
+        {
+          "billing_meter_slug": "gpu_second",
+          "variant": "a10g",
+          "price_display": "$0.00028",
+          "unit": "per_gpu_second"
+        },
+        {
+          "billing_meter_slug": "vcpu_second",
+          "price_display": "$0.00001",
+          "unit": "per_vcpu_second"
+        }
+      ],
+      "isolation_tag_id": "firecracker_kvm_microvm"
     }
-  ],
-  "isolation_tag_id": "firecracker_kvm_microvm"
+  ]
 }

@@ -1,34 +1,56 @@
 package seed
 
-// Provider is one company → service → pricing graph loaded from fixtures/providers/*.json.
+// CompanyFixture is the companies collection payload in provider JSON.
+type CompanyFixture struct {
+	Name        string `json:"name"`
+	Slug        string `json:"slug"`
+	Description string `json:"description"`
+	LogoURL     string `json:"logo_url"`
+	WebsiteURL  string `json:"website_url"`
+	DocsURL     string `json:"docs_url"`
+	Status      string `json:"status"`
+	Funding     struct {
+		IsBootstrapped bool   `json:"is_bootstrapped"`
+		FundingNotes   string `json:"funding_notes,omitempty"`
+		Round          string `json:"round"`
+	} `json:"funding"`
+}
+
+// ServiceFixture is the services collection payload in provider JSON.
+type ServiceFixture struct {
+	Name        string   `json:"name"`
+	Slug        string   `json:"slug"`
+	Description string   `json:"description"`
+	Categories  []string `json:"categories"`
+	DocsURL     string   `json:"docs_url"`
+}
+
+// Provider is one company → service → pricing graph (one row per service after LoadProviders).
 type Provider struct {
 	CompanySlug string `json:"company_slug"`
-	Company     struct {
-		Name        string `json:"name"`
-		Slug        string `json:"slug"`
-		Description string `json:"description"`
-		LogoURL     string `json:"logo_url"`
-		WebsiteURL  string `json:"website_url"`
-		DocsURL     string `json:"docs_url"`
-		Status      string `json:"status"`
-		Funding     struct {
-			IsBootstrapped bool   `json:"is_bootstrapped"`
-			FundingNotes   string `json:"funding_notes,omitempty"`
-			Round          string `json:"round"`
-		} `json:"funding"`
-	} `json:"company"`
-	Service struct {
-		Name        string   `json:"name"`
-		Slug        string   `json:"slug"`
-		Description string   `json:"description"`
-		Categories  []string `json:"categories"`
-		DocsURL     string   `json:"docs_url"`
-	} `json:"service"`
-	PriceSheet PriceSheetFixture `json:"price_sheet"`
-	Tiers      []TierFixture     `json:"tiers"`
+	Company     CompanyFixture `json:"company"`
+	Service     ServiceFixture `json:"service"`
+	PriceSheet  PriceSheetFixture `json:"price_sheet"`
+	Tiers       []TierFixture     `json:"tiers"`
 	MeterPrices []MeterPriceFixture `json:"meter_prices"`
 	// IsolationTagID is isolation_tags.json id (isolations.slug). Required when using provider fixtures.
 	IsolationTagID string `json:"isolation_tag_id"`
+}
+
+// providerFile is the on-disk shape: one company and one or more service graphs.
+type providerFile struct {
+	CompanySlug string           `json:"company_slug"`
+	Company     CompanyFixture   `json:"company"`
+	Services    []servicePricing `json:"services"`
+}
+
+// servicePricing is one entry in provider JSON services[].
+type servicePricing struct {
+	Service        ServiceFixture      `json:"service"`
+	PriceSheet     PriceSheetFixture   `json:"price_sheet"`
+	Tiers          []TierFixture       `json:"tiers"`
+	MeterPrices    []MeterPriceFixture `json:"meter_prices"`
+	IsolationTagID string              `json:"isolation_tag_id"`
 }
 
 // PriceSheetFixture is the active service_price_sheets payload (slug refs before insert).

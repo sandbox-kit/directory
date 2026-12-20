@@ -40,14 +40,31 @@ func LoadProviders() ([]Provider, error) {
 		if err != nil {
 			return nil, fmt.Errorf("%s: %w", path, err)
 		}
-		var p Provider
-		if err := json.Unmarshal(raw, &p); err != nil {
+		var file providerFile
+		if err := json.Unmarshal(raw, &file); err != nil {
 			return nil, fmt.Errorf("%s: %w", path, err)
 		}
-		if p.companySlug() == "" {
+		if len(file.Services) == 0 {
+			return nil, fmt.Errorf("%s: services array is required", path)
+		}
+		slug := file.CompanySlug
+		if slug == "" {
+			slug = file.Company.Slug
+		}
+		if slug == "" {
 			return nil, fmt.Errorf("%s: company_slug required", path)
 		}
-		out = append(out, p)
+		for _, s := range file.Services {
+			out = append(out, Provider{
+				CompanySlug:    slug,
+				Company:        file.Company,
+				Service:        s.Service,
+				PriceSheet:     s.PriceSheet,
+				Tiers:          s.Tiers,
+				MeterPrices:    s.MeterPrices,
+				IsolationTagID: s.IsolationTagID,
+			})
+		}
 	}
 	return out, nil
 }
