@@ -10,7 +10,7 @@ export function LogoMark({ className = '', title }: LogoMarkProps) {
       viewBox="0 0 32 32"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      className={`block shrink-0 overflow-hidden rounded-[0.45rem] ${className || 'size-7'}`}
+      className={`block shrink-0 overflow-hidden rounded-2xl ${className || 'size-7'}`}
       aria-hidden={title ? undefined : true}
       role={title ? 'img' : undefined}
     >
