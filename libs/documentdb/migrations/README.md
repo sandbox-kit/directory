@@ -17,7 +17,7 @@ pnpm nx run documentdb:migrate-create -- <name>
 
 `slug` is a **`$jsonSchema` enum** aligned with `id` in `../catalog/billing_meters.json` and `../catalog/billing_models.json`. There is **no unique index on `slug`**; pricing references use **`_id`**. When you add a catalog id, update the JSON **and** the enum in `000004` / `000005`, then re-apply migrations (or `collMod` in a follow-up migration if you cannot recreate collections).
 
-**`000002` isolations** — fixed catalog; `slug` is an enum of **`isolation_tags.id`** from `../catalog/isolation_tags.json` (keep in sync with `apps/discovery/internal/catalog/isolation_tags.json`). Unique index on `slug`. Seed inserts one row per tag on first `seed up` (see `../seed/catalog.go`).
+**`000002` isolations** — fixed catalog; `slug` is an enum of **`isolation_tags.id`** from `../catalog/isolation_tags.json`. Unique index on `slug`. Seed inserts one row per tag on first `seed up` (see `../seed/catalog.go`).
 
 **`000003` services** — each service requires **`isolation_id`** pointing at `isolations._id`. Many services may share the same isolation; use multiple service documents (not multiple isolation rows) when one vendor ships several stacks.
 

@@ -8,7 +8,7 @@ Consumed by Go apps (`api`, `worker`, and others) through `go.work`.
 
 - **Connection** — `NewClient` loads `MONGODB_*` from the environment (see repo [`.env.example`](../../.env.example)).
 - **Migrations** — [golang-migrate](https://github.com/golang-migrate/migrate) JSON files for collections, validators, and indexes.
-- **Catalog** — `catalog/*.json` for billing meters/models and isolation tags (kept in sync with discovery catalog where noted).
+- **Catalog** — `catalog/*.json` for billing meters/models and isolation tags.
 - **Seed** — Load catalog plus sandbox provider fixtures into an empty database.
 
 ## Commands (from repo root)

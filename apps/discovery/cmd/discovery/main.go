@@ -1,31 +1,37 @@
 package main
 
 import (
-	"context"
 	"log"
-	"os"
-	"os/signal"
-	"syscall"
+	"net/http"
 	"time"
 
 	"apps/discovery/internal/config"
-	"apps/discovery/internal/discovery"
+	"apps/discovery/internal/firecrawl"
+	"apps/discovery/internal/server"
 )
 
 func main() {
 	cfg, err := config.Load()
 	if err != nil {
-		log.Fatal(err)
-	}
-	if !cfg.HasFirecrawlAPIKey() {
-		log.Println("FIRECRAWL_API_KEY not set")
+		log.Fatalf("config: %v", err)
 	}
 
-	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
-	defer stop()
+	client, err := firecrawl.NewClient(cfg)
+	if err != nil {
+		log.Fatalf("firecrawl: %v", err)
+	}
+	if cfg.FirecrawlAPIKey == nil || *cfg.FirecrawlAPIKey == "" {
+		log.Print("FIRECRAWL_API_KEY unset; firecrawl client disabled")
+	}
 
-	d := discovery.New(24 * time.Hour)
-	if err := d.Run(ctx); err != nil && err != context.Canceled {
+	srv := &http.Server{
+		Addr:              *cfg.ListenAddr,
+		Handler:           server.Handler(client),
+		ReadHeaderTimeout: 5 * time.Second,
+	}
+
+	log.Printf("discovery listening on %s", *cfg.ListenAddr)
+	if err := srv.ListenAndServe(); err != nil {
 		log.Fatal(err)
 	}
 }
