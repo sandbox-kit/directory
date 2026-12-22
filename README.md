@@ -68,7 +68,7 @@ The repo is an [Nx](https://nx.dev) monorepo. Go apps share modules through `go.
 | ----------------------------------------- | ------------ | ------------------------------------------------------------------ |
 | [`web`](apps/web/README.md)               | React (Vite) | Comparison UI for catalog data                                     |
 | [`api`](apps/api/README.md)               | Go           | Public HTTP API over DocumentDB                                    |
-| [`discovery`](apps/discovery/README.md)   | Go           | Provider discovery and Firecrawl-assisted extraction               |
+| [`discovery`](apps/discovery/README.md)   | Go           | Health HTTP + Firecrawl client/prompt (no public agent routes yet) |
 | [`worker`](apps/worker/README.md)         | Go           | Background processing (catalog maintenance, ingestion follow-ups)  |
 | [`webhook`](apps/webhook/README.md)       | Go           | Inbound webhook HTTP service                                       |
 | [`documentdb`](libs/documentdb/README.md) | Go library   | MongoDB client, JSON migrations, billing catalog, and seed tooling |
@@ -88,7 +88,7 @@ pnpm nx run-many -t build          # build all configured targets
 
 ## Environment
 
-Copy [`.env.example`](.env.example) to `.env`. Apps and `documentdb` tools read `MONGODB_*` from the environment (and optionally `.env` in the repo root). Set `FIRECRAWL_API_KEY` only when you run Firecrawl-based discovery flows.
+Copy [`.env.example`](.env.example) to `.env`. Apps and `documentdb` tools read `MONGODB_*` from the environment (and optionally `.env` in the repo root). Set `FIRECRAWL_API_KEY` when you use the discovery Firecrawl client.
 
 ## Agent skills
 
