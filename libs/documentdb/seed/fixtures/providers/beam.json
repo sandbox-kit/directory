@@ -5,8 +5,8 @@
     "slug": "beam",
     "description": "Serverless GPU and sandbox runtime for AI workloads.",
     "logo_url": "https://beam.cloud/favicon.ico",
-    "website_url": "https://beam.cloud/",
-    "docs_url": "https://docs.beam.cloud/",
+    "website_url": "https://beam.cloud",
+    "docs_url": "https://docs.beam.cloud",
     "pricing_urls": [
       "https://www.beam.cloud/pricing",
       "https://docs.beam.cloud/v2/resources/pricing-and-billing"
@@ -24,7 +24,7 @@
         "slug": "sandboxes",
         "description": "Default gVisor/runc sandboxes and serverless functions.",
         "categories": ["gpu", "coding_agent"],
-        "docs_url": "https://docs.beam.cloud/"
+        "docs_url": "https://docs.beam.cloud"
       },
       "price_sheet": {
         "currency": "USD",
@@ -82,7 +82,7 @@
         "slug": "sandboxes-microvm",
         "description": "Optional Firecracker microVM isolation when use_vm is enabled.",
         "categories": ["gpu", "coding_agent"],
-        "docs_url": "https://docs.beam.cloud/"
+        "docs_url": "https://docs.beam.cloud"
       },
       "price_sheet": {
         "currency": "USD",

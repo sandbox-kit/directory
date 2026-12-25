@@ -5,7 +5,7 @@
     "slug": "modal",
     "description": "Serverless compute for AI/ML with gVisor-isolated Sandboxes.",
     "logo_url": "https://modal.com/favicon.ico",
-    "website_url": "https://modal.com/",
+    "website_url": "https://modal.com",
     "docs_url": "https://modal.com/docs/guide/sandboxes",
     "pricing_urls": [
       "https://modal.com/pricing",

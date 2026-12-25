@@ -49,7 +49,7 @@
           },
           "docs_url": {
             "bsonType": "string",
-            "pattern": "^https?://[^\\s]+$"
+            "pattern": "^https?://[^\\s]*[^\\s/]$"
           },
           "created_at": { "bsonType": "date" },
           "updated_at": { "bsonType": "date" }
