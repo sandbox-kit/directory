@@ -1,9 +1,6 @@
 package config
 
-import (
-	"os"
-	"strconv"
-)
+import "os"
 
 func getEnvOrDefault(key string, defaultValue *string) *string {
 	v := os.Getenv(key)
@@ -12,16 +9,4 @@ func getEnvOrDefault(key string, defaultValue *string) *string {
 	}
 	s := v
 	return &s
-}
-
-func getEnvIntOrDefault(key string, defaultValue *int) *int {
-	v := os.Getenv(key)
-	if v == "" {
-		return defaultValue
-	}
-	n, err := strconv.Atoi(v)
-	if err != nil {
-		return defaultValue
-	}
-	return &n
 }
