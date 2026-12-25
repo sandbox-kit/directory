@@ -7,6 +7,10 @@
     "logo_url": "https://beam.cloud/favicon.ico",
     "website_url": "https://beam.cloud/",
     "docs_url": "https://docs.beam.cloud/",
+    "pricing_urls": [
+      "https://www.beam.cloud/pricing",
+      "https://docs.beam.cloud/v2/resources/pricing-and-billing"
+    ],
     "status": "active",
     "funding": {
       "is_bootstrapped": false,

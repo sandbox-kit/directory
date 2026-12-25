@@ -8,6 +8,7 @@ type CompanyFixture struct {
 	LogoURL     string `json:"logo_url"`
 	WebsiteURL  string `json:"website_url"`
 	DocsURL     string `json:"docs_url"`
+	PricingURLs []string `json:"pricing_urls"`
 	Status      string `json:"status"`
 	Funding     struct {
 		IsBootstrapped bool   `json:"is_bootstrapped"`

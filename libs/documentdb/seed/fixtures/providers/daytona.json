@@ -7,6 +7,10 @@
     "logo_url": "https://www.daytona.io/favicon.ico",
     "website_url": "https://www.daytona.io/",
     "docs_url": "https://www.daytona.io/docs",
+    "pricing_urls": [
+      "https://www.daytona.io/pricing",
+      "https://www.daytona.io/docs/billing/"
+    ],
     "status": "active",
     "funding": {
       "is_bootstrapped": false,

@@ -61,6 +61,7 @@ type Company struct {
 	LogoURL     string             `bson:"logo_url" json:"logo_url"`
 	WebsiteURL  string             `bson:"website_url" json:"website_url"`
 	DocsURL     string             `bson:"docs_url" json:"docs_url"`
+	PricingURLs []string           `bson:"pricing_urls" json:"pricing_urls"`
 	Status      Status             `bson:"status" json:"status"`
 	Funding     Funding            `bson:"funding" json:"funding"`
 	CreatedAt   time.Time          `bson:"created_at" json:"created_at"`

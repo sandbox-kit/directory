@@ -7,6 +7,10 @@
     "logo_url": "https://modal.com/favicon.ico",
     "website_url": "https://modal.com/",
     "docs_url": "https://modal.com/docs/guide/sandboxes",
+    "pricing_urls": [
+      "https://modal.com/pricing",
+      "https://modal.com/docs/guide/sandbox-resources"
+    ],
     "status": "active",
     "funding": {
       "is_bootstrapped": false,

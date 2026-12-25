@@ -7,6 +7,10 @@
     "logo_url": "https://codesandbox.io/favicon.ico",
     "website_url": "https://codesandbox.io/",
     "docs_url": "https://codesandbox.io/docs",
+    "pricing_urls": [
+      "https://codesandbox.io/pricing",
+      "https://codesandbox.io/docs/sdk/pricing"
+    ],
     "status": "active",
     "funding": {
       "is_bootstrapped": false,
