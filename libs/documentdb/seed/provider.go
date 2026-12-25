@@ -100,6 +100,7 @@ func companyDoc(p Provider, id primitive.ObjectID, now time.Time) bson.M {
 		"logo_url":    p.Company.LogoURL,
 		"website_url": p.Company.WebsiteURL,
 		"docs_url":    p.Company.DocsURL,
+		"pricing_urls": p.Company.PricingURLs,
 		"status":      p.Company.Status,
 		"funding": bson.M{
 			"is_bootstrapped": p.Company.Funding.IsBootstrapped,

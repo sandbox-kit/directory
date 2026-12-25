@@ -7,6 +7,10 @@
     "logo_url": "https://www.browserbase.com/favicon.ico",
     "website_url": "https://www.browserbase.com/",
     "docs_url": "https://docs.browserbase.com/",
+    "pricing_urls": [
+      "https://www.browserbase.com/pricing",
+      "https://docs.browserbase.com/account/billing/plans"
+    ],
     "status": "active",
     "funding": {
       "is_bootstrapped": false,

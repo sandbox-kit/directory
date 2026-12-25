@@ -30,6 +30,10 @@ func ValidateProviders(providers []Provider, cat CatalogSeeds) error {
 func validateProvider(p Provider, meters, models, isolations map[string]struct{}) error {
 	slug := p.companySlug()
 
+	if len(p.Company.PricingURLs) == 0 {
+		return fmt.Errorf("provider %s: pricing_urls is required", slug)
+	}
+
 	tag := p.IsolationTagID
 	if tag == "" {
 		return fmt.Errorf("provider %s service %s: isolation_tag_id is required", slug, p.Service.Slug)

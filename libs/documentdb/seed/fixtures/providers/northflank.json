@@ -7,6 +7,10 @@
     "logo_url": "https://northflank.com/favicon.ico",
     "website_url": "https://northflank.com/",
     "docs_url": "https://northflank.com/docs",
+    "pricing_urls": [
+      "https://northflank.com/pricing",
+      "https://northflank.com/docs/v1/application/billing/pricing-on-northflank"
+    ],
     "status": "active",
     "funding": {
       "is_bootstrapped": false,

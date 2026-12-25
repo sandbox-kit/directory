@@ -7,6 +7,10 @@
     "logo_url": "https://railway.com/favicon.ico",
     "website_url": "https://railway.com/",
     "docs_url": "https://docs.railway.com/",
+    "pricing_urls": [
+      "https://railway.com/pricing",
+      "https://docs.railway.com/pricing/plans"
+    ],
     "status": "active",
     "funding": {
       "is_bootstrapped": false,

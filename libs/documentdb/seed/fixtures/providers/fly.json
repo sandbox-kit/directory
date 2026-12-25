@@ -7,6 +7,10 @@
     "logo_url": "https://fly.io/static/favicon.ico",
     "website_url": "https://fly.io/",
     "docs_url": "https://fly.io/docs/",
+    "pricing_urls": [
+      "https://fly.io/pricing/",
+      "https://fly.io/docs/about/pricing/"
+    ],
     "status": "active",
     "funding": {
       "is_bootstrapped": false,

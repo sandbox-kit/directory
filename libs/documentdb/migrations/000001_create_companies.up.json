@@ -11,6 +11,7 @@
             "logo_url",
             "website_url",
             "docs_url",
+            "pricing_urls",
             "status",
             "funding",
             "created_at",
@@ -32,6 +33,15 @@
             "docs_url": {
               "bsonType": "string",
               "pattern": "^https?://[^\\s]+$"
+            },
+            "pricing_urls": {
+              "bsonType": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "bsonType": "string",
+                "pattern": "^https?://[^\\s]+$"
+              }
             },
             "status": {
               "bsonType": "string",

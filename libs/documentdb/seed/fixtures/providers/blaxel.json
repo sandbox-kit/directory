@@ -7,6 +7,9 @@
     "logo_url": "https://blaxel.ai/favicon.ico",
     "website_url": "https://blaxel.ai/",
     "docs_url": "https://docs.blaxel.ai/",
+    "pricing_urls": [
+      "https://blaxel.ai/pricing"
+    ],
     "status": "active",
     "funding": {
       "is_bootstrapped": true,

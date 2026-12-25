@@ -7,6 +7,10 @@
     "logo_url": "https://e2b.dev/favicon.ico",
     "website_url": "https://e2b.dev/",
     "docs_url": "https://docs.e2b.dev/",
+    "pricing_urls": [
+      "https://e2b.dev/pricing",
+      "https://docs.e2b.dev/billing"
+    ],
     "status": "active",
     "funding": {
       "is_bootstrapped": false,
