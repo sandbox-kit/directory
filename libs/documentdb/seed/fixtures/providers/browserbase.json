@@ -5,8 +5,8 @@
     "slug": "browserbase",
     "description": "Headless browser infrastructure for AI agents and automation.",
     "logo_url": "https://www.browserbase.com/favicon.ico",
-    "website_url": "https://www.browserbase.com/",
-    "docs_url": "https://docs.browserbase.com/",
+    "website_url": "https://www.browserbase.com",
+    "docs_url": "https://docs.browserbase.com",
     "pricing_urls": [
       "https://www.browserbase.com/pricing",
       "https://docs.browserbase.com/account/billing/plans"
@@ -27,7 +27,7 @@
           "browser",
           "computer_use"
         ],
-        "docs_url": "https://docs.browserbase.com/"
+        "docs_url": "https://docs.browserbase.com"
       },
       "price_sheet": {
         "currency": "USD",

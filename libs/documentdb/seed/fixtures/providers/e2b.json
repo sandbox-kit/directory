@@ -5,8 +5,8 @@
     "slug": "e2b",
     "description": "Open-source Firecracker microVM sandboxes for AI code execution and agents.",
     "logo_url": "https://e2b.dev/favicon.ico",
-    "website_url": "https://e2b.dev/",
-    "docs_url": "https://docs.e2b.dev/",
+    "website_url": "https://e2b.dev",
+    "docs_url": "https://docs.e2b.dev",
     "pricing_urls": [
       "https://e2b.dev/pricing",
       "https://docs.e2b.dev/billing"
@@ -28,7 +28,7 @@
           "coding_agent",
           "code_interpreter"
         ],
-        "docs_url": "https://docs.e2b.dev/"
+        "docs_url": "https://docs.e2b.dev"
       },
       "price_sheet": {
         "currency": "USD",

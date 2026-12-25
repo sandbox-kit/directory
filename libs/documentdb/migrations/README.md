@@ -13,11 +13,15 @@ pnpm nx run documentdb:migrate-create -- <name>
 
 `migrate-create` uses the upstream `migrate create` CLI (sequencing, up/down pair). Edit the generated JSON before `migrate`.
 
+## URL fields
+
+Every URL field in `companies` and `services` uses the pattern `^https?://[^\s]*[^\s/]$`: `http` or `https`, no whitespace, and no trailing slash. Strip the trailing slash before you insert, and use the same pattern for new URL fields.
+
 ## Billing catalog (`billing_meters` / `billing_models`)
 
 `slug` is a **`$jsonSchema` enum** aligned with `id` in `../catalog/billing_meters.json` and `../catalog/billing_models.json`. There is **no unique index on `slug`**; pricing references use **`_id`**. When you add a catalog id, update the JSON **and** the enum in `000004` / `000005`, then re-apply migrations (or `collMod` in a follow-up migration if you cannot recreate collections).
 
-**`000001` companies** — required **`pricing_urls`**: a non-empty array of unique `http(s)` URLs for pages that carry pricing (marketing pricing page, docs, or both).
+**`000001` companies** — required **`pricing_urls`**: a non-empty array of unique `http(s)` URLs for pages that carry pricing (marketing pricing page, docs, or both). Unique indexes on `slug` and `website_url`; URLs are compared as exact strings, so `https://e2b.dev` and `https://www.e2b.dev` count as different.
 
 **`000002` isolations** — fixed catalog; `slug` is an enum of **`isolation_tags.id`** from `../catalog/isolation_tags.json`. Unique index on `slug`. Seed inserts one row per tag on first `seed up` (see `../seed/catalog.go`).
 

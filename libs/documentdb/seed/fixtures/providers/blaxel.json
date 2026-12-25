@@ -5,8 +5,8 @@
     "slug": "blaxel",
     "description": "European cloud sandboxes and agent infrastructure.",
     "logo_url": "https://blaxel.ai/favicon.ico",
-    "website_url": "https://blaxel.ai/",
-    "docs_url": "https://docs.blaxel.ai/",
+    "website_url": "https://blaxel.ai",
+    "docs_url": "https://docs.blaxel.ai",
     "pricing_urls": [
       "https://blaxel.ai/pricing"
     ],
@@ -26,7 +26,7 @@
           "coding_agent",
           "custom"
         ],
-        "docs_url": "https://docs.blaxel.ai/"
+        "docs_url": "https://docs.blaxel.ai"
       },
       "price_sheet": {
         "currency": "EUR",

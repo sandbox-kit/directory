@@ -5,7 +5,7 @@
     "slug": "codesandbox",
     "description": "Cloud development platform with SDK for programmable sandboxes.",
     "logo_url": "https://codesandbox.io/favicon.ico",
-    "website_url": "https://codesandbox.io/",
+    "website_url": "https://codesandbox.io",
     "docs_url": "https://codesandbox.io/docs",
     "pricing_urls": [
       "https://codesandbox.io/pricing",

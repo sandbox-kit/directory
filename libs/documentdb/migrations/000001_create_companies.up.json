@@ -24,15 +24,15 @@
             "description": { "bsonType": "string", "minLength": 1 },
             "logo_url": {
               "bsonType": "string",
-              "pattern": "^https?://[^\\s]+$"
+              "pattern": "^https?://[^\\s]*[^\\s/]$"
             },
             "website_url": {
               "bsonType": "string",
-              "pattern": "^https?://[^\\s]+$"
+              "pattern": "^https?://[^\\s]*[^\\s/]$"
             },
             "docs_url": {
               "bsonType": "string",
-              "pattern": "^https?://[^\\s]+$"
+              "pattern": "^https?://[^\\s]*[^\\s/]$"
             },
             "pricing_urls": {
               "bsonType": "array",
@@ -40,7 +40,7 @@
               "uniqueItems": true,
               "items": {
                 "bsonType": "string",
-                "pattern": "^https?://[^\\s]+$"
+                "pattern": "^https?://[^\\s]*[^\\s/]$"
               }
             },
             "status": {
@@ -95,6 +95,11 @@
         {
           "key": { "slug": 1 },
           "name": "idx_companies_slug_unique",
+          "unique": true
+        },
+        {
+          "key": { "website_url": 1 },
+          "name": "idx_companies_website_url_unique",
           "unique": true
         }
       ]

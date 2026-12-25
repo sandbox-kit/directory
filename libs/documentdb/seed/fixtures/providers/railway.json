@@ -5,8 +5,8 @@
     "slug": "railway",
     "description": "Cloud platform with template sandboxes and usage-based billing.",
     "logo_url": "https://railway.com/favicon.ico",
-    "website_url": "https://railway.com/",
-    "docs_url": "https://docs.railway.com/",
+    "website_url": "https://railway.com",
+    "docs_url": "https://docs.railway.com",
     "pricing_urls": [
       "https://railway.com/pricing",
       "https://docs.railway.com/pricing/plans"
@@ -27,7 +27,7 @@
           "app_preview",
           "dev_environment"
         ],
-        "docs_url": "https://docs.railway.com/"
+        "docs_url": "https://docs.railway.com"
       },
       "price_sheet": {
         "currency": "USD",

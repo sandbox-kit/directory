@@ -5,7 +5,7 @@
     "slug": "northflank",
     "description": "Platform for building and running cloud-native apps with sandbox workloads.",
     "logo_url": "https://northflank.com/favicon.ico",
-    "website_url": "https://northflank.com/",
+    "website_url": "https://northflank.com",
     "docs_url": "https://northflank.com/docs",
     "pricing_urls": [
       "https://northflank.com/pricing",
