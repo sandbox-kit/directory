@@ -1,6 +1,6 @@
 # discovery
 
-Go HTTP service: **`GET /health`** only. Firecrawl wiring (config, prompt, client, `StartAgent`) lives under `internal/` for jobs and future callers—not exposed as HTTP routes.
+Go HTTP service: **`GET /health`** only. Firecrawl wiring (config, prompt, client) lives under `internal/` for jobs and future callers—not exposed as HTTP routes.
 
 ## Run
 
@@ -21,7 +21,6 @@ pnpm nx run discovery:tidy
 | ----------------------------- | ------------------------------------------------------- |
 | `DISCOVERY_PORT`              | Listen address (e.g. `:8082`)                           |
 | `FIRECRAWL_API_KEY`           | Firecrawl API key (optional; enables client at startup) |
-| `DISCOVERY_AGENT_MAX_CREDITS` | Credit cap per agent run (default `1000`)               |
 
 ## HTTP API
 
@@ -36,5 +35,5 @@ pnpm nx run discovery:tidy
 | `cmd/discovery`      | HTTP entrypoint          |
 | `internal/config`    | Environment              |
 | `internal/prompt`    | Sandbox discovery prompt |
-| `internal/firecrawl` | Client + `StartAgent`    |
+| `internal/firecrawl` | Client                   |
 | `internal/server`    | Routes and JSON helpers  |
