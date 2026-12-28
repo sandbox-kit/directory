@@ -13,11 +13,11 @@ variable "aws_region" {
 variable "environment" {
   description = "Deployment environment, such as staging or production"
   type        = string
-  default     = "staging"
+  default     = "production"
 }
 
 variable "project" {
-  description = "Project name, used in resource tags"
+  description = "Project name, used in resource names and tags"
   type        = string
   default     = "sandbox-directory"
 }

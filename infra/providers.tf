@@ -7,7 +7,7 @@ provider "aws" {
   }
 }
 
-# awscc has no default_tags, so set tags on each awscc resource.
+# awscc has no default_tags, so modules merge them into each awscc resource.
 provider "awscc" {
   profile = var.aws_profile
   region  = var.aws_region
