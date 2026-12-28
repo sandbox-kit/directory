@@ -5,7 +5,8 @@ Part of [`libs/documentdb`](../README.md). [golang-migrate](https://github.com/g
 Load `MONGODB_*` from `.env` (same as apps), then from the repo root:
 
 ```bash
-pnpm nx run documentdb:migrate-up
+pnpm nx run documentdb:migrate-up          # all pending
+pnpm nx run documentdb:migrate-up -- 1     # only the next one
 pnpm nx run documentdb:migrate-down
 pnpm nx run documentdb:migrate-version
 pnpm nx run documentdb:migrate-create -- <name>

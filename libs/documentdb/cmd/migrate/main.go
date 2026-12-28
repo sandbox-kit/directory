@@ -2,8 +2,10 @@ package main
 
 import (
 	"context"
+	"fmt"
 	"log"
 	"os"
+	"strconv"
 
 	"libs/documentdb"
 	"libs/documentdb/migrator"
@@ -39,11 +41,21 @@ func newCLIRoot() *cobra.Command {
 
 func newApplyPendingCommand() *cobra.Command {
 	return &cobra.Command{
-		Use:   "up",
-		Short: "Apply pending migrations",
-		RunE: withDocumentDB(func(ctx context.Context, db *documentdb.Client) error {
-			return migrator.ApplyPending(ctx, db)
-		}),
+		Use:   "up [N]",
+		Short: "Apply all pending migrations, or only the next N",
+		Args:  cobra.MaximumNArgs(1),
+		RunE: func(cmd *cobra.Command, args []string) error {
+			if len(args) == 0 {
+				return withDocumentDB(migrator.ApplyPending)(cmd, args)
+			}
+			n, err := strconv.Atoi(args[0])
+			if err != nil || n < 1 {
+				return fmt.Errorf("N must be a whole number of at least 1, got %q", args[0])
+			}
+			return withDocumentDB(func(ctx context.Context, db *documentdb.Client) error {
+				return migrator.ApplyNext(ctx, db, n)
+			})(cmd, args)
+		},
 	}
 }
 
