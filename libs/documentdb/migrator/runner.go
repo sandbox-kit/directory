@@ -4,6 +4,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"os"
 	"path/filepath"
 
 	"libs/documentdb"
@@ -35,6 +36,22 @@ func ApplyPending(ctx context.Context, db *documentdb.Client) error {
 	}
 	defer func() { _ = closeMigrator(m) }()
 	return tolerateNoChange(m.Up())
+}
+
+// ApplyNext runs at most n migrations above the stored revision.
+func ApplyNext(ctx context.Context, db *documentdb.Client, n int) error {
+	if n < 1 {
+		return fmt.Errorf("migrator: migration count must be at least 1, got %d", n)
+	}
+	if err := db.Ping(ctx); err != nil {
+		return fmt.Errorf("migrator: ping database: %w", err)
+	}
+	m, err := openMigrator(db)
+	if err != nil {
+		return err
+	}
+	defer func() { _ = closeMigrator(m) }()
+	return tolerateFewerPending(m.Steps(n))
 }
 
 // RollbackLast reverts the most recently applied migration.
@@ -110,6 +127,18 @@ func tolerateNoChange(err error) error {
 		return nil
 	}
 	return err
+}
+
+// tolerateFewerPending ignores the errors Steps returns when fewer migrations
+// than requested, or none, were pending.
+func tolerateFewerPending(err error) error {
+	var short migrate.ErrShortLimit
+	// Compare directly: a wrapped os.ErrNotExist means the stored revision has
+	// no migration file, which is a real failure.
+	if errors.As(err, &short) || err == os.ErrNotExist {
+		return nil
+	}
+	return tolerateNoChange(err)
 }
 
 func closeMigrator(m *migrate.Migrate) error {

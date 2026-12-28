@@ -15,7 +15,8 @@ Consumed by Go apps (`api`, `worker`, and others) through `go.work`.
 
 | Target                                            | Purpose                                          |
 | ------------------------------------------------- | ------------------------------------------------ |
-| `pnpm nx run documentdb:migrate-up`               | Apply pending migrations                         |
+| `pnpm nx run documentdb:migrate-up`               | Apply all pending migrations                     |
+| `pnpm nx run documentdb:migrate-up -- <N>`        | Apply only the next N pending migrations         |
 | `pnpm nx run documentdb:migrate-down`             | Roll back one step                               |
 | `pnpm nx run documentdb:migrate-version`          | Print current version                            |
 | `pnpm nx run documentdb:migrate-create -- <name>` | Create a new JSON migration pair                 |
