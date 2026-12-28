@@ -14,6 +14,13 @@
       "source": "dembrandt/dembrandt-skills",
       "sourceType": "github"
     },
+    "amazon-documentdb": {
+      "commit": "554ab0a7d67c5f12181c09873c1cf19afa3b270a",
+      "computedHash": "8aaac08f04bcc22b69d944ad3bc3d22903e063e861d9ceae4aaa3eaeb4359870",
+      "skillPath": "skills/specialized-skills/database-skills/amazon-documentdb/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github"
+    },
     "anti-over-engineering": {
       "commit": "25c984b64f602d5fb84fb66f1616cd7da4ac6327",
       "computedHash": "48c6519a5c3f60b1dc0a83edb2e60984ef58e55720f4ccbf095fb62b21df147d",
@@ -27,6 +34,41 @@
       "sourceType": "well-known",
       "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
       "wellKnownDigest": "sha256:fd61178fd49d5b266e5b7fb2ebe758f23a908cfe4cc48e4d44fbbecfae5acc86"
+    },
+    "aws-amplify": {
+      "commit": "554ab0a7d67c5f12181c09873c1cf19afa3b270a",
+      "computedHash": "9c1285cd0de29114220a0c0dac985a6b5312318e3c0eedc76362e9dc95e63787",
+      "skillPath": "skills/core-skills/aws-amplify/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github"
+    },
+    "aws-containers": {
+      "commit": "554ab0a7d67c5f12181c09873c1cf19afa3b270a",
+      "computedHash": "b6735d47bbf80cf06ee69da5bd95b4f5fb520ea38f0b01e8b1cbe99f77b9f0cd",
+      "skillPath": "skills/core-skills/aws-containers/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github"
+    },
+    "aws-iam": {
+      "commit": "554ab0a7d67c5f12181c09873c1cf19afa3b270a",
+      "computedHash": "3b8e5838dda1d49e2f59ca9cb1ea4e1389f50c4b950747cf41ff79da7b755e40",
+      "skillPath": "skills/core-skills/aws-iam/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github"
+    },
+    "aws-security": {
+      "commit": "554ab0a7d67c5f12181c09873c1cf19afa3b270a",
+      "computedHash": "308162ec5bdcff3e6cadf6c3ba6ef652b1b29901cd007bc61b7f47de8cea32f4",
+      "skillPath": "skills/core-skills/aws-security/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github"
+    },
+    "aws-well-architected-review": {
+      "commit": "554ab0a7d67c5f12181c09873c1cf19afa3b270a",
+      "computedHash": "b906ab59a73d274c059d089a9368b33053defd13b4a95550f0fc957c9a617025",
+      "skillPath": "skills/core-skills/aws-well-architected-review/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github"
     },
     "base-ui": {
       "commit": "509c4e00400e83eced7a4313cd34de87698e63c2",
@@ -105,6 +147,13 @@
       "source": "anthropics/skills",
       "sourceType": "github"
     },
+    "docker-pro": {
+      "commit": "1b46e4af8cfa1ca595c0bcdfc1f0b9f5664e3bde",
+      "computedHash": "f5dcec1d5f1061eb3d858a27e5c13c1180c5d887970b30f9da2299830fbf1175",
+      "skillPath": "plugins/devops/skills/docker-pro/SKILL.md",
+      "source": "BretFisher/skills",
+      "sourceType": "github"
+    },
     "docs-guard": {
       "commit": "95a54f2e366aafa0c2fd5fb7ee7e9c18e6779bee",
       "computedHash": "39b92673da02b7250947e002f8d00af4cf7a82cb88d0a1ad6fa159442ed88dbf",
@@ -138,6 +187,13 @@
       "computedHash": "90c4d59a0688d95873431aa6ed2c4b428578ee5923e4c8061a4afa11c80e2ee6",
       "skillPath": "skills/frontend-ui-engineering/SKILL.md",
       "source": "addyosmani/agent-skills",
+      "sourceType": "github"
+    },
+    "go-containers": {
+      "commit": "1c18bafe692fef497201c27fbf66297f5d23ba9c",
+      "computedHash": "0eca98b8ce0ed1a77d1f51406bb1e02d532cbaddaf518508a04d347e292abb87",
+      "skillPath": "plugins/container-plugin/skills/go-containers/SKILL.md",
+      "source": "laurigates/claude-plugins",
       "sourceType": "github"
     },
     "impeccable": {
@@ -180,6 +236,13 @@
       "computedHash": "ec3e32814dc730884e1888d471dd663dbe35791963f16b04390530fd4f6e30db",
       "skillPath": "skills/readme-optimization/SKILL.md",
       "source": "samber/developer-relations-skills",
+      "sourceType": "github"
+    },
+    "refactor-module": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "64ebe229f5556a162308cbdf7c240d36de58dd2a0106734fa23f946a2c83864d",
+      "skillPath": "plugins/terraform/skills/refactor-module/SKILL.md",
+      "source": "hashicorp/agent-skills",
       "sourceType": "github"
     },
     "responsive-design": {
@@ -334,6 +397,48 @@
       "computedHash": "4a8b50628c064dc9cd1c6e7d4e7325c21ffd3572f52775d3a0381fd8a69259f7",
       "skillPath": "harness/pstack/claude-code/skills/technical-writing/SKILL.md",
       "source": "cursor/plugins",
+      "sourceType": "github"
+    },
+    "terraform-policy": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "c243fc3645563f45a12b707cd6dc9ab08b477ae0a739a77f0e53b7379668507d",
+      "skillPath": "plugins/terraform/skills/terraform-policy/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "terraform-search-import": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "7108fbb27c4cf308b4b01c1ca00d20d10c61a0efb9b2d0d4eeea24f0b3255a0e",
+      "skillPath": "plugins/terraform/skills/terraform-search-import/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "terraform-skill": {
+      "commit": "f5a195992d84c8fb075b0176d666967cd07d2081",
+      "computedHash": "fed45b5fbf7dd143f8d506f58e8ec7ab3896c6f8cc05ab45bea1a58f3c31e101",
+      "skillPath": "skills/terraform-skill/SKILL.md",
+      "source": "antonbabenko/terraform-skill",
+      "sourceType": "github"
+    },
+    "terraform-style-guide": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "39a686ad7d71d99e5fbead0a5cbd666c096af8d38d152f7597eb314e5b2b622c",
+      "skillPath": "plugins/terraform/skills/terraform-style-guide/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "terraform-test": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "8c66c1856320d5b74eb54b89f9c2553ff7e5733bfc08135edd922830287d0c0f",
+      "skillPath": "plugins/terraform/skills/terraform-test/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "tf-best-practices": {
+      "commit": "554ab0a7d67c5f12181c09873c1cf19afa3b270a",
+      "computedHash": "b199c1b574647e18e09c6c48eaa2c3d3779ac851780ec7428b4b3392db9716f2",
+      "skillPath": "plugins/aws-startup-advisor/skills/tf-best-practices/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
       "sourceType": "github"
     },
     "typescript-advanced-types": {
