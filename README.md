@@ -109,6 +109,7 @@ Cursor agent skills for this repo live under [`.agents/skills/`](.agents/skills/
 | [`search-react-docs`](.agents/skills/search-react-docs/SKILL.md) | WebFetch react.dev for hooks/state patterns before guessing |
 | [`readme-upkeep`](.agents/skills/readme-upkeep/SKILL.md) | Sync READMEs with Nx layout, env, web aliases, and skills; pair with **docs-guard**, **technical-writing**, and **markdown** for verification, tone, and GFM |
 | [`docs-guard`](.agents/skills/docs-guard/SKILL.md) | Fact-check docs and code samples against the repo before shipping |
+| [`google-distroless`](.agents/skills/google-distroless/SKILL.md) | Any Dockerfile or base image; Google Distroless is the only allowed runtime image |
 
 **React effects / docs (overlap):** prefer [`react-without-unnecessary-effects`](.agents/skills/react-without-unnecessary-effects/SKILL.md) with [`search-react-docs`](.agents/skills/search-react-docs/SKILL.md). [`react-without-use-effect`](.agents/skills/react-without-use-effect/SKILL.md) and [`react-docs-patterns`](.agents/skills/react-docs-patterns/SKILL.md) are shorter alternates — do not treat all four as required reading.
 
