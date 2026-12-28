@@ -73,6 +73,8 @@ The repo is an [Nx](https://nx.dev) monorepo. Go apps share modules through `go.
 | [`webhook`](apps/webhook/README.md)       | Go           | Inbound webhook HTTP service                                       |
 | [`documentdb`](libs/documentdb/README.md) | Go library   | MongoDB client, JSON migrations, billing catalog, and seed tooling |
 
+Infrastructure: [Terraform for AWS](infra/README.md)
+
 Database docs: [migrations](libs/documentdb/migrations/README.md) · [seed](libs/documentdb/seed/README.md) · [provider fixtures](libs/documentdb/seed/fixtures/providers/README.md)
 
 ## Common Nx tasks
