@@ -2,7 +2,46 @@
 
 Terraform configuration for hosting [`apps/web`](../apps/web/README.md) on AWS Amplify Gen 3.
 
-It creates one Amplify app, named `<project>-<environment>`, that builds and deploys from [GitHub](https://github.com/sandbox-kit/directory).
+It creates one Amplify app, named `<project>-<environment>`, that builds and deploys from [GitHub](https://github.com/sandbox-kit/directory). With the default variables, that app is `sandbox-directory-staging`.
+
+## Current setup
+
+Terraform manages two AWS resources, both in `ap-south-1` by default:
+
+| Resource          | Type                    | Default name                        | Purpose                                  |
+| ----------------- | ----------------------- | ----------------------------------- | ---------------------------------------- |
+| Amplify Gen 3 app | `awscc_amplifygen3_app` | `sandbox-directory-staging`         | Builds and hosts `apps/web`              |
+| IAM role          | `aws_iam_role`          | `sandbox-directory-staging-amplify` | Role that Gen 3 requires; no permissions |
+
+The other apps (`api`, `discovery`, `webhook`, and `worker`) and the database aren't part of this configuration. Neither is a custom domain.
+
+### Build
+
+Amplify builds from the repository root, where the pnpm lock file is:
+
+| Setting          | Value                                          |
+| ---------------- | ---------------------------------------------- |
+| Install command  | `pnpm install --frozen-lockfile`               |
+| Build command    | `pnpm --filter @directory/web exec vite build` |
+| Output directory | `dist/apps/web`                                |
+
+It runs Vite directly instead of Nx, because the `@nx-go/nx-go` plugin needs Go.
+
+### Files
+
+| Path                                 | Contents                                                          |
+| ------------------------------------ | ----------------------------------------------------------------- |
+| [`main.tf`](main.tf)                 | Calls the `amplify` module with the repository and build settings |
+| [`variables.tf`](variables.tf)       | Input variables and their defaults                                |
+| [`locals.tf`](locals.tf)             | Default tags                                                      |
+| [`providers.tf`](providers.tf)       | AWS profile, region, and default tags for the providers           |
+| [`terraform.tf`](terraform.tf)       | Terraform and provider version constraints                        |
+| [`outputs.tf`](outputs.tf)           | `web_app_name`, the name of the Amplify app                       |
+| [`modules/amplify`](modules/amplify) | The Amplify app and its IAM role                                  |
+
+### State
+
+State is stored locally in `infra/terraform.tfstate`; there is no remote backend. Only the machine that ran `apply` knows what exists, so don't delete that file while resources are deployed. Move state to a remote backend before anyone else, or CI, applies this configuration.
 
 ## Prerequisites
 
@@ -19,19 +58,43 @@ terraform -chdir=infra init
 terraform -chdir=infra plan
 ```
 
-To choose another environment or AWS profile:
-
-```bash
-terraform -chdir=infra plan -var environment=staging -var aws_profile=<profile>
-```
-
 Review the plan, then create the resources:
 
 ```bash
 terraform -chdir=infra apply
 ```
 
+To use another AWS profile, pass it to every command:
+
+```bash
+terraform -chdir=infra plan -var aws_profile=<profile>
+```
+
+### Choose an environment
+
+`environment` defaults to `staging`. To target production, pass it to `plan`, `apply`, and `destroy`:
+
+```bash
+terraform -chdir=infra plan -var environment=production
+```
+
+> [!WARNING]
+> There is one state file, so only one environment can exist at a time. Applying a different `environment` replaces the current app and role instead of adding a second set. Give each environment its own state before running both.
+
+### Destroy
+
+Preview what would be deleted, then delete it:
+
+```bash
+terraform -chdir=infra plan -destroy
+terraform -chdir=infra destroy
+```
+
+This deletes the Amplify app and the IAM role, and takes the site offline. It doesn't affect the GitHub repository, the Amplify GitHub App, or anything created outside this configuration.
+
 ## Deployments
+
+The Terraform `environment` variable and Amplify environments are separate. `environment` only sets names and tags. Every app has the same two Amplify environments, `preview` and `production`, so `sandbox-directory-staging` also deploys `main` to its own Amplify `production` environment.
 
 | Event                                                 | Amplify environment | URL                              |
 | ----------------------------------------------------- | ------------------- | -------------------------------- |
@@ -39,8 +102,6 @@ terraform -chdir=infra apply
 | Push to `main`, including a merged pull request       | `production`        | The app's main `amplify.app` URL |
 
 Pull requests from forks don't deploy. Connecting the repository doesn't deploy anything by itself; the first push to `main` after `apply` does.
-
-Amplify builds with Vite directly instead of Nx, because the `@nx-go/nx-go` plugin needs Go.
 
 The app has no Gen 3 backend (database or sign-in) in either environment. Gradual rollout, skew protection, and log delivery aren't configured, so Amplify's defaults apply.
 
@@ -50,7 +111,7 @@ The app has no Gen 3 backend (database or sign-in) in either environment. Gradua
 | ------------- | ------------------- | ---------------------------------------------------------- |
 | `aws_profile` | `sandbox-directory` | AWS CLI profile to use.                                    |
 | `aws_region`  | `ap-south-1`        | AWS region to deploy resources in.                         |
-| `environment` | `production`        | Deployment environment, such as `staging` or `production`. |
+| `environment` | `staging`           | Deployment environment, such as `staging` or `production`. |
 | `project`     | `sandbox-directory` | Project name, used in resource names and tags.             |
 
 To use a different profile every time, set it in `infra/terraform.tfvars`, which Git ignores:
@@ -68,7 +129,7 @@ aws_profile = "<profile>"
 
 ## Modules
 
-[`modules/amplify`](modules/amplify) creates an Amplify Gen 3 app and one IAM role, shared by all of its environments. Gen 3 requires the role, but it has no permissions. Without CloudWatch Logs access, Amplify can't save build logs.
+[`modules/amplify`](modules/amplify) creates an Amplify Gen 3 app and one IAM role, shared by both of its Amplify environments. Only Amplify Gen 3 can assume the role, and only for this app. Gen 3 requires the role, but it has no permissions. Without CloudWatch Logs access, Amplify can't save build logs.
 
 The module uses the provider versions from the root `terraform.tf`. The public `aws-ia/amplify-app` module isn't used because it creates older Amplify Hosting apps, not Gen 3 apps.
 
