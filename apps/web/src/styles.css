@@ -3,6 +3,7 @@
 @import 'shadcn/tailwind.css';
 @import '@fontsource-variable/inter';
 @import './styles/themes.css';
+@import './styles/dunes.css';
 
 @custom-variant dark (&:is(.dark *));
 

@@ -2,13 +2,15 @@ import type { ReactNode } from 'react';
 
 import { ThemeToggle } from '@/modules/theme';
 
+import { DuneBackground } from './dune-background';
 import { LogoMark } from './logo-mark';
 
 export function AppShell() {
   return (
     <>
+      <DuneBackground />
       <ThemeToggle />
-      <main className="bg-background text-foreground flex min-h-svh flex-col items-center justify-center gap-3 p-8 text-center">
+      <main className="text-foreground flex min-h-svh flex-col items-center justify-center gap-3 p-8 text-center">
         <LogoMark className="size-12" title="Sandbox Directory" />
         <h1>Sandbox Directory</h1>
         <p className="text-muted-foreground max-w-md">

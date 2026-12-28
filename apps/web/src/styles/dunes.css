@@ -1,0 +1,55 @@
+/* Dune background. Colors are the --dune-* tokens in themes.css. */
+
+@layer components {
+  .dune-sky {
+    background:
+      radial-gradient(
+        ellipse 70% 42% at 50% 64%,
+        var(--dune-glow),
+        transparent
+      ),
+      linear-gradient(to bottom, var(--dune-sky), var(--background) 62%);
+  }
+
+  /* Rows dissolve into the background toward the horizon. --nearness: 0 to 1. */
+  .dune-top,
+  .dune-left,
+  .dune-right,
+  .dune-cube-top,
+  .dune-cube-left,
+  .dune-cube-right {
+    fill: color-mix(
+      in oklab,
+      var(--face) min(100%, var(--haze-floor, 14%) + var(--nearness) * 170%),
+      var(--background)
+    );
+  }
+  .dune-top {
+    /* --light: 0 on slopes facing away from the light, 1 on slopes facing it. */
+    --face: color-mix(
+      in oklab,
+      var(--dune-top) calc(var(--light) * 100%),
+      var(--dune-top-shade)
+    );
+  }
+  .dune-left {
+    --face: var(--dune-left);
+  }
+  .dune-right {
+    --face: var(--dune-right);
+  }
+  .dune-cube-top,
+  .dune-cube-left,
+  .dune-cube-right {
+    --haze-floor: 40%;
+  }
+  .dune-cube-top {
+    --face: var(--dune-cube-top);
+  }
+  .dune-cube-left {
+    --face: var(--dune-cube-left);
+  }
+  .dune-cube-right {
+    --face: var(--dune-cube-right);
+  }
+}
