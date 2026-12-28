@@ -1,0 +1,247 @@
+[
+  {
+    "create": "monitors",
+    "validator": {
+      "$jsonSchema": {
+        "bsonType": "object",
+        "required": [
+          "name",
+          "schedule",
+          "targets",
+          "goal",
+          "judgeEnabled",
+          "retentionDays",
+          "status",
+          "createdAt",
+          "updatedAt"
+        ],
+        "properties": {
+          "_id": { "bsonType": "objectId" },
+          "sourceId": {
+            "bsonType": "string",
+            "maxLength": 36,
+            "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+          },
+          "name": {
+            "bsonType": "string",
+            "maxLength": 256,
+            "pattern": "^\\S(.*\\S)?$"
+          },
+          "schedule": {
+            "bsonType": "object",
+            "required": ["cron", "timezone"],
+            "properties": {
+              "cron": {
+                "bsonType": "string",
+                "pattern": "^(\\*/([5-9]|[1-5][0-9])|([0-9]|[1-5][0-9])(,([0-9]|[1-5][0-9]))*) (\\*(/([1-9]|1[0-9]|2[0-3]))?|([0-9]|1[0-9]|2[0-3])(-([0-9]|1[0-9]|2[0-3]))?(,([0-9]|1[0-9]|2[0-3])(-([0-9]|1[0-9]|2[0-3]))?)*) (\\*(/([1-9]|[12][0-9]|3[01]))?|([1-9]|[12][0-9]|3[01])(-([1-9]|[12][0-9]|3[01]))?(,([1-9]|[12][0-9]|3[01])(-([1-9]|[12][0-9]|3[01]))?)*) (\\*(/([1-9]|1[0-2]))?|([1-9]|1[0-2])(-([1-9]|1[0-2]))?(,([1-9]|1[0-2])(-([1-9]|1[0-2]))?)*) (\\*|[0-7](-[0-7])?(,[0-7](-[0-7])?)*)$"
+              },
+              "timezone": {
+                "bsonType": "string",
+                "pattern": "^(UTC|[A-Z][A-Za-z_]+(/[A-Z][A-Za-z0-9_+-]+){1,2})$"
+              }
+            },
+            "additionalProperties": false
+          },
+          "targets": {
+            "bsonType": "array",
+            "minItems": 1,
+            "maxItems": 50,
+            "uniqueItems": true,
+            "items": {
+              "bsonType": "object",
+              "required": ["type", "queries", "searchWindow", "maxResults"],
+              "properties": {
+                "id": {
+                  "bsonType": "string",
+                  "maxLength": 36,
+                  "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                },
+                "type": { "bsonType": "string", "enum": ["search"] },
+                "queries": {
+                  "bsonType": "array",
+                  "minItems": 1,
+                  "maxItems": 12,
+                  "uniqueItems": true,
+                  "items": {
+                    "bsonType": "string",
+                    "maxLength": 256,
+                    "pattern": "^\\S(.*\\S)?$"
+                  }
+                },
+                "searchWindow": {
+                  "bsonType": "string",
+                  "enum": ["5m", "15m", "1h", "6h", "24h", "7d"]
+                },
+                "maxResults": {
+                  "bsonType": "int",
+                  "minimum": 1,
+                  "maximum": 50
+                },
+                "includeDomains": {
+                  "bsonType": "array",
+                  "minItems": 1,
+                  "maxItems": 50,
+                  "uniqueItems": true,
+                  "items": {
+                    "bsonType": "string",
+                    "maxLength": 253,
+                    "pattern": "^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z0-9-]{2,63}$"
+                  }
+                },
+                "excludeDomains": {
+                  "bsonType": "array",
+                  "minItems": 1,
+                  "maxItems": 50,
+                  "uniqueItems": true,
+                  "items": {
+                    "bsonType": "string",
+                    "maxLength": 253,
+                    "pattern": "^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z0-9-]{2,63}$"
+                  }
+                }
+              },
+              "not": { "required": ["includeDomains", "excludeDomains"] },
+              "additionalProperties": false
+            }
+          },
+          "goal": {
+            "bsonType": "string",
+            "maxLength": 2000,
+            "pattern": "^\\S([\\s\\S]*\\S)?$"
+          },
+          "judgeEnabled": { "bsonType": "bool" },
+          "retentionDays": {
+            "bsonType": "int",
+            "minimum": 1,
+            "maximum": 365
+          },
+          "webhook": {
+            "bsonType": "object",
+            "required": ["url", "events"],
+            "properties": {
+              "url": {
+                "bsonType": "string",
+                "pattern": "^https?://[^\\s]*[^\\s/]$"
+              },
+              "headers": {
+                "bsonType": "object",
+                "additionalProperties": { "bsonType": "string" }
+              },
+              "metadata": { "bsonType": "object" },
+              "events": {
+                "bsonType": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "bsonType": "string",
+                  "enum": ["monitor.page", "monitor.check.completed"]
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "notification": {
+            "bsonType": "object",
+            "minProperties": 1,
+            "properties": {
+              "email": {
+                "bsonType": "object",
+                "required": ["enabled", "includeDiffs"],
+                "properties": {
+                  "enabled": { "bsonType": "bool" },
+                  "recipients": {
+                    "bsonType": "array",
+                    "minItems": 1,
+                    "maxItems": 25,
+                    "uniqueItems": true,
+                    "items": {
+                      "bsonType": "string",
+                      "maxLength": 254,
+                      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+                    }
+                  },
+                  "includeDiffs": { "bsonType": "bool" }
+                },
+                "additionalProperties": false
+              },
+              "slack": {
+                "bsonType": "object",
+                "required": ["enabled"],
+                "properties": {
+                  "enabled": { "bsonType": "bool" },
+                  "channelId": {
+                    "bsonType": "string",
+                    "minLength": 1,
+                    "maxLength": 64
+                  },
+                  "channelName": {
+                    "bsonType": "string",
+                    "minLength": 1,
+                    "maxLength": 128
+                  }
+                },
+                "anyOf": [
+                  { "properties": { "enabled": { "enum": [false] } } },
+                  { "required": ["channelId"] }
+                ],
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          },
+          "status": {
+            "bsonType": "string",
+            "enum": ["active", "paused", "deleted"]
+          },
+          "nextRunAt": { "bsonType": ["date", "null"] },
+          "lastRunAt": { "bsonType": ["date", "null"] },
+          "currentCheckId": {
+            "bsonType": ["string", "null"],
+            "maxLength": 36,
+            "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+          },
+          "estimatedCreditsPerMonth": {
+            "bsonType": ["int", "null"],
+            "minimum": 0
+          },
+          "lastCheckSummary": {
+            "bsonType": ["object", "null"],
+            "required": [
+              "totalPages",
+              "same",
+              "changed",
+              "new",
+              "removed",
+              "error"
+            ],
+            "properties": {
+              "totalPages": { "bsonType": "int", "minimum": 0 },
+              "same": { "bsonType": "int", "minimum": 0 },
+              "changed": { "bsonType": "int", "minimum": 0 },
+              "new": { "bsonType": "int", "minimum": 0 },
+              "removed": { "bsonType": "int", "minimum": 0 },
+              "error": { "bsonType": "int", "minimum": 0 }
+            },
+            "additionalProperties": false
+          },
+          "createdAt": { "bsonType": "date" },
+          "updatedAt": { "bsonType": "date" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "validationLevel": "strict",
+    "validationAction": "error"
+  },
+  {
+    "createIndexes": "monitors",
+    "indexes": [
+      {
+        "key": { "sourceId": 1 },
+        "name": "idx_monitors_source_id_unique",
+        "unique": true,
+        "sparse": true
+      }
+    ]
+  }
+]

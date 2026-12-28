@@ -19,13 +19,15 @@ Every URL field in `companies` and `services` uses the pattern `^https?://[^\s]*
 
 ## Billing catalog (`billing_meters` / `billing_models`)
 
-`slug` is a **`$jsonSchema` enum** aligned with `id` in `../catalog/billing_meters.json` and `../catalog/billing_models.json`. There is **no unique index on `slug`**; pricing references use **`_id`**. When you add a catalog id, update the JSON **and** the enum in `000004` / `000005`, then re-apply migrations (or `collMod` in a follow-up migration if you cannot recreate collections).
+`slug` is a **`$jsonSchema` enum** aligned with `id` in `../catalog/billing_meters.json` and `../catalog/billing_models.json`. There is **no unique index on `slug`**; pricing references use **`_id`**. When you add a catalog id, update the JSON **and** the enum in `000005` / `000006`, then re-apply migrations (or `collMod` in a follow-up migration if you cannot recreate collections).
 
 **`000001` companies** — required **`pricing_urls`**: a non-empty array of unique `http(s)` URLs for pages that carry pricing (marketing pricing page, docs, or both). Unique indexes on `slug` and `website_url`; URLs are compared as exact strings, so `https://e2b.dev` and `https://www.e2b.dev` count as different.
 
-**`000002` isolations** — fixed catalog; `slug` is an enum of **`isolation_tags.id`** from `../catalog/isolation_tags.json`. Unique index on `slug`. Seed inserts one row per tag on first `seed up` (see `../seed/catalog.go`).
+**`000002` monitors** — one document per Firecrawl monitor. Field names (camelCase) and limits mirror the [create monitor API](https://docs.firecrawl.dev/api-reference/endpoint/monitor-create); fields Firecrawl would default are required here. **`sourceId`** is the monitor id returned by Firecrawl: leave it out on insert (not `null` or empty) and set it once the monitor exists. A sparse unique index covers it. `targets` accepts only `type: "search"` for now; add `scrape` / `crawl` with a `collMod` migration. `includeDomains` and `excludeDomains` cannot both be set. `schedule` takes a numeric five-field `cron`, not Firecrawl's `text` form. `nextRunAt`, `lastRunAt`, `currentCheckId`, `estimatedCreditsPerMonth` and `lastCheckSummary` mirror the [get monitor API](https://docs.firecrawl.dev/api-reference/endpoint/monitor-get): optional, nullable, and written only by the sync service.
 
-**`000003` services** — each service requires **`isolation_id`** pointing at `isolations._id`. Many services may share the same isolation; use multiple service documents (not multiple isolation rows) when one vendor ships several stacks.
+**`000003` isolations** — fixed catalog; `slug` is an enum of **`isolation_tags.id`** from `../catalog/isolation_tags.json`. Unique index on `slug`. Seed inserts one row per tag on first `seed up` (see `../seed/catalog.go`).
+
+**`000004` services** — each service requires **`isolation_id`** pointing at `isolations._id`. Many services may share the same isolation; use multiple service documents (not multiple isolation rows) when one vendor ships several stacks.
 
 ## Seed (pricing schema verification)
 
