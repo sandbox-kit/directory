@@ -1,7 +1,7 @@
 module "web" {
   source = "./modules/amplify"
 
-  app_name       = "${var.project}-${var.environment}"
+  app_name       = var.project
   repository_url = "https://github.com/sandbox-kit/directory"
   tags           = { Service = "web" }
 

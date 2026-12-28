@@ -11,7 +11,7 @@ variable "aws_region" {
 }
 
 variable "environment" {
-  description = "Deployment environment, such as staging or production"
+  description = "Deployment environment for the Environment tag, such as staging or production"
   type        = string
   default     = "staging"
 }

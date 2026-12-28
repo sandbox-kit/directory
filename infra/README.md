@@ -2,16 +2,16 @@
 
 Terraform configuration for hosting [`apps/web`](../apps/web/README.md) on AWS Amplify Gen 3.
 
-It creates one Amplify app, named `<project>-<environment>`, that builds and deploys from [GitHub](https://github.com/sandbox-kit/directory). With the default variables, that app is `sandbox-directory-staging`.
+It creates one Amplify app, named after the `project` variable, that builds and deploys from [GitHub](https://github.com/sandbox-kit/directory). With the default variables, that app is `sandbox-directory`.
 
 ## Current setup
 
 Terraform manages two AWS resources, both in `ap-south-1` by default:
 
-| Resource          | Type                    | Default name                        | Purpose                                  |
-| ----------------- | ----------------------- | ----------------------------------- | ---------------------------------------- |
-| Amplify Gen 3 app | `awscc_amplifygen3_app` | `sandbox-directory-staging`         | Builds and hosts `apps/web`              |
-| IAM role          | `aws_iam_role`          | `sandbox-directory-staging-amplify` | Role that Gen 3 requires; no permissions |
+| Resource          | Type                    | Default name                | Purpose                                  |
+| ----------------- | ----------------------- | --------------------------- | ---------------------------------------- |
+| Amplify Gen 3 app | `awscc_amplifygen3_app` | `sandbox-directory`         | Builds and hosts `apps/web`              |
+| IAM role          | `aws_iam_role`          | `sandbox-directory-amplify` | Role that Gen 3 requires; no permissions |
 
 The other apps (`api`, `discovery`, `webhook`, and `worker`) and the database aren't part of this configuration. Neither is a custom domain.
 
@@ -70,16 +70,18 @@ To use another AWS profile, pass it to every command:
 terraform -chdir=infra plan -var aws_profile=<profile>
 ```
 
-### Choose an environment
+### Set the environment tag
 
-`environment` defaults to `staging`. To target production, pass it to `plan`, `apply`, and `destroy`:
+`environment` only sets the `Environment` tag, and defaults to `staging`. It isn't part of any resource name. To use another value, pass it to `plan` and `apply`:
 
 ```bash
 terraform -chdir=infra plan -var environment=production
 ```
 
 > [!WARNING]
-> There is one state file, so only one environment can exist at a time. Applying a different `environment` replaces the current app and role instead of adding a second set. Give each environment its own state before running both.
+> Applying a different `environment` retags the current app and role; it doesn't create a second set. To run staging and production side by side, give each its own state and its own `project` value or AWS account, so their names don't clash.
+>
+> Changing `project` replaces the app and role, because an app can't be renamed. The site's URL changes too.
 
 ### Destroy
 
@@ -94,7 +96,7 @@ This deletes the Amplify app and the IAM role, and takes the site offline. It do
 
 ## Deployments
 
-The Terraform `environment` variable and Amplify environments are separate. `environment` only sets names and tags. Every app has the same two Amplify environments, `preview` and `production`, so `sandbox-directory-staging` also deploys `main` to its own Amplify `production` environment.
+The Terraform `environment` variable and Amplify environments are separate. `environment` only sets a tag. The app always has the same two Amplify environments, `preview` and `production`, and deploys `main` to `production` even when it's tagged `staging`.
 
 | Event                                                 | Amplify environment | URL                              |
 | ----------------------------------------------------- | ------------------- | -------------------------------- |
@@ -107,12 +109,12 @@ The app has no Gen 3 backend (database or sign-in) in either environment. Gradua
 
 ## Variables
 
-| Name          | Default             | Description                                                |
-| ------------- | ------------------- | ---------------------------------------------------------- |
-| `aws_profile` | `sandbox-directory` | AWS CLI profile to use.                                    |
-| `aws_region`  | `ap-south-1`        | AWS region to deploy resources in.                         |
-| `environment` | `staging`           | Deployment environment, such as `staging` or `production`. |
-| `project`     | `sandbox-directory` | Project name, used in resource names and tags.             |
+| Name          | Default             | Description                                                                          |
+| ------------- | ------------------- | ------------------------------------------------------------------------------------ |
+| `aws_profile` | `sandbox-directory` | AWS CLI profile to use.                                                              |
+| `aws_region`  | `ap-south-1`        | AWS region to deploy resources in.                                                   |
+| `environment` | `staging`           | Deployment environment for the `Environment` tag, such as `staging` or `production`. |
+| `project`     | `sandbox-directory` | Project name, used in resource names and tags.                                       |
 
 To use a different profile every time, set it in `infra/terraform.tfvars`, which Git ignores:
 
