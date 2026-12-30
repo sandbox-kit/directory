@@ -47,11 +47,10 @@ Start the HTTP API (Echo on `API_PORT`, default `:8080`):
 pnpm nx run api:serve
 ```
 
-Check health and database connectivity:
+Check health:
 
 ```bash
-curl -s http://localhost:8080/health
-curl -s http://localhost:8080/ping
+curl -s http://localhost:8080/v1/api/health
 ```
 
 Run the React web app (Vite dev server):

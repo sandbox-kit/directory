@@ -17,7 +17,8 @@ func main() {
 	}
 
 	e := server.New()
-	e.GET("/health", func(c echo.Context) error {
+	v1 := e.Group("/v1")
+	v1.GET("/webhook/health", func(c echo.Context) error {
 		return c.JSON(http.StatusOK, map[string]string{
 			"status":  "ok",
 			"service": "webhook",

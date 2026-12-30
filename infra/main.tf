@@ -13,3 +13,24 @@ module "web" {
     output_directory = "dist/apps/web"
   }
 }
+
+module "ecr_api" {
+  source = "./modules/ecr"
+
+  repository_name = "${var.project}/api"
+  tags            = { Service = "api" }
+}
+
+module "ecr_webhook" {
+  source = "./modules/ecr"
+
+  repository_name = "${var.project}/webhook"
+  tags            = { Service = "webhook" }
+}
+
+module "ecr_worker" {
+  source = "./modules/ecr"
+
+  repository_name = "${var.project}/worker"
+  tags            = { Service = "worker" }
+}

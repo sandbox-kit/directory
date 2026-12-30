@@ -1,0 +1,10 @@
+# Send only the Go workspace to the build
+*
+!go.work
+!go.work.sum
+!apps
+!libs
+apps/web
+**/node_modules
+**/dist
+**/.env*
