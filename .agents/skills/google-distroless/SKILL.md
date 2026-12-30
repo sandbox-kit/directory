@@ -42,7 +42,7 @@ The final stage of every production Dockerfile MUST be an image from `gcr.io/dis
 
 - **Entrypoint:** use the JSON form, `ENTRYPOINT ["/server"]`. The string form needs a shell.
 - **Final stage:** `RUN` does not work. Do that work in the build stage and `COPY` the result.
-- **Health checks:** `CMD-SHELL`, `curl` and `wget` checks always fail. Use the load balancer target group health check on `/health`. `worker` has no HTTP endpoint, so do not add a shell-based check for it.
+- **Health checks:** `CMD-SHELL`, `curl` and `wget` checks always fail. Use the load balancer target group health check on `/v1/api/health` for `api` and `/v1/webhook/health` for `webhook`. `worker` has no HTTP endpoint, so do not add a shell-based check for it.
 - **Ports:** the app is not root, so listen above 1024.
 - **Files:** treat the filesystem as read-only. Write to a mounted volume if a service needs disk.
 - **Debugging:** read the logs first. `docker exec` and ECS Exec have no shell to open. Locally, a temporary build on `static-debian13:debug-nonroot` provides one.

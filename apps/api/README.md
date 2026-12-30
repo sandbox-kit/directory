@@ -24,6 +24,22 @@ pnpm nx run api:test
 pnpm nx run api:tidy
 ```
 
+## Docker
+
+Build the image from the repository root:
+
+```bash
+docker build -f apps/api/Dockerfile -t api:latest .
+```
+
+Run it:
+
+```bash
+docker run --rm -p 8080:8080 api:latest
+```
+
+The Dockerfile always builds for `linux/arm64`, so the ECS task must use the `ARM64` CPU architecture.
+
 ## Configuration
 
 | Variable    | Purpose                                              |
@@ -35,16 +51,14 @@ See [`.env.example`](../../.env.example).
 
 ## Routes
 
-| Method | Path      | Description                        |
-| ------ | --------- | ---------------------------------- |
-| `GET`  | `/health` | Liveness (`service: api`)          |
-| `GET`  | `/ping`   | MongoDB ping via DocumentDB client |
+| Method | Path             | Description               |
+| ------ | ---------------- | ------------------------- |
+| `GET`  | `/v1/api/health` | Liveness (`service: api`) |
 
 Example:
 
 ```bash
-curl -s http://localhost:8080/health
-curl -s http://localhost:8080/ping
+curl -s http://localhost:8080/v1/api/health
 ```
 
 ## Layout

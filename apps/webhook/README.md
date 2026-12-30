@@ -15,6 +15,22 @@ pnpm nx run webhook:test
 pnpm nx run webhook:tidy
 ```
 
+## Docker
+
+Build the image from the repository root:
+
+```bash
+docker build -f apps/webhook/Dockerfile -t webhook:latest .
+```
+
+Run it:
+
+```bash
+docker run --rm -p 8081:8081 webhook:latest
+```
+
+The Dockerfile always builds for `linux/arm64`, so the ECS task must use the `ARM64` CPU architecture.
+
 ## Configuration
 
 | Variable       | Purpose                            |
@@ -25,14 +41,14 @@ See [`.env.example`](../../.env.example).
 
 ## Routes
 
-| Method | Path      | Description                   |
-| ------ | --------- | ----------------------------- |
-| `GET`  | `/health` | Liveness (`service: webhook`) |
+| Method | Path                 | Description                   |
+| ------ | -------------------- | ----------------------------- |
+| `GET`  | `/v1/webhook/health` | Liveness (`service: webhook`) |
 
 Example:
 
 ```bash
-curl -s http://localhost:8081/health
+curl -s http://localhost:8081/v1/webhook/health
 ```
 
 ## Layout

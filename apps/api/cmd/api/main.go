@@ -37,7 +37,7 @@ func main() {
 	}()
 
 	e := server.New()
-	server.RegisterRoutes(e, db)
+	server.RegisterRoutes(e)
 
 	go func() {
 		if err := e.Start(*cfg.ListenAddr); err != nil && !errors.Is(err, http.ErrServerClosed) {
