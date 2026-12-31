@@ -1,4 +1,4 @@
-# Local DocumentDB stand-in (mongo:8). Bootstrap vars only; MONGODB_* in .env are for api/worker on the host.
+# Local DocumentDB stand-in (mongo:8). Bootstrap vars only; MONGODB_* in .env are for the Go tools on the host.
 services:
   mongodb:
     build:

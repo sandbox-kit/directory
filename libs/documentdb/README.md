@@ -2,7 +2,7 @@
 
 Shared **MongoDB / Amazon DocumentDB** client, JSON schema migrations, billing catalog definitions, and greenfield seed tooling for **Sandbox Directory**.
 
-Consumed by Go apps (`api`, `worker`, and others) through `go.work`.
+Available to the Go apps through `go.work`. No app imports it yet; the migrate and seed commands do.
 
 ## Responsibilities
 

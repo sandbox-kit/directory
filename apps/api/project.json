@@ -14,10 +14,7 @@
         "{workspaceRoot}/go.mod",
         "{workspaceRoot}/go.sum",
         "{workspaceRoot}/go.work",
-        "{workspaceRoot}/go.work.sum",
-        "{workspaceRoot}/libs/documentdb/go.mod",
-        "{workspaceRoot}/libs/documentdb/go.sum",
-        "{workspaceRoot}/libs/documentdb/**/*.go"
+        "{workspaceRoot}/go.work.sum"
       ],
       "options": {
         "main": "./cmd/api",

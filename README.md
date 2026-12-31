@@ -41,18 +41,6 @@ pnpm nx run documentdb:seed-validate
 pnpm nx run documentdb:seed-up
 ```
 
-Start the HTTP API (Echo on `API_PORT`, default `:8080`):
-
-```bash
-pnpm nx run api:serve
-```
-
-Check health:
-
-```bash
-curl -s http://localhost:8080/v1/api/health
-```
-
 Run the React web app (Vite dev server):
 
 ```bash
@@ -66,10 +54,10 @@ The repo is an [Nx](https://nx.dev) monorepo. Go apps share modules through `go.
 | Project                                   | Type         | Role                                                               |
 | ----------------------------------------- | ------------ | ------------------------------------------------------------------ |
 | [`web`](apps/web/README.md)               | React (Vite) | Comparison UI for catalog data                                     |
-| [`api`](apps/api/README.md)               | Go           | Public HTTP API over DocumentDB                                    |
+| [`api`](apps/api/README.md)               | Go           | Public API (hello world placeholder)                               |
 | [`discovery`](apps/discovery/README.md)   | Go           | Health HTTP + Firecrawl client/prompt (no public routes yet)       |
-| [`worker`](apps/worker/README.md)         | Go           | Background processing (catalog maintenance, ingestion follow-ups)  |
-| [`webhook`](apps/webhook/README.md)       | Go           | Inbound webhook HTTP service                                       |
+| [`worker`](apps/worker/README.md)         | Go           | Background processing (hello world placeholder)                    |
+| [`webhook`](apps/webhook/README.md)       | Go           | Inbound webhooks (hello world placeholder)                         |
 | [`documentdb`](libs/documentdb/README.md) | Go library   | MongoDB client, JSON migrations, billing catalog, and seed tooling |
 
 Infrastructure: [Terraform for AWS](infra/README.md)
@@ -89,7 +77,7 @@ pnpm nx run-many -t build          # build all configured targets
 
 ## Environment
 
-Copy [`.env.example`](.env.example) to `.env`. Apps and `documentdb` tools read `MONGODB_*` from the environment (and optionally `.env` in the repo root). Set `FIRECRAWL_API_KEY` when you use the discovery Firecrawl client.
+Copy [`.env.example`](.env.example) to `.env`. The `documentdb` tools read `MONGODB_*` from the environment (and optionally `.env` in the repo root). Set `FIRECRAWL_API_KEY` when you use the discovery Firecrawl client.
 
 ## Agent skills
 
