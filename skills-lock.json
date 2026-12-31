@@ -35,6 +35,13 @@
       "sourceUrl": "https://shadcn-tokens-ui.surge.sh",
       "wellKnownDigest": "sha256:fd61178fd49d5b266e5b7fb2ebe758f23a908cfe4cc48e4d44fbbecfae5acc86"
     },
+    "api-gateway": {
+      "commit": "166915af63c9d3eb7e966c810845cb14e599eb3b",
+      "computedHash": "ff540196ccc6b4f5d85c1e61b191b72334aa5af0633133a7c2ba10470dd455b4",
+      "skillPath": "plugins/aws-serverless/skills/api-gateway/SKILL.md",
+      "source": "awslabs/agent-plugins",
+      "sourceType": "github"
+    },
     "aws-amplify": {
       "commit": "554ab0a7d67c5f12181c09873c1cf19afa3b270a",
       "computedHash": "9c1285cd0de29114220a0c0dac985a6b5312318e3c0eedc76362e9dc95e63787",
@@ -56,10 +63,24 @@
       "source": "aws/agent-toolkit-for-aws",
       "sourceType": "github"
     },
+    "aws-messaging-and-streaming": {
+      "commit": "aab2ced90d3e14d020b6d8924112920268eceb08",
+      "computedHash": "2fc88dd0c49412a034508b8e0c9b9372029b30be693eedaf7a28e72ec1a0258c",
+      "skillPath": "skills/core-skills/aws-messaging-and-streaming/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github"
+    },
     "aws-security": {
       "commit": "554ab0a7d67c5f12181c09873c1cf19afa3b270a",
       "computedHash": "308162ec5bdcff3e6cadf6c3ba6ef652b1b29901cd007bc61b7f47de8cea32f4",
       "skillPath": "skills/core-skills/aws-security/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github"
+    },
+    "aws-serverless": {
+      "commit": "aab2ced90d3e14d020b6d8924112920268eceb08",
+      "computedHash": "22a61ffaac9f88d6e389599c02d97343aaf8f97c12bbc96563fb552e5ad2d9f3",
+      "skillPath": "skills/core-skills/aws-serverless/SKILL.md",
       "source": "aws/agent-toolkit-for-aws",
       "sourceType": "github"
     },
@@ -119,11 +140,32 @@
       "source": "laurigates/claude-plugins",
       "sourceType": "github"
     },
+    "connecting-lambda-to-api-gateway": {
+      "commit": "aab2ced90d3e14d020b6d8924112920268eceb08",
+      "computedHash": "c3606869af5dc011bb06ee127bc8d1658bfce65e1115e7f27cb927fd3dd60f05",
+      "skillPath": "skills/specialized-skills/serverless-skills/connecting-lambda-to-api-gateway/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github"
+    },
     "create-readme": {
       "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
       "computedHash": "59e7a20cc6e183f31c0161a619b66f96d05656378c1cef886522b6845d33c953",
       "skillPath": "skills/create-readme/SKILL.md",
       "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
+    "creating-api-gateway-stage": {
+      "commit": "aab2ced90d3e14d020b6d8924112920268eceb08",
+      "computedHash": "04ae55de434c0393a6b5f0e015f1e88393441a3904abef1ed4c861408671d63b",
+      "skillPath": "skills/specialized-skills/serverless-skills/creating-api-gateway-stage/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
+      "sourceType": "github"
+    },
+    "debugging-lambda-timeouts": {
+      "commit": "aab2ced90d3e14d020b6d8924112920268eceb08",
+      "computedHash": "4229f0d523c19225fa7dfaf3224dc718b8a72fdebf5bfcca893d0dc9ab2656b8",
+      "skillPath": "skills/specialized-skills/serverless-skills/debugging-lambda-timeouts/SKILL.md",
+      "source": "aws/agent-toolkit-for-aws",
       "sourceType": "github"
     },
     "dembrandt": {
@@ -208,6 +250,34 @@
       "computedHash": "ba8c48830bc52d494ef89df92bd751b1bf1311c500d4ffd9a264a3d772488fd0",
       "skillPath": "assistant-ui/skills/markdown/SKILL.md",
       "source": "assistant-ui/skills",
+      "sourceType": "github"
+    },
+    "mongodb": {
+      "commit": "8ac2ad547e92e29c2c4e4ceb692088a214e14967",
+      "computedHash": "3ab1742a8a7c68afa7b80ee6f4b4e9c96b7eff5fb4f6ceb0b4e2d1cc14ff8455",
+      "skillPath": "skills/mongodb/SKILL.md",
+      "source": "mongodb/agent-skills",
+      "sourceType": "github"
+    },
+    "mongodb-connection": {
+      "commit": "8ac2ad547e92e29c2c4e4ceb692088a214e14967",
+      "computedHash": "448e267d2b0802eef24b2fdda250d5e2f4ab181033d2861c043cc347be41d448",
+      "skillPath": "skills/mongodb-connection/SKILL.md",
+      "source": "mongodb/agent-skills",
+      "sourceType": "github"
+    },
+    "mongodb-query-optimizer": {
+      "commit": "8ac2ad547e92e29c2c4e4ceb692088a214e14967",
+      "computedHash": "d5dc8d678a0721169463da65987eb76e117dcbaba4718e607d45822838c9b58b",
+      "skillPath": "skills/mongodb-query-optimizer/SKILL.md",
+      "source": "mongodb/agent-skills",
+      "sourceType": "github"
+    },
+    "mongodb-schema-design": {
+      "commit": "8ac2ad547e92e29c2c4e4ceb692088a214e14967",
+      "computedHash": "da7d7c64696a992fcbb34146daf319a9cc9dffa4fa9ad21457a937c68c32f55e",
+      "skillPath": "skills/mongodb-schema-design/SKILL.md",
+      "source": "mongodb/agent-skills",
       "sourceType": "github"
     },
     "nielsen-usability-heuristics": {
