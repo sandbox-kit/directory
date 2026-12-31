@@ -39,10 +39,22 @@ Project skills live in `.agents/skills/<name>/SKILL.md`. Before starting a task,
 
 - Write or review Terraform: start with `terraform-skill` and `terraform-style-guide`
 - Tests, policies, modules, importing existing resources: `terraform-test`, `terraform-policy`, `refactor-module`, `terraform-search-import`
-- AWS: `aws-iam` (roles and policies), `aws-security` (choosing security services), `aws-well-architected-review` (architecture reviews), `amazon-documentdb` (production database)
+- AWS: `aws-iam` (roles and policies), `aws-security` (choosing security services), `aws-well-architected-review` (architecture reviews), `amazon-documentdb` (only while DocumentDB is still in use)
 - Load balancers, Fargate and ECR in Terraform: `tf-best-practices`. Follow `references/security-posture-rules.md` when writing, then run `scripts/validate-terraform-policy.py <terraform-dir>`. Ignore its migration workflow.
 - ECS, Fargate and ECR behavior and troubleshooting: `aws-containers`
 - Amplify hosting for `apps/web`: `aws-amplify`. It uses the AWS CLI, so take the hosting guidance but define resources in Terraform.
+
+### Serverless and MongoDB Atlas
+
+These skills often show AWS CLI, SAM or CloudFormation. Take the guidance but define resources in Terraform.
+
+- Lambda functions and event sources: start with `aws-serverless`. Lambda timeouts: `debugging-lambda-timeouts`
+- API Gateway design, auth, limits and errors: start with `api-gateway`
+- Lambda proxy integration and stages: `connecting-lambda-to-api-gateway`, `creating-api-gateway-stage`
+- SNS topics, fan-out and dead-letter queues: `aws-messaging-and-streaming`. SNS filter policies: `aws-serverless` (`references/event-sources.md`)
+- MongoDB Atlas setup and general MongoDB questions: start with `mongodb`
+- MongoDB client and connection pool settings, including in Lambda: `mongodb-connection`
+- Data models and slow queries: `mongodb-schema-design`, `mongodb-query-optimizer`
 
 ### Docker images
 
