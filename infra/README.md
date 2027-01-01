@@ -35,17 +35,28 @@ It runs Vite directly instead of Nx, because the `@nx-go/nx-go` plugin needs Go.
 | [`variables.tf`](variables.tf)       | Input variables and their defaults                                |
 | [`locals.tf`](locals.tf)             | Default tags                                                      |
 | [`providers.tf`](providers.tf)       | AWS profile, region, and default tags for the providers           |
-| [`terraform.tf`](terraform.tf)       | Terraform and provider version constraints                        |
+| [`terraform.tf`](terraform.tf)       | HCP Terraform workspace, and Terraform and provider versions      |
 | [`outputs.tf`](outputs.tf)           | `web_app_name`, the name of the Amplify app                       |
 | [`modules/amplify`](modules/amplify) | The Amplify app and its IAM role                                  |
 
 ### State
 
-State is stored locally in `infra/terraform.tfstate`; there is no remote backend. Only the machine that ran `apply` knows what exists, so don't delete that file while resources are deployed. Move state to a remote backend before anyone else, or CI, applies this configuration.
+State is stored in HCP Terraform, set by the `cloud` block in [`terraform.tf`](terraform.tf):
+
+| Setting      | Value                       |
+| ------------ | --------------------------- |
+| Organization | `sandbox-kit`               |
+| Project      | `sandbox-directory`         |
+| Workspace    | `sandbox-directory-staging` |
+
+Terraform doesn't allow variables in the `cloud` block, so these values are fixed. The `project` and `environment` variables don't change them.
+
+Set the workspace's execution mode to **Local**. Plans and applies then run on your machine with your AWS profile, and HCP Terraform only stores the state. New workspaces can default to Remote, which fails because the AWS profile doesn't exist there.
 
 ## Prerequisites
 
 - [Terraform](https://developer.hashicorp.com/terraform/install) `1.17.3` or a later `1.17.x` release
+- Access to the `sandbox-kit` organization in HCP Terraform. Run `terraform login` once to sign in.
 - The Amplify Gen 3 GitHub App, installed for the `sandbox-kit` organization from the Amplify console. Installing it from GitHub doesn't connect it to the AWS account.
 - An AWS CLI profile named `sandbox-directory`, or another profile passed as `aws_profile`
 
